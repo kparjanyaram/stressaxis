@@ -1,7 +1,7 @@
 # Pipeline configuration. Study list and priority frozen 2026-11-19 (see preregistration/amendment_01.md)
 threads:
-  fastp: 4
-  salmon: 6
+  fastp: 3     # lowered 19 Nov after WSL ran out of memory (3 GB VM)
+  salmon: 4
 salmon_k: 23
 ensembl_release: 115
 cutoff_date: "2026-12-06"

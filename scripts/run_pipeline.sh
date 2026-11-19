@@ -3,7 +3,8 @@
 # usage: scripts/run_pipeline.sh [JOBS]      (run inside tmux/nohup; resumable — finished runs are skipped)
 set -uo pipefail
 cd "$(dirname "$0")/.."
-JOBS=${1:-10}
+JOBS=${1:-6}
+DL=${DL:-1}   # concurrent downloads; 1 keeps temp disk use to ~1 run (up to ~30 GB for 100M-read runs)
 CUTOFF=$(scripts/sx python -c "import yaml;print(yaml.safe_load(open('config/config.yaml'))['cutoff_date'])")
 STUDIES=$(scripts/sx python -c "
 import yaml;c=yaml.safe_load(open('config/config.yaml'))
@@ -16,7 +17,7 @@ for s in $STUDIES; do
     echo -e "$(date -Is)\t$s\tCUTOFF\tnot quantified by $CUTOFF; deposited counts will be used (flagged)" >> "$P"; continue
   fi
   echo -e "$(date -Is)\t$s\tSTART\t" >> "$P"
-  scripts/sx snakemake -s workflow/Snakefile -j "$JOBS" --resources dl=3 --config study="$s" \
+  scripts/sx snakemake -s workflow/Snakefile -j "$JOBS" --resources dl="$DL" --config study="$s" \
      --keep-going --rerun-incomplete --latency-wait 30 > "logs/snakemake_$s.log" 2>&1
   rc=$?
   agg=$(scripts/sx python workflow/scripts/aggregate_counts.py "$s" 2>&1 | tail -1)
