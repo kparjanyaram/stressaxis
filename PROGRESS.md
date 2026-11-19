@@ -1,5 +1,15 @@
 # StressAxis Option 1 — progress up to the 6 December 2026 cut-off
 
+## ▶ Resume point (end of day 19 Nov 2026, 16:27 UTC)
+
+- **Pipeline:** GSE42983 done (18/18 samples, 0 excluded under Amendment 02). GSE226082 running with low-memory settings (1 download, 6 jobs). If the PC was shut down or slept, resume with `setsid nohup scripts/run_pipeline.sh 6 > logs/run_pipeline.out 2>&1 &`; finished runs are skipped.
+- **Amendments:** 01 = `641b721`, 02 (replicate-correlation floor 0.90) = `5fcc751`.
+- **GitHub:** github.com/kparjanyaram/stressaxis, `main` pushed up to `bae4489`. Newer local commits still need a push from the user's terminal: `git -C "$env:USERPROFILE\OneDrive\Desktop\StressAxis NGS Reprocessing" push` (after running update_progress.ps1).
+- **Google Drive:** zip backup `StressAxis_backup_2026-11-19.zip` uploaded by the user. Only the Chrome web-app shortcut is installed (no G: drive); install Google Drive for desktop for automatic backups.
+- **Disk:** WSL virtual disk compacted (C: free 161 GB). After reprocessing, re-run `C:\Users\Public\shrink_wsl_disk.ps1` as admin to shrink it again.
+- **Still blocked on the user:** Phase 2 contrast table → `data/metadata/contrasts.tsv`; frozen GRI weights; partner signatures (by 25 Nov, now covering Amendment 02 too).
+- **Next for Claude:** check `logs/progress.tsv`; review QC for each finished study; run `concordance.py` on finished studies with deposited counts; fill in the Methods draft numbers; push; copy results to Drive.
+
 Last updated: 2026-11-19. Live status: `logs/progress.tsv` (one line per study start/finish).
 The working repository is in WSL at `~/stressaxis` (`\\wsl.localhost\Ubuntu\home\parjanyaram\stressaxis`). This Desktop folder is a copy without the large files; run `update_progress.ps1` to refresh it.
 
