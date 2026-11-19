@@ -6,6 +6,7 @@ dependencies:
   - fastp
   - salmon=1.10.3
   - multiqc
+  - sra-tools>=3.1
   - pandas
   - scipy
   - pip

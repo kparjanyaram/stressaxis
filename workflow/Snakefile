@@ -20,11 +20,13 @@ rule download:
     output: temp(directory("data/raw/fastq/{run}"))
     params:
         urls=lambda w: runs.loc[w.run, "fastq_https"],
-        md5=lambda w: runs.loc[w.run, "fastq_md5"]
+        md5=lambda w: runs.loc[w.run, "fastq_md5"],
+        n=lambda w: runs.loc[w.run, "read_count"]
+    threads: 2
     resources: dl=1
     retries: 2
     log: "logs/download/{run}.log"
-    shell: "scripts/fetch_and_verify.sh {wildcards.run} '{params.urls}' '{params.md5}' {output} > {log} 2>&1"
+    shell: "scripts/fetch_and_verify.sh {wildcards.run} '{params.urls}' '{params.md5}' {output} {params.n} {threads} > {log} 2>&1 && mkdir -p qc/source && cp {output}/source.txt qc/source/{wildcards.run}.txt"
 
 rule fastp:
     input: "data/raw/fastq/{run}"

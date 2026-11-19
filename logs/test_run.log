@@ -1,0 +1,86 @@
+Config file config/config.yaml is extended by additional config specified via the command line.
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-19 14:26:24
+  Workflow ID: c76f43f1-7ff2-4c5c-a25a-ef56dcfb031b
+  Platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+  Host: Ram
+  User: parjanyaram
+  Snakemake version: 9.27.2
+  Python version: 3.11.16 | packaged by conda-forge | (main, Aug 21 2026, 22:44:51) [GCC 14.4.0]
+  Command: /home/parjanyaram/micromamba/envs/stressaxis-ngs/bin/snakemake quant/SRR636640/quant.genes.sf -s workflow/Snakefile -j 10 --resources dl=3 --config study=GSE42983
+  Snakefile: /home/parjanyaram/stressaxis/workflow/Snakefile
+  Base directory: /home/parjanyaram/stressaxis/workflow
+  Run directory: /home/parjanyaram/stressaxis
+  Working directory: /home/parjanyaram/stressaxis
+  Config file(s): ['config/config.yaml']
+  Config MD5: d41961ec190e899dd5d5aac94c4c5461
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 10
+Rules claiming more threads will be scaled down.
+Provided resources: dl=Resource("dl", 3)
+Job stats:
+job         count
+--------  -------
+download        1
+fastp           1
+salmon          1
+total           3
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Nov 19 14:26:25 2026]
+localrule download:
+    output: data/raw/fastq/SRR636640
+    log: logs/download/SRR636640.log
+    jobid: 2
+    reason: Missing output files: data/raw/fastq/SRR636640
+    wildcards: run=SRR636640
+    threads: 2
+    resources: tmpdir=/tmp, dl=1
+[Thu Nov 19 14:28:09 2026]
+Finished jobid: 2 (Rule: download)
+1 of 3 steps (33%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Nov 19 14:28:09 2026]
+localrule fastp:
+    input: data/raw/fastq/SRR636640
+    output: trim/SRR636640, qc/fastp/SRR636640.json
+    log: logs/fastp/SRR636640.log
+    jobid: 1
+    reason: Missing output files: trim/SRR636640; Input files updated by another job: data/raw/fastq/SRR636640
+    wildcards: run=SRR636640
+    priority: 5
+    threads: 4
+    resources: tmpdir=/tmp
+[Thu Nov 19 14:28:58 2026]
+Finished jobid: 1 (Rule: fastp)
+2 of 3 steps (67%) done
+Removing temporary output data/raw/fastq/SRR636640.
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Nov 19 14:28:59 2026]
+localrule salmon:
+    input: trim/SRR636640, ref/salmon_idx
+    output: quant/SRR636640/quant.genes.sf
+    log: logs/salmon/SRR636640.log
+    jobid: 0
+    reason: Missing output files: quant/SRR636640/quant.genes.sf; Input files updated by another job: trim/SRR636640
+    wildcards: run=SRR636640
+    priority: 10
+    threads: 6
+    resources: tmpdir=/tmp
+[Thu Nov 19 14:29:24 2026]
+Finished jobid: 0 (Rule: salmon)
+3 of 3 steps (100%) done
+Removing temporary output trim/SRR636640.
+Complete log(s): /home/parjanyaram/stressaxis/.snakemake/log/2026-11-19T142624.717666.snakemake.log
+Elapsed time: 0:02:59.568901
