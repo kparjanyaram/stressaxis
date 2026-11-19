@@ -1,0 +1,5 @@
+timestamp	study	status	detail
+2026-11-19T14:30:04+00:00	GSE42983	START	
+2026-11-19T15:15:38+00:00	GSE42983	DONE	KeyError: "['sample_id'] not in index"
+2026-11-19T15:15:38+00:00	GSE226082	START	
+2026-11-19T16:00:13+00:00	GSE226082	PAUSED	stopped manually to free disk (temp reads deleted); resume with scripts/run_pipeline.sh
