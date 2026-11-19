@@ -78,6 +78,7 @@ def main(study: str):
     C = pd.DataFrame(counts).fillna(0).round().astype(int).sort_index()
     C.index.name = "gene_id"
     Q = pd.DataFrame(metrics).set_index("sample_id").loc[C.columns]
+    Q.index.name = "sample_id"
     Q["reads_assigned_to_genes"] = C.sum(0)
     Q["genes_detected"] = (C > 0).sum(0)
     Q["condition_group"] = Q.sample_label.map(condition_group)

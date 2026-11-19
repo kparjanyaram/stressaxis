@@ -1,0 +1,5 @@
+sample_id	exclusion_reason	study
+GSM1054396	replicate_corr 0.955 < median-3MAD 0.980	GSE42983
+GSM1054397	replicate_corr 0.978 < median-3MAD 0.980	GSE42983
+GSM1054398	replicate_corr 0.970 < median-3MAD 0.980	GSE42983
+GSM1054400	replicate_corr 0.980 < median-3MAD 0.980	GSE42983
