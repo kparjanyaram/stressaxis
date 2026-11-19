@@ -96,16 +96,20 @@ def main(study: str):
     med, md = np.nanmedian(Q.replicate_corr), mad(Q.replicate_corr.dropna())
     Q["replicate_corr_threshold"] = med - rules["replicate_correlation_mad_k"] * md
 
-    reasons = []
+    floor = rules.get("replicate_correlation_abs_floor")  # Amendment 02
+    reasons, reasons_a01 = [], []
     for s, row in Q.iterrows():
         r = []
         if row.reads_assigned_to_genes < rules["min_reads_assigned_to_genes"]:
             r.append(f"reads_assigned {int(row.reads_assigned_to_genes)} < {rules['min_reads_assigned_to_genes']}")
         if row.mapping_rate < rules["min_salmon_mapping_rate"]:
             r.append(f"mapping_rate {row.mapping_rate:.3f} < {rules['min_salmon_mapping_rate']}")
-        if row.replicate_corr < row.replicate_corr_threshold:
-            r.append(f"replicate_corr {row.replicate_corr:.3f} < median-3MAD {row.replicate_corr_threshold:.3f}")
+        rel = row.replicate_corr < row.replicate_corr_threshold
+        reasons_a01.append("; ".join(r + ([f"replicate_corr {row.replicate_corr:.3f} < median-3MAD {row.replicate_corr_threshold:.3f}"] if rel else [])))
+        if rel and (floor is None or row.replicate_corr < floor):
+            r.append(f"replicate_corr {row.replicate_corr:.3f} < median-3MAD {row.replicate_corr_threshold:.3f} and < {floor}")
         reasons.append("; ".join(r))
+    Q["excluded_amendment01"] = [bool(x) for x in reasons_a01]
     Q["excluded"] = [bool(x) for x in reasons]
     Q["exclusion_reason"] = reasons
 
