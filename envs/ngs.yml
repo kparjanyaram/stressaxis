@@ -1,0 +1,16 @@
+name: stressaxis-ngs
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - snakemake-minimal>=8
+  - fastp
+  - salmon=1.10.3
+  - multiqc
+  - pandas
+  - scipy
+  - pip
+  - pip:
+      - pydeseq2
+      - scikit-learn
+      - statsmodels
+      - gseapy

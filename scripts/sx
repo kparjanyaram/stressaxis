@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Run any command inside the pinned stressaxis-ngs environment: scripts/sx <cmd> [args]
+export MAMBA_ROOT_PREFIX="$HOME/micromamba"
+exec "$HOME/.local/bin/micromamba" run -n stressaxis-ngs "$@"

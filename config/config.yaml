@@ -1,0 +1,26 @@
+# Pipeline configuration. Study list and priority frozen 2026-11-19 (see preregistration/amendment_01.md)
+threads:
+  fastp: 4
+  salmon: 6
+salmon_k: 23
+ensembl_release: 115
+cutoff_date: "2026-12-06"
+paths:
+  runs: data/metadata/runs.tsv
+  index: ref/salmon_idx
+  tx2gene: ref/tx2gene.tsv
+
+# Processing order. Tier 1 = H2O2 reads-only (H5 depends on them); tier 2 = previously excluded candidates; tier 3 = rest, for uniformity.
+studies:
+  - {id: GSE42983,    project: PRJNA184040,  tier: 1, include: true}
+  - {id: GSE226082,   project: PRJNA938481,  tier: 1, include: true}   # mRNA runs only; Ribo-seq footprint runs excluded by library rule
+  - {id: PRJNA435567, project: PRJNA435567,  tier: 1, include: true}   # RNA_* runs only; Ribo_* runs excluded by library rule
+  - {id: GSE339192,   project: PRJNA1497957, tier: 2, include: true}
+  - {id: GSE331206,   project: PRJNA1467482, tier: 2, include: true}
+  - {id: GSE94495,    project: PRJNA369866,  tier: 2, include: true}
+  - {id: GSE276309,   project: PRJNA1156600, tier: 2, include: false, reason: "stationary-phase cells"}
+  - {id: GSE312455,   project: PRJNA1373339, tier: 3, include: true}
+  - {id: GSE115556,   project: PRJNA475469,  tier: 3, include: true}
+
+# Set by run_pipeline.sh to process one study at a time; empty = all included runs
+study: ""

@@ -1,0 +1,11 @@
+data/raw/
+trim/
+quant/
+ref/*.gz
+ref/salmon_idx/
+.snakemake/
+logs/download/
+logs/fastp/
+logs/salmon/
+qc/fastp/*.html
+__pycache__/

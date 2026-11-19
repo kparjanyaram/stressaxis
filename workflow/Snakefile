@@ -1,0 +1,47 @@
+# StressAxis NGS reprocessing: FASTQ -> fastp -> Salmon (Ensembl R64-1-1 rel. 115) -> gene counts
+# Run via scripts/run_pipeline.sh (one study at a time, priority order) or:
+#   snakemake -s workflow/Snakefile -j 10 --resources dl=3 --config study=GSE42983
+import pandas as pd
+
+configfile: "config/config.yaml"
+
+runs = pd.read_csv(config["paths"]["runs"], sep="\t", dtype=str).fillna("")
+runs = runs[runs["include"] == "True"]
+if config.get("study"):
+    runs = runs[runs["study"] == config["study"]]
+runs = runs.set_index("run", drop=False)
+RUNS = list(runs.index)
+
+rule all:
+    input:
+        expand("quant/{run}/quant.genes.sf", run=RUNS)
+
+rule download:
+    output: temp(directory("data/raw/fastq/{run}"))
+    params:
+        urls=lambda w: runs.loc[w.run, "fastq_https"],
+        md5=lambda w: runs.loc[w.run, "fastq_md5"]
+    resources: dl=1
+    retries: 2
+    log: "logs/download/{run}.log"
+    shell: "scripts/fetch_and_verify.sh {wildcards.run} '{params.urls}' '{params.md5}' {output} > {log} 2>&1"
+
+rule fastp:
+    input: "data/raw/fastq/{run}"
+    output:
+        trim=temp(directory("trim/{run}")),
+        json="qc/fastp/{run}.json"
+    threads: config["threads"]["fastp"]
+    priority: 5
+    log: "logs/fastp/{run}.log"
+    shell: "scripts/run_fastp.sh {input} {output.trim} {output.json} {threads} > {log} 2>&1"
+
+rule salmon:
+    input:
+        trim="trim/{run}",
+        idx=config["paths"]["index"]
+    output: "quant/{run}/quant.genes.sf"
+    threads: config["threads"]["salmon"]
+    priority: 10
+    log: "logs/salmon/{run}.log"
+    shell: "scripts/run_salmon.sh {input.idx} {input.trim} quant/{wildcards.run} {threads} > {log} 2>&1"
