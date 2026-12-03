@@ -3,3 +3,6 @@ timestamp	study	status	detail
 2026-11-19T15:15:38+00:00	GSE42983	DONE	KeyError: "['sample_id'] not in index"
 2026-11-19T15:15:38+00:00	GSE226082	START	
 2026-11-19T16:00:13+00:00	GSE226082	PAUSED	stopped manually to free disk (temp reads deleted); resume with scripts/run_pipeline.sh
+2026-11-19T16:19:27+00:00	GSE42983	START	
+2026-11-19T16:19:38+00:00	GSE42983	DONE	GSE42983: 18 samples, 6571 genes, 0 excluded, median mapping 0.877, median assigned 15292566, libtypes ['U'], PC1/PC2 var 0.83/0.07, runs not quantified: 0
+2026-11-19T16:19:38+00:00	GSE226082	START	

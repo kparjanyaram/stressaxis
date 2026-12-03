@@ -35,3 +35,5 @@ fastp	all_sections	SRR636647	/home/parjanyaram/stressaxis/qc/fastp/SRR636647.jso
 fastp	all_sections	SRR636648	/home/parjanyaram/stressaxis/qc/fastp/SRR636648.json
 fastp	all_sections	SRR636649	/home/parjanyaram/stressaxis/qc/fastp/SRR636649.json
 fastp	all_sections	SRR636650	/home/parjanyaram/stressaxis/qc/fastp/SRR636650.json
+fastp	all_sections	SRR23617096	/home/parjanyaram/stressaxis/qc/fastp/SRR23617096.json
+fastp	all_sections	SRR23617097	/home/parjanyaram/stressaxis/qc/fastp/SRR23617097.json

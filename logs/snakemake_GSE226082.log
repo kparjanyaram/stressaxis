@@ -3,26 +3,26 @@ Assuming unrestricted shared filesystem usage.
 
 SNAKEMAKE
 =========
-  Date: 2026-11-19 15:15:40
-  Workflow ID: 7cabb5e1-45a9-49b6-a11e-40ebb8f4c6b0
+  Date: 2026-11-19 16:19:40
+  Workflow ID: a8dd8658-e6f1-4872-b810-b0d7635f2c1a
   Platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
   Host: Ram
   User: parjanyaram
   Snakemake version: 9.27.2
   Python version: 3.11.16 | packaged by conda-forge | (main, Aug 21 2026, 22:44:51) [GCC 14.4.0]
-  Command: /home/parjanyaram/micromamba/envs/stressaxis-ngs/bin/snakemake -s workflow/Snakefile -j 10 --resources dl=3 --config study=GSE226082 --keep-going --rerun-incomplete --latency-wait 30
+  Command: /home/parjanyaram/micromamba/envs/stressaxis-ngs/bin/snakemake -s workflow/Snakefile -j 6 --resources dl=1 --config study=GSE226082 --keep-going --rerun-incomplete --latency-wait 30
   Snakefile: /home/parjanyaram/stressaxis/workflow/Snakefile
   Base directory: /home/parjanyaram/stressaxis/workflow
   Run directory: /home/parjanyaram/stressaxis
   Working directory: /home/parjanyaram/stressaxis
   Config file(s): ['config/config.yaml']
-  Config MD5: 199aa7f23abed51028729b689db437be
+  Config MD5: 2ec3901d4e0aed4c65f9d9b62ec95d10
 
 Building DAG of jobs...
 Using shell: /usr/bin/bash
-Provided cores: 10
+Provided cores: 6
 Rules claiming more threads will be scaled down.
-Provided resources: dl=Resource("dl", 3)
+Provided resources: dl=Resource("dl", 1)
 Job stats:
 job         count
 --------  -------
@@ -33,140 +33,15 @@ all             1
 total          25
 
 Select jobs to execute...
-Execute 3 jobs...
+Execute 1 jobs...
 
-[Thu Nov 19 15:15:41 2026]
-localrule download:
-    output: data/raw/fastq/SRR23617097
-    log: logs/download/SRR23617097.log
-    jobid: 9
-    reason: Missing output files: data/raw/fastq/SRR23617097
-    wildcards: run=SRR23617097
-    threads: 2
-    resources: tmpdir=/tmp, dl=1
-[Thu Nov 19 15:15:41 2026]
-localrule download:
-    output: data/raw/fastq/SRR23617096
-    log: logs/download/SRR23617096.log
-    jobid: 12
-    reason: Missing output files: data/raw/fastq/SRR23617096
-    wildcards: run=SRR23617096
-    threads: 2
-    resources: tmpdir=/tmp, dl=1
-[Thu Nov 19 15:15:41 2026]
-localrule download:
-    output: data/raw/fastq/SRR23617095
-    log: logs/download/SRR23617095.log
-    jobid: 15
-    reason: Missing output files: data/raw/fastq/SRR23617095
-    wildcards: run=SRR23617095
-    threads: 2
-    resources: tmpdir=/tmp, dl=1
-Select jobs to execute...
-[Thu Nov 19 15:30:00 2026]
-Finished jobid: 9 (Rule: download)
-1 of 25 steps (4%) done
-Execute 2 jobs...
-
-[Thu Nov 19 15:30:00 2026]
-localrule fastp:
-    input: data/raw/fastq/SRR23617097
-    output: trim/SRR23617097, qc/fastp/SRR23617097.json
-    log: logs/fastp/SRR23617097.log
-    jobid: 8
-    reason: Missing output files: trim/SRR23617097; Input files updated by another job: data/raw/fastq/SRR23617097
-    wildcards: run=SRR23617097
-    priority: 5
-    threads: 4
-    resources: tmpdir=/tmp
-[Thu Nov 19 15:30:00 2026]
+[Thu Nov 19 16:19:41 2026]
 localrule download:
     output: data/raw/fastq/SRR23617098
     log: logs/download/SRR23617098.log
     jobid: 6
     reason: Missing output files: data/raw/fastq/SRR23617098
     wildcards: run=SRR23617098
-    threads: 2
-    resources: tmpdir=/tmp, dl=1
-Select jobs to execute...
-[Thu Nov 19 15:33:58 2026]
-Finished jobid: 12 (Rule: download)
-2 of 25 steps (8%) done
-Execute 1 jobs...
-
-[Thu Nov 19 15:33:58 2026]
-localrule download:
-    output: data/raw/fastq/SRR23617099
-    log: logs/download/SRR23617099.log
-    jobid: 3
-    reason: Missing output files: data/raw/fastq/SRR23617099
-    wildcards: run=SRR23617099
-    threads: 2
-    resources: tmpdir=/tmp, dl=1
-Select jobs to execute...
-[Thu Nov 19 15:35:50 2026]
-Finished jobid: 8 (Rule: fastp)
-3 of 25 steps (12%) done
-Removing temporary output data/raw/fastq/SRR23617097.
-Execute 1 jobs...
-
-[Thu Nov 19 15:35:52 2026]
-localrule fastp:
-    input: data/raw/fastq/SRR23617096
-    output: trim/SRR23617096, qc/fastp/SRR23617096.json
-    log: logs/fastp/SRR23617096.log
-    jobid: 11
-    reason: Missing output files: trim/SRR23617096; Input files updated by another job: data/raw/fastq/SRR23617096
-    wildcards: run=SRR23617096
-    priority: 5
-    threads: 4
-    resources: tmpdir=/tmp
-Select jobs to execute...
-[Thu Nov 19 15:39:25 2026]
-Finished jobid: 15 (Rule: download)
-4 of 25 steps (16%) done
-Execute 1 jobs...
-
-[Thu Nov 19 15:39:26 2026]
-localrule download:
-    output: data/raw/fastq/SRR23617092
-    log: logs/download/SRR23617092.log
-    jobid: 24
-    reason: Missing output files: data/raw/fastq/SRR23617092
-    wildcards: run=SRR23617092
-    threads: 2
-    resources: tmpdir=/tmp, dl=1
-Select jobs to execute...
-[Thu Nov 19 15:42:22 2026]
-Finished jobid: 11 (Rule: fastp)
-5 of 25 steps (20%) done
-Removing temporary output data/raw/fastq/SRR23617096.
-Execute 1 jobs...
-
-[Thu Nov 19 15:42:26 2026]
-localrule fastp:
-    input: data/raw/fastq/SRR23617095
-    output: trim/SRR23617095, qc/fastp/SRR23617095.json
-    log: logs/fastp/SRR23617095.log
-    jobid: 14
-    reason: Missing output files: trim/SRR23617095; Input files updated by another job: data/raw/fastq/SRR23617095
-    wildcards: run=SRR23617095
-    priority: 5
-    threads: 4
-    resources: tmpdir=/tmp
-Select jobs to execute...
-[Thu Nov 19 15:49:17 2026]
-Finished jobid: 6 (Rule: download)
-6 of 25 steps (24%) done
-Execute 1 jobs...
-
-[Thu Nov 19 15:49:19 2026]
-localrule download:
-    output: data/raw/fastq/SRR23617094
-    log: logs/download/SRR23617094.log
-    jobid: 18
-    reason: Missing output files: data/raw/fastq/SRR23617094
-    wildcards: run=SRR23617094
     threads: 2
     resources: tmpdir=/tmp, dl=1
 Select jobs to execute...
