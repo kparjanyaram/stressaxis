@@ -216,5 +216,5 @@
 		"overrepresented_sequences": {
 		}
 	},
-	"command": "fastp -i data/raw/fastq/SRR23617096/SRR23617096.fastq -o trim/SRR23617096/R1.trim.fq.gz -j qc/fastp/SRR23617096.json -h qc/fastp/SRR23617096.html -w 4 -R SRR23617096 -z 1 "
+	"command": "fastp -i data/raw/fastq/SRR23617096/SRR23617096.fastq -o trim/SRR23617096/R1.trim.fq.gz -j qc/fastp/SRR23617096.json -h qc/fastp/SRR23617096.html -w 3 -R SRR23617096 -z 1 "
 }

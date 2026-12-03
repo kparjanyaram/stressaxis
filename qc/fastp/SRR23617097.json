@@ -32,7 +32,7 @@
 		"too_long_reads": 0
 	},
 	"duplication": {
-		"rate": 0.752075
+		"rate": 0.752074
 	},
 	"read1_before_filtering": {
 		"total_reads": 90472842,
@@ -216,5 +216,5 @@
 		"overrepresented_sequences": {
 		}
 	},
-	"command": "fastp -i data/raw/fastq/SRR23617097/SRR23617097.fastq -o trim/SRR23617097/R1.trim.fq.gz -j qc/fastp/SRR23617097.json -h qc/fastp/SRR23617097.html -w 4 -R SRR23617097 -z 1 "
+	"command": "fastp -i data/raw/fastq/SRR23617097/SRR23617097.fastq -o trim/SRR23617097/R1.trim.fq.gz -j qc/fastp/SRR23617097.json -h qc/fastp/SRR23617097.html -w 3 -R SRR23617097 -z 1 "
 }

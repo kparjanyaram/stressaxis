@@ -6,3 +6,10 @@ timestamp	study	status	detail
 2026-11-19T16:19:27+00:00	GSE42983	START	
 2026-11-19T16:19:38+00:00	GSE42983	DONE	GSE42983: 18 samples, 6571 genes, 0 excluded, median mapping 0.877, median assigned 15292566, libtypes ['U'], PC1/PC2 var 0.83/0.07, runs not quantified: 0
 2026-11-19T16:19:38+00:00	GSE226082	START	
+2026-12-03T14:10:58+00:00	GSE42983	START	
+2026-12-03T14:11:11+00:00	GSE42983	DONE	GSE42983: 18 samples, 6571 genes, 0 excluded, median mapping 0.877, median assigned 15292566, libtypes ['U'], PC1/PC2 var 0.83/0.07, runs not quantified: 0
+2026-12-03T14:11:11+00:00	GSE226082	START	
+2026-12-03T17:08:50+00:00	GSE226082	DONE	IndexError: index 0 is out of bounds for axis 1 with size 0
+2026-12-03T17:08:50+00:00	PRJNA435567	START	
+2026-12-03T17:09:36+00:00	GSE226082	NOTE	all 8 runs quantified; aggregate failed: all samples excluded by min_salmon_mapping_rate 0.50 (mapping 0.147-0.201, assigned 16.7-36.6M); no counts table written; needs decision
+2026-12-03T17:09:36+00:00	PRJNA435567	PAUSED	stopped manually at user request right after GSE226082 (3 Dec, ~22:39 IST); nothing processed; resume with scripts/run_pipeline.sh
