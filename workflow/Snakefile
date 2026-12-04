@@ -22,7 +22,7 @@ rule download:
         urls=lambda w: runs.loc[w.run, "fastq_https"],
         md5=lambda w: runs.loc[w.run, "fastq_md5"],
         n=lambda w: runs.loc[w.run, "read_count"]
-    threads: 2
+    threads: 5   # fasterq-dump threads; raised from 2 on 4 Dec (CPU-bound, low memory)
     resources: dl=1
     retries: 2
     log: "logs/download/{run}.log"
