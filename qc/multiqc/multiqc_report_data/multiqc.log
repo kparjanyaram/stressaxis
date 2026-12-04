@@ -1,402 +1,852 @@
-[2026-12-03 17:08:43,398] root                                               [DEBUG  ]  Logging to file: /tmp/tmp1zixjmdf/multiqc.log
-[2026-12-03 17:08:43,398] multiqc.core.update_config                         [DEBUG  ]  This is MultiQC v1.35
-[2026-12-03 17:08:43,399] multiqc.core.update_config                         [DEBUG  ]  Running Python 3.11.16 | packaged by conda-forge | (main, Aug 21 2026, 22:44:51) [GCC 14.4.0]
-[2026-12-03 17:08:43,412] urllib3.connectionpool                             [DEBUG  ]  Starting new HTTPS connection (1): api.multiqc.info:443
-[2026-12-03 17:08:44,245] urllib3.connectionpool                             [DEBUG  ]  https://api.multiqc.info:443 "GET /version?version_multiqc=1.35&version_python=3.11.16&operating_system=Linux&is_docker=False&is_singularity=False&is_conda=True&is_uv=False&is_ci=False&is_notebook=False&ai_summary=False&ai_summary_full=False&ai_provider=seqera HTTP/1.1" 200 178
-[2026-12-03 17:08:44,246] multiqc.core.version_check                         [DEBUG  ]  Latest MultiQC version is v1.35, released 2026-05-13
-[2026-12-03 17:08:44,248] multiqc.multiqc                                    [DEBUG  ]  Working dir : /home/parjanyaram/stressaxis
-[2026-12-03 17:08:44,248] multiqc.multiqc                                    [DEBUG  ]  Template    : default
-[2026-12-03 17:08:44,255] multiqc.multiqc                                    [DEBUG  ]  Command used: /home/parjanyaram/micromamba/envs/stressaxis-ngs/bin/multiqc qc/fastp quant -o qc/multiqc -f -q -n multiqc_report.html
-[2026-12-03 17:08:44,256] multiqc.core.file_search                           [INFO   ]  Search path: /home/parjanyaram/stressaxis/qc/fastp
-[2026-12-03 17:08:44,256] multiqc.core.file_search                           [INFO   ]  Search path: /home/parjanyaram/stressaxis/quant
-[2026-12-03 17:08:44,257] multiqc.core.file_search                           [DEBUG  ]  Analysing modules: bases2fastq, cellranger_arc, cells2stats, deacon, hicstuff, hifi_trimmer, methurator, ribotish, ribowaltz, riker, seqkit, sompy, xenium, custom_content, ccs, ngsderive, purple, conpair, isoseq, lima, peddy, percolator, haplocheck, somalier, methylqa, mosdepth, phantompeakqualtools, qualimap, bamdst, preseq, hifiasm, quast, qorts, rna_seqc, rockhopper, rsem, rseqc, busco, checkm, bustools, goleft_indexcov, gffcompare, disambiguate, supernova, deeptools, sargasso, verifybamid, mirtrace, happy, mirtop, glimpse, gopeaks, homer, hops, macs2, theta2, snpeff, gatk, htseq, bcftools, featurecounts, fgbio, dragen, dragen_fastqc, dedup, pbmarkdup, damageprofiler, mapdamage, biobambam2, jcvi, mtnucratio, picard, vep, bakta, prokka, checkm2, qc3C, nanoq, nanostat, samblaster, samtools, bamtools, sambamba, ngsbits, pairtools, sexdeterrmine, seqera_cli, eigenstratdatabasetools, jellyfish, vcftools, longranger, stacks, varscan2, snippy, umicollapse, umitools, truvari, megahit, sincei, ganon, gtdbtk, bbmap, bismark, biscuit, diamond, hicexplorer, hicup, hicpro, salmon, kallisto, slamdunk, star, hisat2, tophat, bowtie2, bowtie1, hostile, cellranger, checkatlas, snpsplit, odgi, vg, pangolin, nextclade, freyja, humid, kat, leehom, librarian, nonpareil, adapterremoval, bbduk, clipandmerge, cutadapt, trim_galore, flexbar, sourmash, kaiju, kraken, malt, motus, trimmomatic, sickle, skewer, sortmerna, biobloomtools, seqfu, fastq_screen, fastqe, afterqc, fastp, fastqc, sequali, filtlong, prinseqplusplus, pychopper, porechop, pycoqc, minionqc, anglerfish, multivcfanalyzer, clusterflow, checkqc, bcl2fastq, bclconvert, interop, ivar, flash, seqyclean, optitype, whatshap, spaceranger, xenome, xengsort, metaphlan, sylphtax, seqwho, telseq, ataqv, mgikit, mosaicatcher, software_versions
-[2026-12-03 17:08:44,257] multiqc.core.file_search                           [DEBUG  ]  Search keys: adapterremoval, afterqc, anglerfish, ataqv, bakta, bamdst, bamtools, bases2fastq, bbduk, bbmap, bcftools, bcl2fastq, bclconvert, biobambam2, biobloomtools, biscuit, bismark, bowtie1, bowtie2, busco, bustools, ccs, cellranger, cellranger_arc, cells2stats, checkatlas, checkm, checkm2, checkqc, clipandmerge, clusterflow, conpair, custom_content, cutadapt, damageprofiler, deacon, dedup, deeptools, diamond, disambiguate, dragen, dragen_fastqc, eigenstratdatabasetools, fastp, fastq_screen, fastqc, fastqe, featurecounts, fgbio, filtlong, flash, flexbar, freyja, ganon, gatk, gffcompare, glimpse, goleft_indexcov, gopeaks, gtdbtk, haplocheck, happy, hicexplorer, hicpro, hicstuff, hicup, hifi_trimmer, hifiasm, hisat2, homer, hops, hostile, htseq, humid, interop, isoseq, ivar, jcvi, jellyfish, kaiju, kallisto, kat, kraken, leehom, librarian, lima, longranger, macs2, malt, mapdamage, megahit, metaphlan, methurator, methylqa, mgikit, minionqc, mirtop, mirtrace, mosaicatcher, mosdepth, motus, mtnucratio, multiqc_data, multivcfanalyzer, nanoq, nanostat, nextclade, ngsbits, ngsderive, nonpareil, odgi, optitype, pairtools, pangolin, pbmarkdup, peddy, percolator, phantompeakqualtools, picard, porechop, preseq, prinseqplusplus, prokka, purple, pychopper, pycoqc, qc3C, qorts, qualimap, quast, ribotish, ribowaltz, riker, rna_seqc, rockhopper, rsem, rseqc, salmon, sambamba, samblaster, samtools, sargasso, seqera_cli, seqfu, seqkit, sequali, seqwho, seqyclean, sexdeterrmine, sickle, sincei, skewer, slamdunk, snippy, snpeff, snpsplit, software_versions, somalier, sompy, sortmerna, sourmash, spaceranger, stacks, star, supernova, sylphtax, telseq, theta2, tophat, trim_galore, trimmomatic, truvari, umicollapse, umitools, varscan2, vcftools, vep, verifybamid, vg, whatshap, xengsort, xenium, xenome
-[2026-12-03 17:08:46,280] multiqc.report                                     [DEBUG  ]  Summary of files that were skipped by the search: |skipped_module_specific_max_filesize: 260|, |skipped_no_match: 364|, |skipped_ignore_pattern: 26|
-[2026-12-03 17:08:46,286] multiqc.core.exec_modules                          [DEBUG  ]  Running module: custom_content
-[2026-12-03 17:08:46,291] multiqc.core.exec_modules                          [DEBUG  ]  No samples found: custom_content
-[2026-12-03 17:08:46,292] multiqc.core.exec_modules                          [DEBUG  ]  Running module: salmon
-[2026-12-03 17:08:46,419] multiqc.modules.salmon.salmon                      [INFO   ]  Found 26 meta reports
-[2026-12-03 17:08:46,422] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_salmon.txt
-[2026-12-03 17:08:46,428] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_salmon.json
-[2026-12-03 17:08:46,428] multiqc.modules.salmon.salmon                      [INFO   ]  Found 26 fragment length distributions
-[2026-12-03 17:08:46,428] multiqc.modules.salmon.salmon                      [INFO   ]  Found 26 library format counts reports
-[2026-12-03 17:08:46,761] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for salmon_plot: found old_data = False
-[2026-12-03 17:08:46,761] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for salmon_plot: no old data or empty, using new data only
-[2026-12-03 17:08:47,813] multiqc.base_module                                [DEBUG  ]  salmon: deleting attribute self.salmon_meta
-[2026-12-03 17:08:47,813] multiqc.base_module                                [DEBUG  ]  salmon: deleting attribute self.salmon_fld
-[2026-12-03 17:08:47,814] multiqc.base_module                                [DEBUG  ]  salmon: deleting attribute self.salmon_lfc
-[2026-12-03 17:08:47,814] multiqc.core.exec_modules                          [DEBUG  ]  Running module: fastp
-[2026-12-03 17:08:47,948] multiqc.modules.fastp.fastp                        [INFO   ]  Found 26 reports
-[2026-12-03 17:08:47,948] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636633'
-[2026-12-03 17:08:47,948] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636633
-[2026-12-03 17:08:47,948] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636633
-[2026-12-03 17:08:47,948] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636633
-[2026-12-03 17:08:47,948] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636633
-[2026-12-03 17:08:47,948] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636633
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636633
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636633
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636633
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636633
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636633
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636633
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636633
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636634'
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636634
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636634
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636634
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636634
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636634
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636634
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636634
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636634
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636634
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636634
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636634
-[2026-12-03 17:08:47,949] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636634
-[2026-12-03 17:08:47,950] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636635'
-[2026-12-03 17:08:47,950] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636635
-[2026-12-03 17:08:47,950] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636635
-[2026-12-03 17:08:47,950] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636635
-[2026-12-03 17:08:47,950] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636635
-[2026-12-03 17:08:47,950] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636635
-[2026-12-03 17:08:47,950] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636635
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636635
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636635
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636635
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636635
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636635
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636635
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636636'
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636636
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636636
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636636
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636636
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636636
-[2026-12-03 17:08:47,951] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636636
-[2026-12-03 17:08:47,952] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636636
-[2026-12-03 17:08:47,952] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636636
-[2026-12-03 17:08:47,952] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636636
-[2026-12-03 17:08:47,952] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636636
-[2026-12-03 17:08:47,952] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636636
-[2026-12-03 17:08:47,952] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636636
-[2026-12-03 17:08:47,952] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636637
-[2026-12-03 17:08:47,952] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636637
-[2026-12-03 17:08:47,952] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636637
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636637
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636637
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636637
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636637
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636637
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636637
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636637
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636637
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636638'
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636638
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636638
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636638
-[2026-12-03 17:08:47,953] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636638
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636638
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636638
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636638
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636638
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636638
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636638
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636638
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636638
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636639'
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636639
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636639
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636639
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636639
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636639
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636639
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636639
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636639
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636639
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636639
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636639
-[2026-12-03 17:08:47,954] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636639
-[2026-12-03 17:08:47,955] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636640
-[2026-12-03 17:08:47,955] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636640
-[2026-12-03 17:08:47,955] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636640
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636640
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636640
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636640
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636640
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636640
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636640
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636640
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636640
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636641
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636641
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636641
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636641
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636641
-[2026-12-03 17:08:47,956] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636641
-[2026-12-03 17:08:47,957] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636641
-[2026-12-03 17:08:47,957] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636641
-[2026-12-03 17:08:47,957] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636641
-[2026-12-03 17:08:47,957] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636641
-[2026-12-03 17:08:47,957] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636641
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636642'
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636642
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636642
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636642
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636642
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636642
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636642
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636642
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636642
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636642
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636642
-[2026-12-03 17:08:47,959] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636642
-[2026-12-03 17:08:47,960] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636642
-[2026-12-03 17:08:47,960] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636643'
-[2026-12-03 17:08:47,960] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636643
-[2026-12-03 17:08:47,960] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636643
-[2026-12-03 17:08:47,960] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636643
-[2026-12-03 17:08:47,960] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636643
-[2026-12-03 17:08:47,960] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636643
-[2026-12-03 17:08:47,960] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636643
-[2026-12-03 17:08:47,960] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636643
-[2026-12-03 17:08:47,960] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636643
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636643
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636643
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636643
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636643
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636644
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636644
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636644
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636644
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636644
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636644
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636644
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636644
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636644
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636644
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636644
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636645
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636645
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636645
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636645
-[2026-12-03 17:08:47,961] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636645
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636645
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636645
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636645
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636645
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636645
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636645
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636646
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636646
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636646
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636646
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636646
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636646
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636646
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636646
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636646
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636646
-[2026-12-03 17:08:47,962] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636646
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636647
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636647
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636647
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636647
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636647
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636647
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636647
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636647
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636647
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636647
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636647
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636648'
-[2026-12-03 17:08:47,963] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636648
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636649'
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636649
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636649
-[2026-12-03 17:08:47,964] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636649
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636649
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636649
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636649
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636649
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636649
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636649
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636649
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636649
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636649
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636650
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636650
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636650
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636650
-[2026-12-03 17:08:47,965] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636650
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636650
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636650
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636650
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636650
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636650
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636650
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617092'
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617092
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617092
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617092
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617092
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617092
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617092
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617092
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617092
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617092
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617092
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617092
-[2026-12-03 17:08:47,966] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617092
-[2026-12-03 17:08:47,967] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617093'
-[2026-12-03 17:08:47,967] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617093
-[2026-12-03 17:08:47,967] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617093
-[2026-12-03 17:08:47,967] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617093
-[2026-12-03 17:08:47,967] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617093
-[2026-12-03 17:08:47,967] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617093
-[2026-12-03 17:08:47,967] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617093
-[2026-12-03 17:08:47,967] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617093
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617093
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617093
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617093
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617093
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617093
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617094'
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617094
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617094
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617094
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617094
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617094
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617094
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617094
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617094
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617094
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617094
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617094
-[2026-12-03 17:08:47,968] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617094
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617095'
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617095
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617096'
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617096
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617096
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617096
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617096
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617096
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617096
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617096
-[2026-12-03 17:08:47,969] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617096
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617096
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617096
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617096
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617096
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617097'
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617097
-[2026-12-03 17:08:47,970] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617098'
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617098
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617099'
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617099
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617099
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617099
-[2026-12-03 17:08:47,971] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617099
-[2026-12-03 17:08:47,972] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617099
-[2026-12-03 17:08:47,972] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617099
-[2026-12-03 17:08:47,972] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617099
-[2026-12-03 17:08:47,972] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617099
-[2026-12-03 17:08:47,972] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617099
-[2026-12-03 17:08:47,972] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617099
-[2026-12-03 17:08:47,972] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617099
-[2026-12-03 17:08:47,972] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617099
-[2026-12-03 17:08:48,102] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastp.txt
-[2026-12-03 17:08:48,281] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastp.json
-[2026-12-03 17:08:48,282] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_filtered_reads_plot: found old_data = False
-[2026-12-03 17:08:48,282] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_filtered_reads_plot: no old data or empty, using new data only
-[2026-12-03 17:08:48,317] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-duprates-plot: found old_data = False
-[2026-12-03 17:08:48,317] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-duprates-plot: no old data or empty, using new data only
-[2026-12-03 17:08:48,318] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-insert-size-plot: found old_data = False
-[2026-12-03 17:08:48,318] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-insert-size-plot: no old data or empty, using new data only
-[2026-12-03 17:08:48,333] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-quality-plot: found old_data = False
-[2026-12-03 17:08:48,333] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-quality-plot: no old data or empty, using new data only
-[2026-12-03 17:08:48,372] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-gc-plot: found old_data = False
-[2026-12-03 17:08:48,372] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-gc-plot: no old data or empty, using new data only
-[2026-12-03 17:08:48,406] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-n-plot: found old_data = False
-[2026-12-03 17:08:48,407] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-n-plot: no old data or empty, using new data only
-[2026-12-03 17:08:48,522] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_overrepresented_sequences_plot: found old_data = False
-[2026-12-03 17:08:48,522] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_overrepresented_sequences_plot: no old data or empty, using new data only
-[2026-12-03 17:08:48,525] multiqc.plots.table_object                         [DEBUG  ]  Table key 'samples' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
-[2026-12-03 17:08:48,526] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_count' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
-[2026-12-03 17:08:48,526] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_percent' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
-[2026-12-03 17:08:48,526] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_top_overrepresented_sequences_table: found old_data = False
-[2026-12-03 17:08:48,527] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_top_overrepresented_sequences_table: no old data or empty, using new data only
-[2026-12-03 17:08:48,530] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_data
-[2026-12-03 17:08:48,530] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_duplication_plotdata
-[2026-12-03 17:08:48,530] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_insert_size_data
-[2026-12-03 17:08:48,530] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_all_data
-[2026-12-03 17:08:48,532] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_qual_plotdata
-[2026-12-03 17:08:48,532] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_gc_content_data
-[2026-12-03 17:08:48,532] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_n_content_data
-[2026-12-03 17:08:48,532] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_overrepresented_sequences
-[2026-12-03 17:08:48,533] multiqc.core.software_versions                     [DEBUG  ]  Reading software versions from config.software_versions
-[2026-12-03 17:08:48,543] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_software_versions.txt
-[2026-12-03 17:08:48,544] multiqc.core.write_results                         [DEBUG  ]  Rendering plots
-[2026-12-03 17:08:48,573] multiqc.plots.table_object                         [DEBUG  ]  Table key 'before_filtering_read2_mean_length' not found in data for 'general_stats_table'. Skipping. Check for possible typos between data keys and header keys
-[2026-12-03 17:08:48,580] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for general_stats_table: found old_data = False
-[2026-12-03 17:08:48,580] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for general_stats_table: no old data or empty, using new data only
-[2026-12-03 17:08:48,747] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_general_stats.txt
-[2026-12-03 17:08:48,749] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_general_stats.json
-[2026-12-03 17:08:48,777] multiqc.core.ai                                    [DEBUG  ]  Saved AI prompt to multiqc_data/llms-full.txt
-[2026-12-03 17:08:48,789] multiqc.core.write_results                         [DEBUG  ]  Exporting plot data to files
-[2026-12-03 17:08:48,813] multiqc.report                                     [DEBUG  ]  Wrote data file salmon_plot.txt
-[2026-12-03 17:08:48,815] multiqc.report                                     [DEBUG  ]  Wrote data file fastp_filtered_reads_plot.txt
-[2026-12-03 17:08:48,817] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_1_Before_filtering.txt
-[2026-12-03 17:08:48,820] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_1_After_filtering.txt
-[2026-12-03 17:08:48,823] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_1_Before_filtering.txt
-[2026-12-03 17:08:48,828] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_1_After_filtering.txt
-[2026-12-03 17:08:48,831] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_1_Before_filtering.txt
-[2026-12-03 17:08:48,834] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_1_After_filtering.txt
-[2026-12-03 17:08:48,834] multiqc.core.write_results                         [DEBUG  ]  Moving data file from '/tmp/tmp1zixjmdf/multiqc_data' to '/home/parjanyaram/stressaxis/qc/multiqc/multiqc_report_data'
-[2026-12-03 17:08:49,637] multiqc.core.write_results                         [INFO   ]  Data        : qc/multiqc/multiqc_report_data   (overwritten)
-[2026-12-03 17:08:49,781] multiqc.core.write_results                         [DEBUG  ]  Compressing plot data
-[2026-12-03 17:08:50,226] multiqc.core.write_results                         [INFO   ]  Report      : qc/multiqc/multiqc_report.html   (overwritten)
+[2026-12-04 14:13:43,747] root                                               [DEBUG  ]  Logging to file: /tmp/tmp2c96dq1_/multiqc.log
+[2026-12-04 14:13:43,747] multiqc.core.update_config                         [DEBUG  ]  This is MultiQC v1.35
+[2026-12-04 14:13:43,747] multiqc.core.update_config                         [DEBUG  ]  Running Python 3.11.16 | packaged by conda-forge | (main, Aug 21 2026, 22:44:51) [GCC 14.4.0]
+[2026-12-04 14:13:43,752] urllib3.connectionpool                             [DEBUG  ]  Starting new HTTPS connection (1): api.multiqc.info:443
+[2026-12-04 14:13:44,232] urllib3.connectionpool                             [DEBUG  ]  https://api.multiqc.info:443 "GET /version?version_multiqc=1.35&version_python=3.11.16&operating_system=Linux&is_docker=False&is_singularity=False&is_conda=True&is_uv=False&is_ci=False&is_notebook=False&ai_summary=False&ai_summary_full=False&ai_provider=seqera HTTP/1.1" 200 178
+[2026-12-04 14:13:44,233] multiqc.core.version_check                         [DEBUG  ]  Latest MultiQC version is v1.35, released 2026-05-13
+[2026-12-04 14:13:44,234] multiqc.multiqc                                    [DEBUG  ]  Working dir : /home/parjanyaram/stressaxis
+[2026-12-04 14:13:44,234] multiqc.multiqc                                    [DEBUG  ]  Template    : default
+[2026-12-04 14:13:44,235] multiqc.multiqc                                    [DEBUG  ]  Command used: /home/parjanyaram/micromamba/envs/stressaxis-ngs/bin/multiqc qc/fastp quant -o qc/multiqc -f -q -n multiqc_report.html
+[2026-12-04 14:13:44,235] multiqc.core.file_search                           [INFO   ]  Search path: /home/parjanyaram/stressaxis/qc/fastp
+[2026-12-04 14:13:44,235] multiqc.core.file_search                           [INFO   ]  Search path: /home/parjanyaram/stressaxis/quant
+[2026-12-04 14:13:44,236] multiqc.core.file_search                           [DEBUG  ]  Analysing modules: bases2fastq, cellranger_arc, cells2stats, deacon, hicstuff, hifi_trimmer, methurator, ribotish, ribowaltz, riker, seqkit, sompy, xenium, custom_content, ccs, ngsderive, purple, conpair, isoseq, lima, peddy, percolator, haplocheck, somalier, methylqa, mosdepth, phantompeakqualtools, qualimap, bamdst, preseq, hifiasm, quast, qorts, rna_seqc, rockhopper, rsem, rseqc, busco, checkm, bustools, goleft_indexcov, gffcompare, disambiguate, supernova, deeptools, sargasso, verifybamid, mirtrace, happy, mirtop, glimpse, gopeaks, homer, hops, macs2, theta2, snpeff, gatk, htseq, bcftools, featurecounts, fgbio, dragen, dragen_fastqc, dedup, pbmarkdup, damageprofiler, mapdamage, biobambam2, jcvi, mtnucratio, picard, vep, bakta, prokka, checkm2, qc3C, nanoq, nanostat, samblaster, samtools, bamtools, sambamba, ngsbits, pairtools, sexdeterrmine, seqera_cli, eigenstratdatabasetools, jellyfish, vcftools, longranger, stacks, varscan2, snippy, umicollapse, umitools, truvari, megahit, sincei, ganon, gtdbtk, bbmap, bismark, biscuit, diamond, hicexplorer, hicup, hicpro, salmon, kallisto, slamdunk, star, hisat2, tophat, bowtie2, bowtie1, hostile, cellranger, checkatlas, snpsplit, odgi, vg, pangolin, nextclade, freyja, humid, kat, leehom, librarian, nonpareil, adapterremoval, bbduk, clipandmerge, cutadapt, trim_galore, flexbar, sourmash, kaiju, kraken, malt, motus, trimmomatic, sickle, skewer, sortmerna, biobloomtools, seqfu, fastq_screen, fastqe, afterqc, fastp, fastqc, sequali, filtlong, prinseqplusplus, pychopper, porechop, pycoqc, minionqc, anglerfish, multivcfanalyzer, clusterflow, checkqc, bcl2fastq, bclconvert, interop, ivar, flash, seqyclean, optitype, whatshap, spaceranger, xenome, xengsort, metaphlan, sylphtax, seqwho, telseq, ataqv, mgikit, mosaicatcher, software_versions
+[2026-12-04 14:13:44,236] multiqc.core.file_search                           [DEBUG  ]  Search keys: adapterremoval, afterqc, anglerfish, ataqv, bakta, bamdst, bamtools, bases2fastq, bbduk, bbmap, bcftools, bcl2fastq, bclconvert, biobambam2, biobloomtools, biscuit, bismark, bowtie1, bowtie2, busco, bustools, ccs, cellranger, cellranger_arc, cells2stats, checkatlas, checkm, checkm2, checkqc, clipandmerge, clusterflow, conpair, custom_content, cutadapt, damageprofiler, deacon, dedup, deeptools, diamond, disambiguate, dragen, dragen_fastqc, eigenstratdatabasetools, fastp, fastq_screen, fastqc, fastqe, featurecounts, fgbio, filtlong, flash, flexbar, freyja, ganon, gatk, gffcompare, glimpse, goleft_indexcov, gopeaks, gtdbtk, haplocheck, happy, hicexplorer, hicpro, hicstuff, hicup, hifi_trimmer, hifiasm, hisat2, homer, hops, hostile, htseq, humid, interop, isoseq, ivar, jcvi, jellyfish, kaiju, kallisto, kat, kraken, leehom, librarian, lima, longranger, macs2, malt, mapdamage, megahit, metaphlan, methurator, methylqa, mgikit, minionqc, mirtop, mirtrace, mosaicatcher, mosdepth, motus, mtnucratio, multiqc_data, multivcfanalyzer, nanoq, nanostat, nextclade, ngsbits, ngsderive, nonpareil, odgi, optitype, pairtools, pangolin, pbmarkdup, peddy, percolator, phantompeakqualtools, picard, porechop, preseq, prinseqplusplus, prokka, purple, pychopper, pycoqc, qc3C, qorts, qualimap, quast, ribotish, ribowaltz, riker, rna_seqc, rockhopper, rsem, rseqc, salmon, sambamba, samblaster, samtools, sargasso, seqera_cli, seqfu, seqkit, sequali, seqwho, seqyclean, sexdeterrmine, sickle, sincei, skewer, slamdunk, snippy, snpeff, snpsplit, software_versions, somalier, sompy, sortmerna, sourmash, spaceranger, stacks, star, supernova, sylphtax, telseq, theta2, tophat, trim_galore, trimmomatic, truvari, umicollapse, umitools, varscan2, vcftools, vep, verifybamid, vg, whatshap, xengsort, xenium, xenome
+[2026-12-04 14:13:46,714] multiqc.report                                     [DEBUG  ]  Summary of files that were skipped by the search: |skipped_module_specific_max_filesize: 680|, |skipped_no_match: 960|, |skipped_ignore_pattern: 68|
+[2026-12-04 14:13:46,719] multiqc.core.exec_modules                          [DEBUG  ]  Running module: custom_content
+[2026-12-04 14:13:46,722] multiqc.core.exec_modules                          [DEBUG  ]  No samples found: custom_content
+[2026-12-04 14:13:46,722] multiqc.core.exec_modules                          [DEBUG  ]  Running module: salmon
+[2026-12-04 14:13:46,816] multiqc.modules.salmon.salmon                      [INFO   ]  Found 68 meta reports
+[2026-12-04 14:13:46,818] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_salmon.txt
+[2026-12-04 14:13:46,823] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_salmon.json
+[2026-12-04 14:13:46,823] multiqc.modules.salmon.salmon                      [INFO   ]  Found 68 fragment length distributions
+[2026-12-04 14:13:46,823] multiqc.modules.salmon.salmon                      [INFO   ]  Found 68 library format counts reports
+[2026-12-04 14:13:47,021] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for salmon_plot: found old_data = False
+[2026-12-04 14:13:47,022] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for salmon_plot: no old data or empty, using new data only
+[2026-12-04 14:13:47,267] multiqc.base_module                                [DEBUG  ]  salmon: deleting attribute self.salmon_meta
+[2026-12-04 14:13:47,267] multiqc.base_module                                [DEBUG  ]  salmon: deleting attribute self.salmon_fld
+[2026-12-04 14:13:47,268] multiqc.base_module                                [DEBUG  ]  salmon: deleting attribute self.salmon_lfc
+[2026-12-04 14:13:47,269] multiqc.core.exec_modules                          [DEBUG  ]  Running module: fastp
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [INFO   ]  Found 68 reports
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636633'
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636633
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636633
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636633
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636633
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636633
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636633
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636633
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636633
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636633
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636633
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636633
+[2026-12-04 14:13:47,370] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636633
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636634'
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636634
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636635'
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636635
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636636'
+[2026-12-04 14:13:47,371] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636636
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636637
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636637
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636637
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636637
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636637
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636637
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636637
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636637
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636637
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636637
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636637
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636638'
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636638
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636638
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636638
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636638
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636638
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636638
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636638
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636638
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636638
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636638
+[2026-12-04 14:13:47,372] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636638
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636638
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636639'
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636639
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636640
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636640
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636640
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636640
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636640
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636640
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636640
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636640
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636640
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636640
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636640
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636641
+[2026-12-04 14:13:47,373] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636641
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636641
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636641
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636641
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636641
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636641
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636641
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636641
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636641
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636641
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636642'
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636642
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636643'
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636643
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636643
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636643
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636643
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636643
+[2026-12-04 14:13:47,374] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636643
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636643
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636643
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636643
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636643
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636643
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636643
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636644
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636644
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636644
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636644
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636644
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636644
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636644
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636644
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636644
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636644
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636644
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636645
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636645
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636645
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636645
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636645
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636645
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636645
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636645
+[2026-12-04 14:13:47,375] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636645
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636645
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636645
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636646
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636646
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636646
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636646
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636646
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636646
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636646
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636646
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636646
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636646
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636646
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636647
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636647
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636647
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636647
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636647
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636647
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636647
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636647
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636647
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636647
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636647
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636648'
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636648
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636648
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636648
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636648
+[2026-12-04 14:13:47,376] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636648
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636648
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636648
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636648
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636648
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636648
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636648
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636648
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR636649'
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636649
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR636650
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR636650
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR636650
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR636650
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR636650
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR636650
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR636650
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR636650
+[2026-12-04 14:13:47,377] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR636650
+[2026-12-04 14:13:47,378] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR636650
+[2026-12-04 14:13:47,378] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR636650
+[2026-12-04 14:13:47,378] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR6761663
+[2026-12-04 14:13:47,378] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR6761663
+[2026-12-04 14:13:47,378] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR6761663
+[2026-12-04 14:13:47,378] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR6761663
+[2026-12-04 14:13:47,378] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR6761664
+[2026-12-04 14:13:47,378] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR6761664
+[2026-12-04 14:13:47,378] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR6761664
+[2026-12-04 14:13:47,379] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR6761664
+[2026-12-04 14:13:47,379] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR6761665
+[2026-12-04 14:13:47,379] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR6761665
+[2026-12-04 14:13:47,379] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR6761665
+[2026-12-04 14:13:47,379] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR6761665
+[2026-12-04 14:13:47,379] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR6761666
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR6761666
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR6761666
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR6761666
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617092'
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617092
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617093'
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617093
+[2026-12-04 14:13:47,380] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617093
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617093
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617093
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617093
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617093
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617093
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617093
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617093
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617093
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617093
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617093
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617094'
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617094
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617095'
+[2026-12-04 14:13:47,381] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617095
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617096'
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617096
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617097'
+[2026-12-04 14:13:47,382] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617097
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617098'
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617098
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR23617099'
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR23617099
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR23617099
+[2026-12-04 14:13:47,383] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR23617099
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR23617099
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR23617099
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR23617099
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR23617099
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR23617099
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR23617099
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR23617099
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR23617099
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR23617099
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729015
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729015
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729015
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729015
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729015
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729015
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729015
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729015
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729015
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729015
+[2026-12-04 14:13:47,384] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729015
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729016
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729016
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729016
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729016
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729016
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729016
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729016
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729016
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729016
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729016
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729016
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729017
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729017
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729017
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729017
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729017
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729017
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729017
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729017
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729017
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729017
+[2026-12-04 14:13:47,385] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729017
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729018
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729018
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729018
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729018
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729018
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729018
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729018
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729018
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729018
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729018
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729018
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR39729020'
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR39729020
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729020
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729020
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729020
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729020
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729020
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729020
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729020
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729020
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729020
+[2026-12-04 14:13:47,386] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729020
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729020
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR39729021'
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729021
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729022
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729022
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729022
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729022
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729022
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729022
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729022
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729022
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729022
+[2026-12-04 14:13:47,387] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729022
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729022
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729023
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729023
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729023
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729023
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729023
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729023
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729023
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729023
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729023
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729023
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729023
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR39729024'
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR39729024
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729024
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729024
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729024
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729024
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729024
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729024
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729024
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729024
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729024
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729024
+[2026-12-04 14:13:47,388] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729024
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729025
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729025
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729025
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729025
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729025
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729025
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729025
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729025
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729025
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729025
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729025
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729026
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729026
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729026
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729026
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729026
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729026
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729026
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729026
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729026
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729026
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729026
+[2026-12-04 14:13:47,389] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729027
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729027
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729027
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729027
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729027
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729027
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729027
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729027
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729027
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729027
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729027
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR39729030'
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR39729030
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729030
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729030
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729030
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729030
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729030
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729030
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729030
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729030
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729030
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729030
+[2026-12-04 14:13:47,390] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729030
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  fastp JSON did not have a 'adapter_cutting' key, skipping: 'SRR39729032'
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Could not calculate 'pct_adapter' (KeyError): SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729032
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729034
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729034
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729034
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729034
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729034
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729034
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729034
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729034
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729034
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729034
+[2026-12-04 14:13:47,391] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729034
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729035
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729035
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729035
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729035
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729035
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729035
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729035
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729035
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729035
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729035
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729035
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729036
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729036
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729036
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729036
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729036
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729036
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729036
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729036
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729036
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729036
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729036
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729037
+[2026-12-04 14:13:47,392] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729037
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729037
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729037
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729037
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729037
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729037
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729037
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729037
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729037
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729037
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729039
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729039
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729039
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729039
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729039
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729039
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729039
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729039
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729039
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729039
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729039
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729041
+[2026-12-04 14:13:47,393] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729041
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729041
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729041
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729041
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729041
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729041
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729041
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729041
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729041
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729041
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729043
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729043
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729043
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729043
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729043
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729043
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729043
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729043
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729043
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729043
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729043
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729044
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729044
+[2026-12-04 14:13:47,394] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729044
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729044
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729044
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729044
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729044
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729044
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729044
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729044
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729044
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729045
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729045
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729045
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729045
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729045
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729045
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729045
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729045
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729045
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729045
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729045
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729046
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729046
+[2026-12-04 14:13:47,395] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729046
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729046
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729046
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729046
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729046
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729046
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729046
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729046
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729046
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729048
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729048
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729048
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729048
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729048
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729048
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729048
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729048
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729048
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729048
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729048
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729050
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729050
+[2026-12-04 14:13:47,396] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729050
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729050
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729050
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729050
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729050
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729050
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729050
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729050
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729050
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729051
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729051
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729051
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729051
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729051
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729051
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729051
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729051
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729051
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729051
+[2026-12-04 14:13:47,397] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729051
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729052
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729052
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729052
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729052
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729052
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729052
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729052
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729052
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729052
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729052
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729052
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729053
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729053
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729053
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729053
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729053
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729053
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729053
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729053
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729053
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729053
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729053
+[2026-12-04 14:13:47,398] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729054
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729054
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729054
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729054
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729054
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729054
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729054
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729054
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729054
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729054
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729054
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729055
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729055
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729055
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729055
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729055
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729055
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729055
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729055
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729055
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729055
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729055
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729056
+[2026-12-04 14:13:47,399] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729056
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729056
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729056
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729056
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729056
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729056
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729056
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729056
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729056
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729056
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729058
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729058
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729058
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729058
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729058
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729058
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729058
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729058
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729058
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729058
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729058
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729059
+[2026-12-04 14:13:47,400] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729059
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729059
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729059
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729059
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729059
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729059
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729059
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729059
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729059
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729059
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729061
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729061
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729061
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729061
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729061
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729061
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729061
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729061
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729061
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729061
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729061
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729062
+[2026-12-04 14:13:47,401] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729062
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729062
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729062
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729062
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729062
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729062
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729062
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729062
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729062
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729062
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729064
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729064
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729064
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729064
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729064
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729064
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729064
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729064
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729064
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729064
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729064
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  No duplication rate plot data: SRR39729066
+[2026-12-04 14:13:47,402] multiqc.modules.fastp.fastp                        [DEBUG  ]  No insert size plot data: SRR39729066
+[2026-12-04 14:13:47,403] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_before_filtering not found: SRR39729066
+[2026-12-04 14:13:47,403] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_before_filtering not found: SRR39729066
+[2026-12-04 14:13:47,403] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_before_filtering not found: SRR39729066
+[2026-12-04 14:13:47,403] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality read2_after_filtering not found: SRR39729066
+[2026-12-04 14:13:47,403] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data read2_after_filtering not found: SRR39729066
+[2026-12-04 14:13:47,403] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data read2_after_filtering not found: SRR39729066
+[2026-12-04 14:13:47,403] multiqc.modules.fastp.fastp                        [DEBUG  ]  Read quality merged_and_filtered not found: SRR39729066
+[2026-12-04 14:13:47,403] multiqc.modules.fastp.fastp                        [DEBUG  ]  Content curve data merged_and_filtered not found: SRR39729066
+[2026-12-04 14:13:47,403] multiqc.modules.fastp.fastp                        [DEBUG  ]  Overrepresented sequences data merged_and_filtered not found: SRR39729066
+[2026-12-04 14:13:47,494] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastp.txt
+[2026-12-04 14:13:47,876] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_fastp.json
+[2026-12-04 14:13:47,878] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_filtered_reads_plot: found old_data = False
+[2026-12-04 14:13:47,879] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_filtered_reads_plot: no old data or empty, using new data only
+[2026-12-04 14:13:47,898] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-duprates-plot: found old_data = False
+[2026-12-04 14:13:47,899] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-duprates-plot: no old data or empty, using new data only
+[2026-12-04 14:13:47,900] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-insert-size-plot: found old_data = False
+[2026-12-04 14:13:47,900] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-insert-size-plot: no old data or empty, using new data only
+[2026-12-04 14:13:47,960] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-quality-plot: found old_data = False
+[2026-12-04 14:13:47,960] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-quality-plot: no old data or empty, using new data only
+[2026-12-04 14:13:48,052] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-gc-plot: found old_data = False
+[2026-12-04 14:13:48,052] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-gc-plot: no old data or empty, using new data only
+[2026-12-04 14:13:48,227] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-n-plot: found old_data = False
+[2026-12-04 14:13:48,227] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp-seq-content-n-plot: no old data or empty, using new data only
+[2026-12-04 14:13:48,269] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_overrepresented_sequences_plot: found old_data = False
+[2026-12-04 14:13:48,269] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_overrepresented_sequences_plot: no old data or empty, using new data only
+[2026-12-04 14:13:48,270] multiqc.plots.table_object                         [DEBUG  ]  Table key 'samples' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2026-12-04 14:13:48,270] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_count' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2026-12-04 14:13:48,270] multiqc.plots.table_object                         [DEBUG  ]  Table key 'total_percent' not found in data for 'fastp_top_overrepresented_sequences_table'. Skipping. Check for possible typos between data keys and header keys
+[2026-12-04 14:13:48,270] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_top_overrepresented_sequences_table: found old_data = False
+[2026-12-04 14:13:48,271] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for fastp_top_overrepresented_sequences_table: no old data or empty, using new data only
+[2026-12-04 14:13:48,271] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_data
+[2026-12-04 14:13:48,271] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_duplication_plotdata
+[2026-12-04 14:13:48,272] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_insert_size_data
+[2026-12-04 14:13:48,272] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_all_data
+[2026-12-04 14:13:48,275] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_qual_plotdata
+[2026-12-04 14:13:48,276] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_gc_content_data
+[2026-12-04 14:13:48,276] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_n_content_data
+[2026-12-04 14:13:48,276] multiqc.base_module                                [DEBUG  ]  fastp: deleting attribute self.fastp_overrepresented_sequences
+[2026-12-04 14:13:48,276] multiqc.core.software_versions                     [DEBUG  ]  Reading software versions from config.software_versions
+[2026-12-04 14:13:48,278] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_software_versions.txt
+[2026-12-04 14:13:48,279] multiqc.core.write_results                         [DEBUG  ]  Rendering plots
+[2026-12-04 14:13:48,338] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for general_stats_table: found old_data = False
+[2026-12-04 14:13:48,338] multiqc.plots.plot                                 [DEBUG  ]  merge_with_previous for general_stats_table: no old data or empty, using new data only
+[2026-12-04 14:13:48,439] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_general_stats.txt
+[2026-12-04 14:13:48,441] multiqc.report                                     [DEBUG  ]  Wrote data file multiqc_general_stats.json
+[2026-12-04 14:13:48,511] multiqc.core.ai                                    [DEBUG  ]  Saved AI prompt to multiqc_data/llms-full.txt
+[2026-12-04 14:13:48,521] multiqc.core.write_results                         [DEBUG  ]  Exporting plot data to files
+[2026-12-04 14:13:48,578] multiqc.report                                     [DEBUG  ]  Wrote data file salmon_plot.txt
+[2026-12-04 14:13:48,579] multiqc.report                                     [DEBUG  ]  Wrote data file fastp_filtered_reads_plot.txt
+[2026-12-04 14:13:48,580] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-insert-size-plot.txt
+[2026-12-04 14:13:48,587] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_1_Before_filtering.txt
+[2026-12-04 14:13:48,595] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_1_After_filtering.txt
+[2026-12-04 14:13:48,595] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_2_Before_filtering.txt
+[2026-12-04 14:13:48,596] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-quality-plot_Read_2_After_filtering.txt
+[2026-12-04 14:13:48,604] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_1_Before_filtering.txt
+[2026-12-04 14:13:48,612] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_1_After_filtering.txt
+[2026-12-04 14:13:48,612] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_2_Before_filtering.txt
+[2026-12-04 14:13:48,613] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-gc-plot_Read_2_After_filtering.txt
+[2026-12-04 14:13:48,621] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_1_Before_filtering.txt
+[2026-12-04 14:13:48,629] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_1_After_filtering.txt
+[2026-12-04 14:13:48,630] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_2_Before_filtering.txt
+[2026-12-04 14:13:48,630] multiqc.report                                     [DEBUG  ]  Wrote data file fastp-seq-content-n-plot_Read_2_After_filtering.txt
+[2026-12-04 14:13:48,630] multiqc.core.write_results                         [DEBUG  ]  Moving data file from '/tmp/tmp2c96dq1_/multiqc_data' to '/home/parjanyaram/stressaxis/qc/multiqc/multiqc_report_data'
+[2026-12-04 14:13:49,763] multiqc.core.write_results                         [INFO   ]  Data        : qc/multiqc/multiqc_report_data   (overwritten)
+[2026-12-04 14:13:49,788] multiqc.core.write_results                         [DEBUG  ]  Compressing plot data
+[2026-12-04 14:13:50,436] multiqc.core.write_results                         [INFO   ]  Report      : qc/multiqc/multiqc_report.html   (overwritten)

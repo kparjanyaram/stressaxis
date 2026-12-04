@@ -3,14 +3,14 @@ Assuming unrestricted shared filesystem usage.
 
 SNAKEMAKE
 =========
-  Date: 2026-12-03 14:11:01
-  Workflow ID: 9e758c2b-744a-438a-9562-07f44296f715
+  Date: 2026-12-04 14:13:09
+  Workflow ID: 9ab60952-7f3f-4608-bb9c-9e9c9a9c7f8b
   Platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
   Host: Ram
   User: parjanyaram
   Snakemake version: 9.27.2
   Python version: 3.11.16 | packaged by conda-forge | (main, Aug 21 2026, 22:44:51) [GCC 14.4.0]
-  Command: /home/parjanyaram/micromamba/envs/stressaxis-ngs/bin/snakemake -s workflow/Snakefile -j 6 --resources dl=1 --config study=GSE42983 --keep-going --rerun-incomplete --latency-wait 30
+  Command: /home/parjanyaram/micromamba/envs/stressaxis-ngs/bin/snakemake -s workflow/Snakefile -j 12 --resources dl=1 --config study=GSE42983 --keep-going --rerun-incomplete --latency-wait 30
   Snakefile: /home/parjanyaram/stressaxis/workflow/Snakefile
   Base directory: /home/parjanyaram/stressaxis/workflow
   Run directory: /home/parjanyaram/stressaxis

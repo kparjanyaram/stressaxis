@@ -1,0 +1,2 @@
+spots=20632025 matches ENA read_count
+source=SRA_S3 vdb-validate=ok
