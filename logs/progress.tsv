@@ -54,3 +54,53 @@ timestamp	study	status	detail
 2026-12-04T14:13:50+00:00	PRJNA435567	DONE	PRJNA435567: 4 samples, 6571 genes, 0 excluded, median mapping 0.853, median assigned 29379314, libtypes ['ISR'], PC1/PC2 var 0.95/0.03, runs not quantified: 0
 2026-12-04T14:13:50+00:00	GSE339192	START	
 2026-12-04T16:13:50+00:00	GSE339192	PAUSED	paused for the night by user; resume with DL=1 scripts/run_pipeline.sh 12 (finished runs are skipped)
+2026-12-05T01:20:55+00:00	GSE339192	RESUME	day 2 start; DL=1 -j 12
+2026-12-05T01:20:55+00:00	GSE42983	START	
+2026-12-05T01:21:20+00:00	GSE42983	DONE	GSE42983: 18 samples, 6571 genes, 0 excluded, median mapping 0.877, median assigned 15292566, libtypes ['U'], PC1/PC2 var 0.83/0.07, runs not quantified: 0
+2026-12-05T01:21:20+00:00	GSE226082	START	
+2026-12-05T01:21:36+00:00	GSE226082	DONE	IndexError: index 0 is out of bounds for axis 1 with size 0
+2026-12-05T01:21:36+00:00	PRJNA435567	START	
+2026-12-05T01:21:51+00:00	PRJNA435567	DONE	PRJNA435567: 4 samples, 6571 genes, 0 excluded, median mapping 0.853, median assigned 29379314, libtypes ['ISR'], PC1/PC2 var 0.95/0.03, runs not quantified: 0
+2026-12-05T01:21:51+00:00	GSE339192	START	
+2026-12-05T01:58:20+00:00	GSE339192	DONE	GSE339192: 54 samples, 6571 genes, 28 excluded, median mapping 0.497, median assigned 9837011, libtypes ['SF'], PC1/PC2 var 0.49/0.18, runs not quantified: 0
+2026-12-05T01:58:20+00:00	GSE331206	START	
+2026-12-05T06:49:37+00:00	GSE331206	RESTART	WSL reset again: Windows was paging WSL memory out; autoMemoryReclaim now also under [wsl2]; DL=1 -j 12
+2026-12-05T06:49:37+00:00	GSE42983	START	
+2026-12-05T06:49:58+00:00	GSE42983	DONE	GSE42983: 18 samples, 6571 genes, 0 excluded, median mapping 0.877, median assigned 15292566, libtypes ['U'], PC1/PC2 var 0.83/0.07, runs not quantified: 0
+2026-12-05T06:49:58+00:00	GSE226082	START	
+2026-12-05T06:50:14+00:00	GSE226082	DONE	IndexError: index 0 is out of bounds for axis 1 with size 0
+2026-12-05T06:50:14+00:00	PRJNA435567	START	
+2026-12-05T06:50:30+00:00	PRJNA435567	DONE	PRJNA435567: 4 samples, 6571 genes, 0 excluded, median mapping 0.853, median assigned 29379314, libtypes ['ISR'], PC1/PC2 var 0.95/0.03, runs not quantified: 0
+2026-12-05T06:50:30+00:00	GSE339192	START	
+2026-12-05T06:50:47+00:00	GSE339192	DONE	GSE339192: 54 samples, 6571 genes, 28 excluded, median mapping 0.497, median assigned 9837011, libtypes ['SF'], PC1/PC2 var 0.49/0.18, runs not quantified: 0
+2026-12-05T06:50:47+00:00	GSE331206	START	
+2026-12-05T08:01:18+00:00	GSE331206	DONE	IndexError: index 0 is out of bounds for axis 1 with size 0
+2026-12-05T08:01:18+00:00	GSE94495	START	
+2026-12-05T09:32:52+00:00	GSE94495	DONE	GSE94495: 24 samples, 6571 genes, 0 excluded, median mapping 0.787, median assigned 10379745, libtypes ['SR'], PC1/PC2 var 0.77/0.09, runs not quantified: 0
+2026-12-05T09:32:52+00:00	GSE312455	START	
+2026-12-05T14:58:58+00:00	GSE312455	RESTART	WSL unresponsive again (wsl.exe timeouts); reset and restarted with DL=2 -j 12 to finish faster
+2026-12-05T14:58:58+00:00	GSE42983	START	
+2026-12-05T15:00:04+00:00	GSE42983	DONE	GSE42983: 18 samples, 6571 genes, 0 excluded, median mapping 0.877, median assigned 15292566, libtypes ['U'], PC1/PC2 var 0.83/0.07, runs not quantified: 0
+2026-12-05T15:00:05+00:00	GSE226082	START	
+2026-12-05T15:01:00+00:00	GSE226082	DONE	IndexError: index 0 is out of bounds for axis 1 with size 0
+2026-12-05T15:01:00+00:00	PRJNA435567	START	
+2026-12-05T15:01:53+00:00	PRJNA435567	DONE	PRJNA435567: 4 samples, 6571 genes, 0 excluded, median mapping 0.853, median assigned 29379314, libtypes ['ISR'], PC1/PC2 var 0.95/0.03, runs not quantified: 0
+2026-12-05T15:01:53+00:00	GSE339192	START	
+2026-12-05T15:02:47+00:00	GSE312455	RESTART	stray late wsl --shutdown stopped the previous restart; DL=2 -j 12
+2026-12-05T15:02:48+00:00	GSE42983	START	
+2026-12-05T15:03:51+00:00	GSE42983	DONE	GSE42983: 18 samples, 6571 genes, 0 excluded, median mapping 0.877, median assigned 15292566, libtypes ['U'], PC1/PC2 var 0.83/0.07, runs not quantified: 0
+2026-12-05T15:03:51+00:00	GSE226082	START	
+2026-12-05T15:04:44+00:00	GSE226082	DONE	IndexError: index 0 is out of bounds for axis 1 with size 0
+2026-12-05T15:04:44+00:00	PRJNA435567	START	
+2026-12-05T15:05:35+00:00	PRJNA435567	DONE	PRJNA435567: 4 samples, 6571 genes, 0 excluded, median mapping 0.853, median assigned 29379314, libtypes ['ISR'], PC1/PC2 var 0.95/0.03, runs not quantified: 0
+2026-12-05T15:05:35+00:00	GSE339192	START	
+2026-12-05T15:06:26+00:00	GSE339192	DONE	GSE339192: 54 samples, 6571 genes, 28 excluded, median mapping 0.497, median assigned 9837011, libtypes ['SF'], PC1/PC2 var 0.49/0.18, runs not quantified: 0
+2026-12-05T15:06:26+00:00	GSE331206	START	
+2026-12-05T15:07:19+00:00	GSE331206	DONE	IndexError: index 0 is out of bounds for axis 1 with size 0
+2026-12-05T15:07:19+00:00	GSE94495	START	
+2026-12-05T15:08:11+00:00	GSE94495	DONE	GSE94495: 24 samples, 6571 genes, 0 excluded, median mapping 0.787, median assigned 10379745, libtypes ['SR'], PC1/PC2 var 0.77/0.09, runs not quantified: 0
+2026-12-05T15:08:11+00:00	GSE312455	START	
+2026-12-05T15:25:30+00:00	GSE312455	DONE	GSE312455: 88 samples, 6571 genes, 1 excluded, median mapping 0.808, median assigned 12186548, libtypes ['SR'], PC1/PC2 var 0.42/0.15, runs not quantified: 0
+2026-12-05T15:25:30+00:00	GSE115556	START	
+2026-12-05T15:25:34+00:00	GSE115556	OFFLOADED	processed on Google Colab (free tier) instead; results land in Drive stressaxis/colab_GSE115556
+2026-12-05T15:27:49+00:00	GSE115556	COLAB_DONE	391 samples, 16 excluded, median mapping 0.740; counts/QC/PCA pulled from Drive GSE115556_results_20261205.tar.gz

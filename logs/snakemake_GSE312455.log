@@ -1,0 +1,444 @@
+Config file config/config.yaml is extended by additional config specified via the command line.
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-05 15:08:12
+  Workflow ID: 8af7d8eb-4da2-4ac0-b3f1-a9858a072828
+  Platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+  Host: Ram
+  User: parjanyaram
+  Snakemake version: 9.27.2
+  Python version: 3.11.16 | packaged by conda-forge | (main, Aug 21 2026, 22:44:51) [GCC 14.4.0]
+  Command: /home/parjanyaram/micromamba/envs/stressaxis-ngs/bin/snakemake -s workflow/Snakefile -j 12 --resources dl=2 --config study=GSE312455 --keep-going --rerun-incomplete --latency-wait 30
+  Snakefile: /home/parjanyaram/stressaxis/workflow/Snakefile
+  Base directory: /home/parjanyaram/stressaxis/workflow
+  Run directory: /home/parjanyaram/stressaxis
+  Working directory: /home/parjanyaram/stressaxis
+  Config file(s): ['config/config.yaml']
+  Config MD5: 5685f45f9afc77844f6ea1c4cea06604
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 12
+Rules claiming more threads will be scaled down.
+Provided resources: dl=Resource("dl", 2)
+Job stats:
+job         count
+--------  -------
+download        7
+fastp           8
+salmon          9
+all             1
+total          25
+
+Select jobs to execute...
+Execute 3 jobs...
+
+[Sat Dec  5 15:08:13 2026]
+localrule fastp:
+    input: data/raw/fastq/SRR36299399
+    output: trim/SRR36299399, qc/fastp/SRR36299399.json
+    log: logs/fastp/SRR36299399.log
+    jobid: 209
+    reason: Forced execution
+    wildcards: run=SRR36299399
+    priority: 5
+    threads: 3
+    resources: tmpdir=/tmp
+[Sat Dec  5 15:08:13 2026]
+localrule download:
+    output: data/raw/fastq/SRR36299374
+    log: logs/download/SRR36299374.log
+    jobid: 93
+    reason: Forced execution
+    wildcards: run=SRR36299374
+    threads: 5
+    resources: tmpdir=/tmp, dl=1
+[Sat Dec  5 15:08:13 2026]
+localrule salmon:
+    input: trim/SRR36299411, ref/salmon_idx
+    output: quant/SRR36299411/quant.genes.sf
+    log: logs/salmon/SRR36299411.log
+    jobid: 28
+    reason: Missing output files: quant/SRR36299411/quant.genes.sf
+    wildcards: run=SRR36299411
+    priority: 10
+    threads: 4
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:09:25 2026]
+Finished jobid: 28 (Rule: salmon)
+1 of 25 steps (4%) done
+Removing temporary output trim/SRR36299411.
+[Sat Dec  5 15:09:46 2026]
+Finished jobid: 209 (Rule: fastp)
+2 of 25 steps (8%) done
+Removing temporary output data/raw/fastq/SRR36299399.
+Execute 1 jobs...
+
+[Sat Dec  5 15:09:46 2026]
+localrule salmon:
+    input: trim/SRR36299399, ref/salmon_idx
+    output: quant/SRR36299399/quant.genes.sf
+    log: logs/salmon/SRR36299399.log
+    jobid: 208
+    reason: Missing output files: quant/SRR36299399/quant.genes.sf; Input files updated by another job: trim/SRR36299399
+    wildcards: run=SRR36299399
+    priority: 10
+    threads: 4
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:10:20 2026]
+Finished jobid: 93 (Rule: download)
+3 of 25 steps (12%) done
+Execute 2 jobs...
+
+[Sat Dec  5 15:10:20 2026]
+localrule download:
+    output: data/raw/fastq/SRR36299415
+    log: logs/download/SRR36299415.log
+    jobid: 18
+    reason: Missing output files: data/raw/fastq/SRR36299415
+    wildcards: run=SRR36299415
+    threads: 5
+    resources: tmpdir=/tmp, dl=1
+[Sat Dec  5 15:10:20 2026]
+localrule fastp:
+    input: data/raw/fastq/SRR36299374
+    output: trim/SRR36299374, qc/fastp/SRR36299374.json
+    log: logs/fastp/SRR36299374.log
+    jobid: 92
+    reason: Missing output files: trim/SRR36299374; Input files updated by another job: data/raw/fastq/SRR36299374
+    wildcards: run=SRR36299374
+    priority: 5
+    threads: 3
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:10:36 2026]
+Finished jobid: 208 (Rule: salmon)
+4 of 25 steps (16%) done
+Removing temporary output trim/SRR36299399.
+[Sat Dec  5 15:11:34 2026]
+Finished jobid: 92 (Rule: fastp)
+5 of 25 steps (20%) done
+Removing temporary output data/raw/fastq/SRR36299374.
+Execute 1 jobs...
+
+[Sat Dec  5 15:11:34 2026]
+localrule salmon:
+    input: trim/SRR36299374, ref/salmon_idx
+    output: quant/SRR36299374/quant.genes.sf
+    log: logs/salmon/SRR36299374.log
+    jobid: 91
+    reason: Missing output files: quant/SRR36299374/quant.genes.sf; Input files updated by another job: trim/SRR36299374
+    wildcards: run=SRR36299374
+    priority: 10
+    threads: 4
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:12:51 2026]
+Finished jobid: 91 (Rule: salmon)
+6 of 25 steps (24%) done
+Removing temporary output trim/SRR36299374.
+Execute 1 jobs...
+
+[Sat Dec  5 15:12:51 2026]
+localrule download:
+    output: data/raw/fastq/SRR36299367
+    log: logs/download/SRR36299367.log
+    jobid: 258
+    reason: Missing output files: data/raw/fastq/SRR36299367
+    wildcards: run=SRR36299367
+    threads: 5
+    resources: tmpdir=/tmp, dl=1
+Select jobs to execute...
+[Sat Dec  5 15:14:13 2026]
+Finished jobid: 18 (Rule: download)
+7 of 25 steps (28%) done
+Execute 1 jobs...
+
+[Sat Dec  5 15:14:13 2026]
+localrule fastp:
+    input: data/raw/fastq/SRR36299415
+    output: trim/SRR36299415, qc/fastp/SRR36299415.json
+    log: logs/fastp/SRR36299415.log
+    jobid: 17
+    reason: Missing output files: trim/SRR36299415; Input files updated by another job: data/raw/fastq/SRR36299415
+    wildcards: run=SRR36299415
+    priority: 5
+    threads: 3
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:14:40 2026]
+Finished jobid: 258 (Rule: download)
+8 of 25 steps (32%) done
+Execute 2 jobs...
+
+[Sat Dec  5 15:14:40 2026]
+localrule download:
+    output: data/raw/fastq/SRR36299361
+    log: logs/download/SRR36299361.log
+    jobid: 114
+    reason: Missing output files: data/raw/fastq/SRR36299361
+    wildcards: run=SRR36299361
+    threads: 5
+    resources: tmpdir=/tmp, dl=1
+[Sat Dec  5 15:14:40 2026]
+localrule fastp:
+    input: data/raw/fastq/SRR36299367
+    output: trim/SRR36299367, qc/fastp/SRR36299367.json
+    log: logs/fastp/SRR36299367.log
+    jobid: 257
+    reason: Missing output files: trim/SRR36299367; Input files updated by another job: data/raw/fastq/SRR36299367
+    wildcards: run=SRR36299367
+    priority: 5
+    threads: 3
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:15:36 2026]
+Finished jobid: 257 (Rule: fastp)
+9 of 25 steps (36%) done
+Removing temporary output data/raw/fastq/SRR36299367.
+Execute 1 jobs...
+
+[Sat Dec  5 15:15:36 2026]
+localrule salmon:
+    input: trim/SRR36299367, ref/salmon_idx
+    output: quant/SRR36299367/quant.genes.sf
+    log: logs/salmon/SRR36299367.log
+    jobid: 256
+    reason: Missing output files: quant/SRR36299367/quant.genes.sf; Input files updated by another job: trim/SRR36299367
+    wildcards: run=SRR36299367
+    priority: 10
+    threads: 4
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:16:16 2026]
+Finished jobid: 114 (Rule: download)
+10 of 25 steps (40%) done
+Execute 1 jobs...
+
+[Sat Dec  5 15:16:16 2026]
+localrule fastp:
+    input: data/raw/fastq/SRR36299361
+    output: trim/SRR36299361, qc/fastp/SRR36299361.json
+    log: logs/fastp/SRR36299361.log
+    jobid: 113
+    reason: Missing output files: trim/SRR36299361; Input files updated by another job: data/raw/fastq/SRR36299361
+    wildcards: run=SRR36299361
+    priority: 5
+    threads: 3
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:16:25 2026]
+Finished jobid: 256 (Rule: salmon)
+11 of 25 steps (44%) done
+Removing temporary output trim/SRR36299367.
+Execute 1 jobs...
+
+[Sat Dec  5 15:16:25 2026]
+localrule download:
+    output: data/raw/fastq/SRR36299396
+    log: logs/download/SRR36299396.log
+    jobid: 219
+    reason: Missing output files: data/raw/fastq/SRR36299396
+    wildcards: run=SRR36299396
+    threads: 5
+    resources: tmpdir=/tmp, dl=1
+Select jobs to execute...
+[Sat Dec  5 15:16:25 2026]
+Finished jobid: 17 (Rule: fastp)
+12 of 25 steps (48%) done
+Removing temporary output data/raw/fastq/SRR36299415.
+Execute 1 jobs...
+
+[Sat Dec  5 15:16:25 2026]
+localrule salmon:
+    input: trim/SRR36299415, ref/salmon_idx
+    output: quant/SRR36299415/quant.genes.sf
+    log: logs/salmon/SRR36299415.log
+    jobid: 16
+    reason: Missing output files: quant/SRR36299415/quant.genes.sf; Input files updated by another job: trim/SRR36299415
+    wildcards: run=SRR36299415
+    priority: 10
+    threads: 4
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:18:00 2026]
+Finished jobid: 113 (Rule: fastp)
+13 of 25 steps (52%) done
+Removing temporary output data/raw/fastq/SRR36299361.
+[Sat Dec  5 15:18:06 2026]
+Finished jobid: 16 (Rule: salmon)
+14 of 25 steps (56%) done
+Removing temporary output trim/SRR36299415.
+Execute 1 jobs...
+
+[Sat Dec  5 15:18:06 2026]
+localrule salmon:
+    input: trim/SRR36299361, ref/salmon_idx
+    output: quant/SRR36299361/quant.genes.sf
+    log: logs/salmon/SRR36299361.log
+    jobid: 112
+    reason: Missing output files: quant/SRR36299361/quant.genes.sf; Input files updated by another job: trim/SRR36299361
+    wildcards: run=SRR36299361
+    priority: 10
+    threads: 4
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:18:25 2026]
+Finished jobid: 219 (Rule: download)
+15 of 25 steps (60%) done
+Execute 2 jobs...
+
+[Sat Dec  5 15:18:26 2026]
+localrule download:
+    output: data/raw/fastq/SRR36299334
+    log: logs/download/SRR36299334.log
+    jobid: 195
+    reason: Missing output files: data/raw/fastq/SRR36299334
+    wildcards: run=SRR36299334
+    threads: 5
+    resources: tmpdir=/tmp, dl=1
+[Sat Dec  5 15:18:26 2026]
+localrule fastp:
+    input: data/raw/fastq/SRR36299396
+    output: trim/SRR36299396, qc/fastp/SRR36299396.json
+    log: logs/fastp/SRR36299396.log
+    jobid: 218
+    reason: Missing output files: trim/SRR36299396; Input files updated by another job: data/raw/fastq/SRR36299396
+    wildcards: run=SRR36299396
+    priority: 5
+    threads: 3
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:19:16 2026]
+Finished jobid: 112 (Rule: salmon)
+16 of 25 steps (64%) done
+Removing temporary output trim/SRR36299361.
+[Sat Dec  5 15:19:54 2026]
+Finished jobid: 218 (Rule: fastp)
+17 of 25 steps (68%) done
+Removing temporary output data/raw/fastq/SRR36299396.
+Execute 1 jobs...
+
+[Sat Dec  5 15:19:54 2026]
+localrule salmon:
+    input: trim/SRR36299396, ref/salmon_idx
+    output: quant/SRR36299396/quant.genes.sf
+    log: logs/salmon/SRR36299396.log
+    jobid: 217
+    reason: Missing output files: quant/SRR36299396/quant.genes.sf; Input files updated by another job: trim/SRR36299396
+    wildcards: run=SRR36299396
+    priority: 10
+    threads: 4
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec  5 15:20:44 2026]
+Finished jobid: 217 (Rule: salmon)
+18 of 25 steps (72%) done
+Removing temporary output trim/SRR36299396.
+Execute 1 jobs...
+
+[Sat Dec  5 15:20:44 2026]
+localrule download:
+    output: data/raw/fastq/SRR36299355
+    log: logs/download/SRR36299355.log
+    jobid: 132
+    reason: Missing output files: data/raw/fastq/SRR36299355
+    wildcards: run=SRR36299355
+    threads: 5
+    resources: tmpdir=/tmp, dl=1
+[Sat Dec  5 15:20:44 2026]
+Finished jobid: 195 (Rule: download)
+19 of 25 steps (76%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sat Dec  5 15:20:44 2026]
+localrule fastp:
+    input: data/raw/fastq/SRR36299334
+    output: trim/SRR36299334, qc/fastp/SRR36299334.json
+    log: logs/fastp/SRR36299334.log
+    jobid: 194
+    reason: Missing output files: trim/SRR36299334; Input files updated by another job: data/raw/fastq/SRR36299334
+    wildcards: run=SRR36299334
+    priority: 5
+    threads: 3
+    resources: tmpdir=/tmp
+[Sat Dec  5 15:21:39 2026]
+Finished jobid: 194 (Rule: fastp)
+20 of 25 steps (80%) done
+Removing temporary output data/raw/fastq/SRR36299334.
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sat Dec  5 15:21:40 2026]
+localrule salmon:
+    input: trim/SRR36299334, ref/salmon_idx
+    output: quant/SRR36299334/quant.genes.sf
+    log: logs/salmon/SRR36299334.log
+    jobid: 193
+    reason: Missing output files: quant/SRR36299334/quant.genes.sf; Input files updated by another job: trim/SRR36299334
+    wildcards: run=SRR36299334
+    priority: 10
+    threads: 4
+    resources: tmpdir=/tmp
+[Sat Dec  5 15:22:25 2026]
+Finished jobid: 193 (Rule: salmon)
+21 of 25 steps (84%) done
+Removing temporary output trim/SRR36299334.
+[Sat Dec  5 15:22:36 2026]
+Finished jobid: 132 (Rule: download)
+22 of 25 steps (88%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sat Dec  5 15:22:37 2026]
+localrule fastp:
+    input: data/raw/fastq/SRR36299355
+    output: trim/SRR36299355, qc/fastp/SRR36299355.json
+    log: logs/fastp/SRR36299355.log
+    jobid: 131
+    reason: Missing output files: trim/SRR36299355; Input files updated by another job: data/raw/fastq/SRR36299355
+    wildcards: run=SRR36299355
+    priority: 5
+    threads: 3
+    resources: tmpdir=/tmp
+[Sat Dec  5 15:23:40 2026]
+Finished jobid: 131 (Rule: fastp)
+23 of 25 steps (92%) done
+Removing temporary output data/raw/fastq/SRR36299355.
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sat Dec  5 15:23:41 2026]
+localrule salmon:
+    input: trim/SRR36299355, ref/salmon_idx
+    output: quant/SRR36299355/quant.genes.sf
+    log: logs/salmon/SRR36299355.log
+    jobid: 130
+    reason: Missing output files: quant/SRR36299355/quant.genes.sf; Input files updated by another job: trim/SRR36299355
+    wildcards: run=SRR36299355
+    priority: 10
+    threads: 4
+    resources: tmpdir=/tmp
+[Sat Dec  5 15:24:25 2026]
+Finished jobid: 130 (Rule: salmon)
+24 of 25 steps (96%) done
+Removing temporary output trim/SRR36299355.
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sat Dec  5 15:24:26 2026]
+localrule all:
+    input: quant/SRR36299420/quant.genes.sf, quant/SRR36299419/quant.genes.sf, quant/SRR36299418/quant.genes.sf, quant/SRR36299417/quant.genes.sf, quant/SRR36299416/quant.genes.sf, quant/SRR36299415/quant.genes.sf, quant/SRR36299414/quant.genes.sf, quant/SRR36299413/quant.genes.sf, quant/SRR36299412/quant.genes.sf, quant/SRR36299411/quant.genes.sf, quant/SRR36299410/quant.genes.sf, quant/SRR36299409/quant.genes.sf, quant/SRR36299408/quant.genes.sf, quant/SRR36299407/quant.genes.sf, quant/SRR36299406/quant.genes.sf, quant/SRR36299405/quant.genes.sf, quant/SRR36299404/quant.genes.sf, quant/SRR36299403/quant.genes.sf, quant/SRR36299386/quant.genes.sf, quant/SRR36299385/quant.genes.sf, quant/SRR36299384/quant.genes.sf, quant/SRR36299383/quant.genes.sf, quant/SRR36299382/quant.genes.sf, quant/SRR36299381/quant.genes.sf, quant/SRR36299380/quant.genes.sf, quant/SRR36299379/quant.genes.sf, quant/SRR36299378/quant.genes.sf, quant/SRR36299377/quant.genes.sf, quant/SRR36299376/quant.genes.sf, quant/SRR36299375/quant.genes.sf, quant/SRR36299374/quant.genes.sf, quant/SRR36299373/quant.genes.sf, quant/SRR36299372/quant.genes.sf, quant/SRR36299371/quant.genes.sf, quant/SRR36299364/quant.genes.sf, quant/SRR36299363/quant.genes.sf, quant/SRR36299362/quant.genes.sf, quant/SRR36299361/quant.genes.sf, quant/SRR36299360/quant.genes.sf, quant/SRR36299359/quant.genes.sf, quant/SRR36299358/quant.genes.sf, quant/SRR36299357/quant.genes.sf, quant/SRR36299356/quant.genes.sf, quant/SRR36299355/quant.genes.sf, quant/SRR36299354/quant.genes.sf, quant/SRR36299353/quant.genes.sf, quant/SRR36299352/quant.genes.sf, quant/SRR36299351/quant.genes.sf, quant/SRR36299350/quant.genes.sf, quant/SRR36299349/quant.genes.sf, quant/SRR36299348/quant.genes.sf, quant/SRR36299347/quant.genes.sf, quant/SRR36299346/quant.genes.sf, quant/SRR36299345/quant.genes.sf, quant/SRR36299344/quant.genes.sf, quant/SRR36299343/quant.genes.sf, quant/SRR36299342/quant.genes.sf, quant/SRR36299341/quant.genes.sf, quant/SRR36299340/quant.genes.sf, quant/SRR36299339/quant.genes.sf, quant/SRR36299338/quant.genes.sf, quant/SRR36299337/quant.genes.sf, quant/SRR36299336/quant.genes.sf, quant/SRR36299335/quant.genes.sf, quant/SRR36299334/quant.genes.sf, quant/SRR36299333/quant.genes.sf, quant/SRR36299402/quant.genes.sf, quant/SRR36299401/quant.genes.sf, quant/SRR36299400/quant.genes.sf, quant/SRR36299399/quant.genes.sf, quant/SRR36299398/quant.genes.sf, quant/SRR36299397/quant.genes.sf, quant/SRR36299396/quant.genes.sf, quant/SRR36299395/quant.genes.sf, quant/SRR36299394/quant.genes.sf, quant/SRR36299393/quant.genes.sf, quant/SRR36299392/quant.genes.sf, quant/SRR36299391/quant.genes.sf, quant/SRR36299390/quant.genes.sf, quant/SRR36299389/quant.genes.sf, quant/SRR36299388/quant.genes.sf, quant/SRR36299387/quant.genes.sf, quant/SRR36299370/quant.genes.sf, quant/SRR36299369/quant.genes.sf, quant/SRR36299368/quant.genes.sf, quant/SRR36299367/quant.genes.sf, quant/SRR36299366/quant.genes.sf, quant/SRR36299365/quant.genes.sf
+    jobid: 0
+    reason: Input files updated by another job: quant/SRR36299399/quant.genes.sf, quant/SRR36299361/quant.genes.sf, quant/SRR36299374/quant.genes.sf, quant/SRR36299411/quant.genes.sf, quant/SRR36299415/quant.genes.sf, quant/SRR36299367/quant.genes.sf, quant/SRR36299334/quant.genes.sf, quant/SRR36299355/quant.genes.sf, quant/SRR36299396/quant.genes.sf
+    resources: tmpdir=/tmp
+[Sat Dec  5 15:24:26 2026]
+Finished jobid: 0 (Rule: all)
+25 of 25 steps (100%) done
+Complete log(s): /home/parjanyaram/stressaxis/.snakemake/log/2026-12-05T150812.169309.snakemake.log
+Elapsed time: 0:16:14.187536

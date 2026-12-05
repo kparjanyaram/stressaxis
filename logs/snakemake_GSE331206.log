@@ -1,0 +1,22 @@
+Config file config/config.yaml is extended by additional config specified via the command line.
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-05 15:06:28
+  Workflow ID: 5cb0ff46-6af4-4cb3-964a-4a4d8ec149a3
+  Platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+  Host: Ram
+  User: parjanyaram
+  Snakemake version: 9.27.2
+  Python version: 3.11.16 | packaged by conda-forge | (main, Aug 21 2026, 22:44:51) [GCC 14.4.0]
+  Command: /home/parjanyaram/micromamba/envs/stressaxis-ngs/bin/snakemake -s workflow/Snakefile -j 12 --resources dl=2 --config study=GSE331206 --keep-going --rerun-incomplete --latency-wait 30
+  Snakefile: /home/parjanyaram/stressaxis/workflow/Snakefile
+  Base directory: /home/parjanyaram/stressaxis/workflow
+  Run directory: /home/parjanyaram/stressaxis
+  Working directory: /home/parjanyaram/stressaxis
+  Config file(s): ['config/config.yaml']
+  Config MD5: 4d420e9b2d67f5d09ac4a199e7b28ec6
+
+Building DAG of jobs...
+Nothing to be done (all requested files are present and up to date).

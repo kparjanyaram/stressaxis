@@ -1,0 +1,17 @@
+sample_id	exclusion_reason	study
+GSM3182100	replicate_corr 0.811 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182112	reads_assigned 1877052 < 2000000	GSE115556
+GSM3182125	mapping_rate 0.473 < 0.5	GSE115556
+GSM3182193	mapping_rate 0.416 < 0.5	GSE115556
+GSM3182225	mapping_rate 0.483 < 0.5	GSE115556
+GSM3182258	reads_assigned 1893377 < 2000000	GSE115556
+GSM3182273	mapping_rate 0.403 < 0.5	GSE115556
+GSM3182277	replicate_corr 0.781 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182278	mapping_rate 0.342 < 0.5; replicate_corr 0.808 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182282	replicate_corr 0.793 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182306	replicate_corr 0.799 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182329	reads_assigned 1063396 < 2000000; mapping_rate 0.114 < 0.5; replicate_corr 0.294 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182362	mapping_rate 0.360 < 0.5	GSE115556
+GSM3182376	replicate_corr 0.794 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182378	replicate_corr 0.772 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182383	replicate_corr 0.807 < median-3MAD 0.813 and < 0.9	GSE115556

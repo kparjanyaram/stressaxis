@@ -1,0 +1,1 @@
+GSE115556: 391 samples, 6571 genes, 16 excluded, median mapping 0.740, median assigned 6044115, libtypes ['SF', 'SR'], PC1/PC2 var 0.49/0.13, runs not quantified: 0

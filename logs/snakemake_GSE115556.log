@@ -1,0 +1,31 @@
+Config file config/config.yaml is extended by additional config specified via the command line.
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-05 15:25:31
+  Workflow ID: 1b878efd-78ce-4025-abf0-190b36b79340
+  Platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+  Host: Ram
+  User: parjanyaram
+  Snakemake version: 9.27.2
+  Python version: 3.11.16 | packaged by conda-forge | (main, Aug 21 2026, 22:44:51) [GCC 14.4.0]
+  Command: /home/parjanyaram/micromamba/envs/stressaxis-ngs/bin/snakemake -s workflow/Snakefile -j 12 --resources dl=2 --config study=GSE115556 --keep-going --rerun-incomplete --latency-wait 30
+  Snakefile: /home/parjanyaram/stressaxis/workflow/Snakefile
+  Base directory: /home/parjanyaram/stressaxis/workflow
+  Run directory: /home/parjanyaram/stressaxis
+  Working directory: /home/parjanyaram/stressaxis
+  Config file(s): ['config/config.yaml']
+  Config MD5: a21842d479d9f3867c934148d1a4e0b1
+
+Building DAG of jobs...
+Traceback (most recent call last):
+  File "/home/parjanyaram/micromamba/envs/stressaxis-ngs/bin/snakemake", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/snakemake/cli.py", line 2401, in main
+    success = args_to_api(args, parser)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/snakemake/cli.py", line 2316, in args_to_api
+    dag_api.execute_workflow(
+  File "/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/snakemake/api.py", line 687, in execute_workflow
