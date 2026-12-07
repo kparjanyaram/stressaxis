@@ -9,6 +9,7 @@ from types import SimpleNamespace  # noqa: E402
 from aggregate_counts import condition_group, exclusion_reasons, mad, qc_gene_set  # noqa: E402
 from gri import score as gri_score  # noqa: E402
 from osi import auroc, build_osi, growth_adjust, score_osi  # noqa: E402
+from benchmark import h5_percentiles, loso_scores, run as run_benchmark  # noqa: E402
 from build_manifest import library_decision, sample_id, sample_label  # noqa: E402
 from concordance import key_dep, key_sample  # noqa: E402
 
@@ -135,3 +136,36 @@ def test_growth_adjust_removes_gri_component():
     lfc = pd.Series({"A": 1.0, "B": -0.5, "C": 3.0})
     adj = growth_adjust(lfc, 0.5, beta)
     assert adj.tolist() == [0.0, 0.0, 3.0]
+
+
+def _synthetic_benchmark(signal):
+    import numpy as np
+    import pandas as pd
+    rng = np.random.default_rng(7)
+    genes = [f"G{i:03d}" for i in range(400)]
+    # 7 studies like the real design: 3 oxidative-only, 1 mixed, 3 other-only
+    design = [("s1", "oxidative")] + [("s2", "oxidative")] + [("s3", "oxidative")] + \
+             [("s4", "oxidative")] * 3 + [("s4", "other_stress")] * 6 + \
+             [("s5", "other_stress")] * 5 + [("s6", "other_stress")] * 8 + [("s7", "other_stress")]
+    cols = [f"c{i}" for i in range(len(design))]
+    study = pd.Series([d[0] for d in design], index=cols)
+    classes = pd.Series([d[1] for d in design], index=cols)
+    A = pd.DataFrame(rng.normal(0, 0.5, (400, len(cols))), index=genes, columns=cols)
+    ox = classes.index[classes == "oxidative"]
+    A.loc[genes[:80], ox] += signal
+    A.loc[genes[80:160], ox] -= signal
+    gri = pd.Series(-0.05, index=cols)
+    unit = study + "|" + classes
+    return A, classes, study, gri, unit
+
+
+def test_benchmark_detects_signal_and_respects_null():
+    A, classes, study, gri, unit = _synthetic_benchmark(signal=2.0)
+    res, sc, rnd, perm, h5 = run_benchmark(A, classes, study, gri, unit, n_random=10, n_boot=50, n_perm=30)
+    assert len(sc) == len(classes)                      # every contrast scored out of sample
+    assert res["H3"]["loso_auroc"] == 1.0 and res["H3"]["supported"]
+    assert res["H5"]["h2o2_contrasts"] == 6 and res["H5"]["median_percentile"] == 1.0
+    assert res["H2"]["units_gri_negative"] == res["H2"]["units"]
+    A0, classes0, study0, gri0, unit0 = _synthetic_benchmark(signal=0.0)
+    res0 = run_benchmark(A0, classes0, study0, gri0, unit0, n_random=10, n_boot=50, n_perm=30)[0]
+    assert not res0["H3"]["supported"]

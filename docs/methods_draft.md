@@ -107,6 +107,17 @@ Because catalase genes (CTT1, CTA1) are themselves strongly growth-rate-linked, 
 2. Using training contrasts only, the 50 genes most induced and the 50 most repressed in H2O2 relative to other stresses (Welch t) form the OSI.
 3. A contrast's OSI is the mean growth-adjusted LFC of the up genes minus that of the down genes.
 
-Building it requires every contrast's GRI score, which is the H2 statistic. The code therefore refuses to run on real data until the repository carries the preregistration tag `prereg-v1.0`, so no GRI or OSI score of any contrast was computed before filing.
+The benchmark and all four hypothesis tests were also fixed in tested code before filing (`workflow/scripts/benchmark.py`, locked the same way):
+
+- **Leave-one-study-out (LOSO):** every study is held out in turn; one AUROC is computed on the pooled out-of-sample OSI scores.
+- **Random split:** 100 stratified 80/20 splits, seed 1214.
+- **H1:** mean random AUROC minus LOSO AUROC, with a 2,000-resample bootstrap CI.
+- **H2:** exact sign test on study-stressor mean GRI.
+- **H3:** 1,000 label permutations, with the whole LOSO pipeline rerun each time.
+- **H5:** one-sided Wilcoxon on the percentile of each H2O2 contrast against same-study, or else other-study, stress contrasts.
+- **Sensitivity analyses:** arsenite and menadione counted as oxidative; OSI sizes 25 and 100 per side.
+- **Exploratory:** CTT1/CTA1 fold changes against the GRI.
+
+Building the OSI requires every contrast's GRI score, which is the H2 statistic. The code therefore refuses to run on real data until the repository carries the preregistration tag `prereg-v1.0`, so no GRI or OSI score of any contrast was computed before filing.
 
 The GRI is applied to the new fold changes; OSI gene sets are built and frozen; the preregistration is filed (14 December 2026, tag `prereg-v1.0`) before the random-split versus leave-one-study-out (lab-level hold-out) benchmark is run.
