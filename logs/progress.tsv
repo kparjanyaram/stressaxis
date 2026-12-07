@@ -104,3 +104,4 @@ timestamp	study	status	detail
 2026-12-05T15:25:30+00:00	GSE115556	START	
 2026-12-05T15:25:34+00:00	GSE115556	OFFLOADED	processed on Google Colab (free tier) instead; results land in Drive stressaxis/colab_GSE115556
 2026-12-05T15:27:49+00:00	GSE115556	COLAB_DONE	391 samples, 16 excluded, median mapping 0.740; counts/QC/PCA pulled from Drive GSE115556_results_20261205.tar.gz
+2026-12-07T14:30:07+00:00	ALL	AMENDMENT_03	re-aggregated all 8 studies; excluded: GSE226082 0/8, GSE339192 0/54, GSE331206 5/45, GSE115556 11/391, GSE312455 1/88, others 0

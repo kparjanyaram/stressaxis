@@ -1,30 +1,18 @@
 sample_id	exclusion_reason	study
-GSM9889908	mapping_rate 0.472 < 0.5	GSE339192
-GSM9889909	mapping_rate 0.487 < 0.5	GSE339192
-GSM9889910	mapping_rate 0.496 < 0.5	GSE339192
-GSM9889914	mapping_rate 0.453 < 0.5	GSE339192
-GSM9889915	mapping_rate 0.458 < 0.5	GSE339192
-GSM9889916	mapping_rate 0.445 < 0.5	GSE339192
-GSM9889917	mapping_rate 0.463 < 0.5	GSE339192
-GSM9889918	mapping_rate 0.445 < 0.5	GSE339192
-GSM9889919	mapping_rate 0.455 < 0.5	GSE339192
-GSM9889920	mapping_rate 0.443 < 0.5	GSE339192
-GSM9889921	mapping_rate 0.436 < 0.5	GSE339192
-GSM9889922	mapping_rate 0.473 < 0.5	GSE339192
-GSM9889923	mapping_rate 0.488 < 0.5	GSE339192
-GSM9889924	mapping_rate 0.491 < 0.5	GSE339192
-GSM9889925	mapping_rate 0.488 < 0.5	GSE339192
-GSM9889926	mapping_rate 0.473 < 0.5	GSE339192
-GSM9889927	mapping_rate 0.474 < 0.5	GSE339192
-GSM9889928	mapping_rate 0.473 < 0.5	GSE339192
-GSM9889929	mapping_rate 0.455 < 0.5	GSE339192
-GSM9889930	mapping_rate 0.473 < 0.5	GSE339192
-GSM9889931	mapping_rate 0.441 < 0.5	GSE339192
-GSM9889935	mapping_rate 0.498 < 0.5	GSE339192
-GSM9889936	mapping_rate 0.495 < 0.5	GSE339192
-GSM9889937	mapping_rate 0.487 < 0.5	GSE339192
-GSM9889941	mapping_rate 0.492 < 0.5	GSE339192
-GSM9889942	mapping_rate 0.495 < 0.5	GSE339192
-GSM9889947	mapping_rate 0.486 < 0.5	GSE339192
-GSM9889948	mapping_rate 0.494 < 0.5	GSE339192
+GSM9741954	reads_assigned 1928950 < 2000000	GSE331206
+GSM9741965	replicate_corr 0.487 < median-3MAD 0.581 and < 0.9	GSE331206
+GSM9741971	replicate_corr 0.532 < median-3MAD 0.581 and < 0.9	GSE331206
+GSM9741981	replicate_corr 0.528 < median-3MAD 0.581 and < 0.9	GSE331206
+GSM9741989	replicate_corr 0.519 < median-3MAD 0.581 and < 0.9	GSE331206
 GSM9346171	replicate_corr 0.875 < median-3MAD 0.970 and < 0.9	GSE312455
+GSM3182100	replicate_corr 0.811 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182112	reads_assigned 1877052 < 2000000	GSE115556
+GSM3182258	reads_assigned 1893377 < 2000000	GSE115556
+GSM3182277	replicate_corr 0.781 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182278	replicate_corr 0.808 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182282	replicate_corr 0.793 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182306	replicate_corr 0.799 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182329	reads_assigned 1063396 < 2000000; replicate_corr 0.294 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182376	replicate_corr 0.794 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182378	replicate_corr 0.772 < median-3MAD 0.813 and < 0.9	GSE115556
+GSM3182383	replicate_corr 0.807 < median-3MAD 0.813 and < 0.9	GSE115556
