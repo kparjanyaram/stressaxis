@@ -19,7 +19,7 @@ The working repository is in WSL at `~/stressaxis` (`\\wsl.localhost\Ubuntu\home
 |---|---|---|
 | Amendment 01 (H4 withdrawn, wet lab dropped, cut-off fallback) | Written and committed **before any quantification**: commit `641b721`, to cite in the OSF registration | `preregistration/amendment_01.md` |
 | Frozen decisions: QC thresholds, library-type rule, study list and priority | Committed in `641b721` | `config/qc_rules.yaml`, `config/config.yaml` |
-| Stage 0: environment | micromamba env `stressaxis-ngs`: Python 3.11, Snakemake 9.27.2, fastp 1.4.0, Salmon 1.10.3, SRA Toolkit 3.4.1, MultiQC, PyDESeq2 0.5.4, pytest. Lock file committed | `envs/ngs.yml`, `envs/ngs.lock.yml` |
+| Stage 0: environment | micromamba env `stressaxis-ngs`: Python 3.11, Snakemake 9.27.2, fastp 1.1.0, Salmon 1.10.3, SRA Toolkit 3.4.1, MultiQC, PyDESeq2 0.5.4, pytest. Lock file committed | `envs/ngs.yml`, `envs/ngs.lock.yml` |
 | Reference (step 1) | Ensembl 115 R64-1-1 files with SHA256SUMS; decoy-aware Salmon index, k = 23; tx2gene (6,612 transcripts and genes) | `ref/` (index is git-ignored) |
 | Stage 1: run manifest | 693 runs from 9 projects; 656 included; every included sample has FASTQ and MD5 | `data/metadata/runs.tsv`, `data/metadata/ena/` |
 | Stages 2–5: download → fastp → Salmon | Snakemake workflow and helper scripts. One-sample test passed (SRR636640: spot count matches ENA, 88.4 % mapped, library type U, 3 min). **Full run started 2026-11-19 14:30 UTC** | `workflow/Snakefile`, `scripts/` |

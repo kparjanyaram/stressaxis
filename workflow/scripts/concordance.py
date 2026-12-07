@@ -54,7 +54,7 @@ def load(study):
         return d.select_dtypes("number"), "normalised counts"
     if study == "GSE94495":
         return pd.read_csv(DEP / "GSE94495_fpkm_allsamples.txt.gz", sep="\t", index_col=0), "FPKM"
-    if study == "GSE339192":  # columns are sequencing-library IDs (36RZ7R_1, H9B6XN_10 ...) with no public map to GSMs: listed as unmatched, never guessed
+    if study == "GSE339192":  # columns are sequencing-library IDs (36RZ7R_4, H9B6XN_10 ...); mapped to GSMs via GEO !Sample_description
         parts = []
         for f in sorted(DEP.glob("GSE339192_*_expression_counts_cpm.tsv.gz")):
             d = pd.read_csv(f, sep="\t", index_col=0)
@@ -81,8 +81,24 @@ def key_dep(study, col):
     return norm(c)
 
 
+def geo_descriptions(study):
+    """GSM -> !Sample_description from the GEO record (data/external/geo_soft/<study>.soft), or {} if absent."""
+    f = ROOT / "data/external/geo_soft" / f"{study}.soft"
+    out, gsm = {}, None
+    if f.exists():
+        for ln in open(f, encoding="utf-8", errors="replace"):
+            if ln.startswith("^SAMPLE"):
+                gsm = ln.split("=", 1)[1].strip()
+            elif ln.startswith("!Sample_description") and gsm:  # a GSM can have several description lines
+                out[gsm] = " | ".join(filter(None, [out.get(gsm), ln.split("=", 1)[1].strip()]))
+    return out
+
+
 def key_sample(study, label):
     L = str(label)
+    if study == "GSE339192":                            # GEO description "36RZ7R_4_H_1" -> deposited column "36RZ7R_4"
+        m = re.search(r"(?<![A-Za-z0-9])([A-Z0-9]{6}_[0-9]+)_", L)
+        return norm(m.group(1)) if m else None
     if study == "GSE115556":
         return norm(L.split(":")[0])
     if study == "GSE94495":
@@ -107,6 +123,16 @@ def key_sample(study, label):
     return None
 
 
+LENGTH_NORMALISED = {"FPKM"}  # deposited quantities corrected for gene length: also compared with our TPM
+
+
+def sample_tpm(runs, sample_id):
+    """Salmon gene TPM for one GSM (mean over its runs), for comparison with length-normalised deposits."""
+    rr = runs[(runs.sample_id == sample_id) & (runs.include == "True")].run
+    tp = [pd.read_csv(ROOT / "quant" / r / "quant.genes.sf", sep="\t", index_col=0)["TPM"] for r in rr]
+    return sum(tp) / len(tp)
+
+
 def main(studies):
     runs = pd.read_csv(ROOT / "data/metadata/runs.tsv", sep="\t", dtype=str).fillna("")
     names = gene_name_map()
@@ -123,6 +149,8 @@ def main(studies):
         D.index = D.index.map(lambda g: names.get(str(g), names.get(str(g).upper())))
         D = D[D.index.notna()].groupby(level=0).sum()
         labels = runs[runs.study == study].drop_duplicates("sample_id").set_index("sample_id").sample_label
+        if study == "GSE339192":                        # labels carry no library ID; GEO descriptions do
+            labels = pd.Series(geo_descriptions(study))
         skey = {s: key_sample(study, labels.get(s, "")) for s in C.columns}
         dkey = {key_dep(study, c): c for c in D.columns}
         genes = C.index.intersection(D.index)
@@ -133,13 +161,21 @@ def main(studies):
             a, b = C.loc[genes, s], D.loc[genes, dkey[k]]
             ok = (a + b) > 0
             rho = a[ok].rank().corr(b[ok].rank())
-            rows.append({"study": study, "sample_id": s, "deposited_column": dkey[k], "deposited_quantity": qty,
-                         "genes_compared": int(ok.sum()), "spearman": round(rho, 4)})
+            row = {"study": study, "sample_id": s, "deposited_column": dkey[k], "deposited_quantity": qty,
+                   "genes_compared": int(ok.sum()), "spearman": round(rho, 4)}
+            if qty in LENGTH_NORMALISED:                # also compare like with like: our TPM vs deposited FPKM
+                tp = sample_tpm(runs, s).reindex(genes).fillna(0)
+                ok2 = (tp + b) > 0
+                row["spearman_tpm"] = round(tp[ok2].rank().corr(b[ok2].rank()), 4)
+            rows.append(row)
             matched += 1
         rho = [r["spearman"] for r in rows if r["study"] == study]
         summ.append({"study": study, "deposited": qty, "matched": matched, "samples": C.shape[1],
                      "deposited_columns": D.shape[1], "median_spearman": np.median(rho) if rho else np.nan,
                      "min_spearman": min(rho) if rho else np.nan})
+        rt = [r["spearman_tpm"] for r in rows if r["study"] == study and "spearman_tpm" in r]
+        if rt:
+            summ[-1].update({"median_spearman_tpm": np.median(rt), "min_spearman_tpm": min(rt)})
         print(summ[-1])
     pd.DataFrame(rows).to_csv(ROOT / "qc/concordance.csv", index=False)
     pd.DataFrame(summ).to_csv(ROOT / "qc/concordance_summary.csv", index=False)

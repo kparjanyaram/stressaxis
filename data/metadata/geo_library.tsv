@@ -1,0 +1,8 @@
+study	protocol_class	evidence
+GSE115556	not_stated	
+GSE226082	stranded	sed. RNA-Seq samples were prepared with the Illumina Truseq Stranded ribo-zero kit. | Cells were rapidly vacuum filtered and fla
+GSE312455	stranded	tion. | RNA-Seq | RNA-seq libraries were prepared using the KAPA mRNA HyperPrep Kit (Roche) and KAPA Single-Indexed Adapter Set A + B, acco
+GSE331206	3prime_tag	ples, cDNA was generated from 100 ng of total RNA using the QuantSeq 3' mRNA-Seq Library Prep Kit for Illumina FWD (Lexogen). In
+GSE339192	stranded	e-level quantification with featureCounts (subread v2.1.1), strand-specific, exon + 3'UTR features, grouped by gene_id. | H9B6XN_10_CHX
+GSE42983	unstranded	pared according to Illumina's instructions accompanying the TruSeq RNA Sample Preparation Kit (cat # RS-122-2001). After adapter ligation DNA
+GSE94495	stranded	one with cuffdiff | Genome_build: sacCer3 | Illumina Truseq Stranded mRNA | Mapping was performed with tophat2 | Merging of fast

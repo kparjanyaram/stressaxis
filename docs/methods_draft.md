@@ -27,7 +27,14 @@ Runs were processed on a laptop (WSL2 Ubuntu), except GSE115556 (391 runs), whic
 
 ## Read processing and quantification
 
-Reads were trimmed and quality-filtered with fastp 1.1.0 (default quality and length filters; automatic adapter detection, plus `--detect_adapter_for_pe` for paired-end runs). Transcript abundance was estimated with Salmon 1.10.3 in selective-alignment mode against a decoy-aware index built from Ensembl release 115 R64-1-1 cDNA with the full genome as decoy (k = 23, to accommodate reads as short as 40 nt), with automatic library-type detection (`-l A`) and sequence-bias correction (`--seqBias`; `--gcBias` additionally for paired-end runs). Gene-level counts were obtained by summing transcript `NumReads` per gene (tx2gene from the cDNA headers; 6,612 transcripts, one per gene) and per GSM, and rounded to integers. Salmon collapses sequence-identical transcripts when building the index (41 duplicates, listed in `ref/salmon_idx/duplicate_clusters.tsv`), so count tables have 6,571 genes. The Salmon-inferred library type is recorded per sample. Three studies have mixed types: GSE226082 (SF, U), GSE331206 (SR, U) and GSE115556 (SF, SR). ⟨Comparison with the GEO library description to be added.⟩ All software versions are pinned in `envs/ngs.lock.yml` (Python 3.11.16, Salmon 1.10.3, fastp 1.1.0, SRA Toolkit 3.4.1, MultiQC 1.35, PyDESeq2 0.5.4). The workflow is implemented in Snakemake 9.27.2.
+Reads were trimmed and quality-filtered with fastp 1.1.0 (default quality and length filters; automatic adapter detection, plus `--detect_adapter_for_pe` for paired-end runs). Transcript abundance was estimated with Salmon 1.10.3 in selective-alignment mode against a decoy-aware index built from Ensembl release 115 R64-1-1 cDNA with the full genome as decoy (k = 23, to accommodate reads as short as 40 nt), with automatic library-type detection (`-l A`) and sequence-bias correction (`--seqBias`; `--gcBias` additionally for paired-end runs). Gene-level counts were obtained by summing transcript `NumReads` per gene (tx2gene from the cDNA headers; 6,612 transcripts, one per gene) and per GSM, and rounded to integers. Salmon collapses sequence-identical transcripts when building the index (41 duplicates, listed in `ref/salmon_idx/duplicate_clusters.tsv`), so count tables have 6,571 genes. The Salmon-inferred library type was compared with the library protocol in each study's GEO sample records, downloaded 7 December 2026 (`data/external/geo_soft/`). Each protocol was classified from its text alone as 3′-tag, stranded, unstranded or not stated (`workflow/scripts/geo_library.py`, `data/metadata/geo_library.tsv`). A sample is flagged (`libtype_flag`) if Salmon finds it unstranded while GEO says stranded (or the reverse), or if its type differs from its study's majority. Flags do not exclude.
+
+Results:
+
+- Inferred types agree with GEO for GSE42983 (unstranded) and for GSE94495, GSE312455 and GSE339192 (stranded). GSE115556 ("Illumina tru-seq") and PRJNA435567 (no GEO series) do not state strandedness.
+- **GSE226082:** GEO describes TruSeq Stranded libraries. Five samples are stranded, but three (rad6Δ rep 2 and both rad6Δ + H2O2 samples) are effectively unstranded (about 60:40 sense:antisense), and they are flagged. GEO notes that rRNA was removed with custom oligos in some samples and Ribo-Zero in others. The flagged samples may reflect such a preparation batch, which coincides with the rad6Δ genotype.
+- **GSE115556:** one sample differs from its study's majority (SF against SR); it was already excluded.
+- **GSE331206:** GEO describes QuantSeq 3′ mRNA-seq FWD libraries, a 3′-tag protocol that the frozen library rule excludes. The ENA metadata used for the run manifest did not show this. The study is therefore excluded on two independent grounds: the library rule, and too few protein-coding reads (Amendment 04). All software versions are pinned in `envs/ngs.lock.yml` (Python 3.11.16, Salmon 1.10.3, fastp 1.1.0, SRA Toolkit 3.4.1, MultiQC 1.35, PyDESeq2 0.5.4). The workflow is implemented in Snakemake 9.27.2.
 
 ## Sample quality control (thresholds frozen before quantification)
 
@@ -46,7 +53,7 @@ Of 632 samples, 57 were excluded and **575 samples from 7 studies** were kept:
 | GSE226082 | 8 | 8 | 0 | 8 | 0.177 | 16.8 M |
 | PRJNA435567 | 4 | 4 | 0 | 0 | 0.853 | 29.4 M |
 | GSE339192 | 54 | 54 | 0 | 28 | 0.497 | 9.8 M |
-| GSE331206 | 45 | 0 | 45 (too few protein-coding reads) | 45 | 0.279 | 0.11 M |
+| GSE331206 | 45 | 0 | 45 (3′-tag library: frozen library rule; and too few protein-coding reads) | 45 | 0.279 | 0.11 M |
 | GSE94495 | 24 | 24 | 0 | 0 | 0.787 | 10.4 M |
 | GSE312455 | 88 | 87 | 1 (replicate correlation) | 0 | 0.808 | 12.2 M |
 | GSE115556 | 391 | 380 | 11 (8 replicate correlation; 2 too few reads; 1 both) | 7 | 0.740 | 6.0 M |
@@ -61,9 +68,9 @@ For each study with deposited gene-level values on GEO, we computed per-sample S
 |---|---|---|---|---|---|
 | GSE312455 | RSEM expected counts | 88 / 88 | 0.998 | 0.997 | |
 | GSE115556 | raw counts | 295 / 391 | 0.978 | 0.969 | 96 samples absent from the deposited matrix |
-| GSE94495 | FPKM | 24 / 24 | 0.665 | 0.649 | ⟨explanation pending⟩ |
+| GSE94495 | FPKM | 24 / 24 | 0.665 (0.856 against our TPM) | 0.649 (0.841) | FPKM is corrected for gene length and counts are not; like-for-like (TPM vs FPKM) ρ is 0.856. The remainder is consistent with the authors' pipeline (TopHat2/Cufflinks, sacCer3). Every sample's label-assigned column is from its own condition; no mislabelling. |
 | GSE331206 | normalised counts | 36 / 45 | 0.288 | 0.204 | strain W34-70 absent from the deposit; study excluded by QC (rRNA) |
-| GSE339192 | counts | 0 / 54 | — | — | deposited columns are sequencing-library IDs with no public mapping to samples; not matched |
+| GSE339192 | counts | 30 / 54 | 0.974 | 0.958 | deposited columns are sequencing-library IDs, linked to samples through each GEO record's description (e.g. `36RZ7R_4_H_1`); 24 samples are absent from the deposit |
 | GSE42983, GSE226082 | coverage tracks only | — | — | — | no count-level comparison |
 | PRJNA435567 | no GEO series | — | — | — | no count-level comparison |
 

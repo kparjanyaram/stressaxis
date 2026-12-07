@@ -94,11 +94,40 @@ def exclusion_reasons(row, rules: dict) -> dict:
     rep02 = ([f"replicate_corr {row.replicate_corr:.3f} < median-3MAD {row.replicate_corr_threshold:.3f} and < {floor}"]
              if rel and (floor is None or row.replicate_corr < floor) else [])
     flag = rules.get("mapping_rate_rule") == "flag"
-    a02 = reads_old + maprate + rep02
-    a03 = reads_old + rep02 if flag else a02
-    current = reads + rep02 + ([] if flag else maprate)
-    return {"a01": "; ".join(reads_old + maprate + rep01), "a02": "; ".join(a02), "a03": "; ".join(a03),
+    lib = [row.library_rule] if getattr(row, "library_rule", "") else []  # frozen library rule (Amendment 01): all rule sets
+    a02 = lib + reads_old + maprate + rep02
+    a03 = lib + reads_old + rep02 if flag else a02
+    current = lib + reads + rep02 + ([] if flag else maprate)
+    return {"a01": "; ".join(lib + reads_old + maprate + rep01), "a02": "; ".join(a02), "a03": "; ".join(a03),
             "current": "; ".join(current)}
+
+
+def library_checks(Q: pd.DataFrame, study: str, exclude_types: list) -> pd.DataFrame:
+    """Frozen library rules applied with the GEO protocol text (data/metadata/geo_library.tsv).
+
+    library_rule: exclusion reason if GEO describes a library type the frozen rule excludes (e.g. QuantSeq 3' tag).
+    libtype_flag: Salmon-inferred type disagrees with GEO (stranded vs unstranded), or differs from the study's majority.
+    Flags never exclude.
+    """
+    p = ROOT / "data/metadata/geo_library.tsv"
+    geo = pd.read_csv(p, sep="\t").set_index("study") if p.exists() else pd.DataFrame()
+    cls = geo.protocol_class.get(study, "not_stated") if "protocol_class" in geo else "not_stated"
+    Q["geo_protocol_class"] = cls
+    excluded_cls = {"3prime_tag"} if {"3prime_tag", "QuantSeq"} & set(exclude_types) else set()
+    Q["library_rule"] = f"library_type {cls} (GEO protocol; frozen library rule)" if cls in excluded_cls else ""
+    majority = Q.salmon_libtype.mode().iloc[0] if len(Q) else ""
+    flags = []
+    for t in Q.salmon_libtype:
+        f = []
+        if cls == "stranded" and t == "U":
+            f.append("Salmon unstranded; GEO stranded")
+        if cls == "unstranded" and t not in ("U", "IU"):
+            f.append(f"Salmon stranded ({t}); GEO unstranded")
+        if t != majority:
+            f.append(f"differs from study majority ({majority})")
+        flags.append("; ".join(f))
+    Q["libtype_flag"] = flags
+    return Q
 
 
 def main(study: str):
@@ -153,6 +182,8 @@ def main(study: str):
     med, md = np.nanmedian(Q.replicate_corr), mad(Q.replicate_corr.dropna())
     Q["replicate_corr_threshold"] = med - rules["replicate_correlation_mad_k"] * md
 
+    lib_rules = yaml.safe_load(open(ROOT / "config/qc_rules.yaml")).get("library_types", {})
+    Q = library_checks(Q, study, lib_rules.get("exclude", []))
     decisions = [exclusion_reasons(row, rules) for _, row in Q.iterrows()]
     Q["low_mapping_rate"] = Q.mapping_rate < rules["min_salmon_mapping_rate"]  # Amendment 03: reported flag
     Q["excluded_amendment01"] = [bool(d["a01"]) for d in decisions]

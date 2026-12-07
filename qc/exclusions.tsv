@@ -1,49 +1,49 @@
 sample_id	exclusion_reason	study
-GSM9741948	reads_assigned_protein_coding 78996 < 2000000	GSE331206
-GSM9741949	reads_assigned_protein_coding 61964 < 2000000	GSE331206
-GSM9741950	reads_assigned_protein_coding 73779 < 2000000	GSE331206
-GSM9741951	reads_assigned_protein_coding 94040 < 2000000	GSE331206
-GSM9741952	reads_assigned_protein_coding 79130 < 2000000	GSE331206
-GSM9741953	reads_assigned_protein_coding 63568 < 2000000	GSE331206
-GSM9741954	reads_assigned_protein_coding 75364 < 2000000	GSE331206
-GSM9741955	reads_assigned_protein_coding 67030 < 2000000	GSE331206
-GSM9741956	reads_assigned_protein_coding 66741 < 2000000	GSE331206
-GSM9741957	reads_assigned_protein_coding 112695 < 2000000	GSE331206
-GSM9741958	reads_assigned_protein_coding 87579 < 2000000	GSE331206
-GSM9741959	reads_assigned_protein_coding 108341 < 2000000	GSE331206
-GSM9741960	reads_assigned_protein_coding 118769 < 2000000	GSE331206
-GSM9741961	reads_assigned_protein_coding 104840 < 2000000	GSE331206
-GSM9741962	reads_assigned_protein_coding 97207 < 2000000	GSE331206
-GSM9741963	reads_assigned_protein_coding 97397 < 2000000	GSE331206
-GSM9741964	reads_assigned_protein_coding 99764 < 2000000	GSE331206
-GSM9741965	reads_assigned_protein_coding 1000187 < 2000000; replicate_corr 0.487 < median-3MAD 0.581 and < 0.9	GSE331206
-GSM9741966	reads_assigned_protein_coding 129793 < 2000000	GSE331206
-GSM9741967	reads_assigned_protein_coding 132424 < 2000000	GSE331206
-GSM9741968	reads_assigned_protein_coding 108073 < 2000000	GSE331206
-GSM9741969	reads_assigned_protein_coding 136708 < 2000000	GSE331206
-GSM9741970	reads_assigned_protein_coding 152818 < 2000000	GSE331206
-GSM9741971	reads_assigned_protein_coding 1406168 < 2000000; replicate_corr 0.532 < median-3MAD 0.581 and < 0.9	GSE331206
-GSM9741972	reads_assigned_protein_coding 123186 < 2000000	GSE331206
-GSM9741973	reads_assigned_protein_coding 130883 < 2000000	GSE331206
-GSM9741974	reads_assigned_protein_coding 95027 < 2000000	GSE331206
-GSM9741975	reads_assigned_protein_coding 148188 < 2000000	GSE331206
-GSM9741976	reads_assigned_protein_coding 165990 < 2000000	GSE331206
-GSM9741977	reads_assigned_protein_coding 179342 < 2000000	GSE331206
-GSM9741978	reads_assigned_protein_coding 122390 < 2000000	GSE331206
-GSM9741979	reads_assigned_protein_coding 1294902 < 2000000	GSE331206
-GSM9741980	reads_assigned_protein_coding 110705 < 2000000	GSE331206
-GSM9741981	reads_assigned_protein_coding 1214386 < 2000000; replicate_corr 0.528 < median-3MAD 0.581 and < 0.9	GSE331206
-GSM9741982	reads_assigned_protein_coding 110070 < 2000000	GSE331206
-GSM9741983	reads_assigned_protein_coding 127435 < 2000000	GSE331206
-GSM9741984	reads_assigned_protein_coding 113237 < 2000000	GSE331206
-GSM9741985	reads_assigned_protein_coding 120017 < 2000000	GSE331206
-GSM9741986	reads_assigned_protein_coding 139437 < 2000000	GSE331206
-GSM9741987	reads_assigned_protein_coding 118034 < 2000000	GSE331206
-GSM9741988	reads_assigned_protein_coding 103936 < 2000000	GSE331206
-GSM9741989	reads_assigned_protein_coding 1302201 < 2000000; replicate_corr 0.519 < median-3MAD 0.581 and < 0.9	GSE331206
-GSM9741990	reads_assigned_protein_coding 105925 < 2000000	GSE331206
-GSM9741991	reads_assigned_protein_coding 105042 < 2000000	GSE331206
-GSM9741992	reads_assigned_protein_coding 129940 < 2000000	GSE331206
+GSM9741948	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 78996 < 2000000	GSE331206
+GSM9741949	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 61964 < 2000000	GSE331206
+GSM9741950	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 73779 < 2000000	GSE331206
+GSM9741951	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 94040 < 2000000	GSE331206
+GSM9741952	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 79130 < 2000000	GSE331206
+GSM9741953	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 63568 < 2000000	GSE331206
+GSM9741954	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 75364 < 2000000	GSE331206
+GSM9741955	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 67030 < 2000000	GSE331206
+GSM9741956	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 66741 < 2000000	GSE331206
+GSM9741957	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 112695 < 2000000	GSE331206
+GSM9741958	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 87579 < 2000000	GSE331206
+GSM9741959	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 108341 < 2000000	GSE331206
+GSM9741960	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 118769 < 2000000	GSE331206
+GSM9741961	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 104840 < 2000000	GSE331206
+GSM9741962	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 97207 < 2000000	GSE331206
+GSM9741963	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 97397 < 2000000	GSE331206
+GSM9741964	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 99764 < 2000000	GSE331206
+GSM9741965	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 1000187 < 2000000; replicate_corr 0.487 < median-3MAD 0.581 and < 0.9	GSE331206
+GSM9741966	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 129793 < 2000000	GSE331206
+GSM9741967	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 132424 < 2000000	GSE331206
+GSM9741968	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 108073 < 2000000	GSE331206
+GSM9741969	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 136708 < 2000000	GSE331206
+GSM9741970	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 152818 < 2000000	GSE331206
+GSM9741971	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 1406168 < 2000000; replicate_corr 0.532 < median-3MAD 0.581 and < 0.9	GSE331206
+GSM9741972	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 123186 < 2000000	GSE331206
+GSM9741973	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 130883 < 2000000	GSE331206
+GSM9741974	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 95027 < 2000000	GSE331206
+GSM9741975	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 148188 < 2000000	GSE331206
+GSM9741976	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 165990 < 2000000	GSE331206
+GSM9741977	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 179342 < 2000000	GSE331206
+GSM9741978	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 122390 < 2000000	GSE331206
+GSM9741979	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 1294902 < 2000000	GSE331206
+GSM9741980	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 110705 < 2000000	GSE331206
+GSM9741981	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 1214386 < 2000000; replicate_corr 0.528 < median-3MAD 0.581 and < 0.9	GSE331206
+GSM9741982	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 110070 < 2000000	GSE331206
+GSM9741983	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 127435 < 2000000	GSE331206
+GSM9741984	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 113237 < 2000000	GSE331206
+GSM9741985	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 120017 < 2000000	GSE331206
+GSM9741986	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 139437 < 2000000	GSE331206
+GSM9741987	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 118034 < 2000000	GSE331206
+GSM9741988	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 103936 < 2000000	GSE331206
+GSM9741989	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 1302201 < 2000000; replicate_corr 0.519 < median-3MAD 0.581 and < 0.9	GSE331206
+GSM9741990	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 105925 < 2000000	GSE331206
+GSM9741991	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 105042 < 2000000	GSE331206
+GSM9741992	library_type 3prime_tag (GEO protocol; frozen library rule); reads_assigned_protein_coding 129940 < 2000000	GSE331206
 GSM9346171	replicate_corr 0.875 < median-3MAD 0.970 and < 0.9	GSE312455
 GSM3182100	replicate_corr 0.811 < median-3MAD 0.813 and < 0.9	GSE115556
 GSM3182112	reads_assigned_protein_coding 1876318 < 2000000	GSE115556

@@ -86,3 +86,16 @@ def test_amendment04_counts_protein_coding_outside_rrna():
     assert not d["a03"] and "reads_assigned_protein_coding" in d["current"]
     genes = qc_gene_set()
     assert "YLR154W-C" not in genes and "YAL001C" in genes and len(genes) > 6000
+
+
+def test_concordance_gse339192_library_id():
+    assert key_dep("GSE339192", "36RZ7R_4") == key_sample("GSE339192", "36RZ7R_4_H_1")
+    assert key_dep("GSE339192", "H9B6XN_10") == key_sample("GSE339192", "H9B6XN_10_CHX_1")
+    assert key_sample("GSE339192", "wild-type, heat shock, rep1") is None
+
+
+def test_library_rule_excludes_3prime_tag_under_every_rule_set():
+    s = sample()
+    s.library_rule = "library_type 3prime_tag (GEO protocol; frozen library rule)"
+    d = exclusion_reasons(s, RULES)
+    assert all("3prime_tag" in d[k] for k in ("a01", "a02", "a03", "current"))
