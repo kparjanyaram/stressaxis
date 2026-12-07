@@ -1,0 +1,58 @@
+study,contrast_id,primary,deposited_quantity,matched_treatment,matched_control,genes_compared,spearman_lfc,genes_sig_both,sign_agreement_sig,note
+GSE115556,GSE115556_WT_Cocktail_Azetidine,False,raw counts,3,4,5586.0,0.9845,3608.0,1.0,
+GSE115556,GSE115556_WT_Cocktail_Fluconazole,False,raw counts,4,4,5620.0,0.9916,3769.0,1.0,
+GSE115556,GSE115556_WT_Cocktail_Glucose_Dropout,False,raw counts,4,4,5606.0,0.9933,4304.0,0.9998,
+GSE115556,GSE115556_WT_Cocktail_Heatshock,False,raw counts,3,4,5666.0,0.987,3737.0,0.9997,
+GSE115556,GSE115556_WT_Cocktail_Menadione,False,raw counts,4,4,5608.0,0.9901,3118.0,1.0,
+GSE115556,GSE115556_WT_Cocktail_Rapamycin,False,raw counts,3,4,5640.0,0.9819,3887.0,0.9995,
+GSE115556,GSE115556_WT_Cocktail_Salt,False,raw counts,3,4,5649.0,0.9784,3546.0,0.9994,
+GSE115556,GSE115556_WT_Cocktail_Tunicamycin,False,raw counts,3,4,5594.0,0.9518,1377.0,1.0,
+GSE115556,GSE115556_WT_None_Azetidine,,raw counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE115556,GSE115556_WT_None_Fluconazole,,raw counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE115556,GSE115556_WT_None_Glucose_Dropout,,raw counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE115556,GSE115556_WT_None_Heatshock,,raw counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE115556,GSE115556_WT_None_Menadione,,raw counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE115556,GSE115556_WT_None_Rapamycin,,raw counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE115556,GSE115556_WT_None_Salt,,raw counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE115556,GSE115556_WT_None_Tunicamycin,,raw counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE312455,GSE312455_DBY8268_WT_H2O2,True,RSEM expected counts,3,3,5624.0,0.9982,4561.0,0.9998,
+GSE312455,GSE312455_DBY8268_WT_NaCl,True,RSEM expected counts,3,3,5603.0,0.9949,3248.0,1.0,
+GSE312455,GSE312455_DBY8268_WT_ethanol,True,RSEM expected counts,3,3,5724.0,0.9986,4668.0,0.9998,
+GSE312455,GSE312455_DBY8268_hog1_H2O2,False,RSEM expected counts,3,3,5632.0,0.9982,4584.0,1.0,
+GSE312455,GSE312455_DBY8268_hog1_NaCl,False,RSEM expected counts,3,3,5647.0,0.9969,3311.0,1.0,
+GSE312455,GSE312455_DBY8268_hog1_ethanol,False,RSEM expected counts,3,3,5715.0,0.9978,4669.0,1.0,
+GSE312455,GSE312455_M22_WT_H2O2,True,RSEM expected counts,4,4,5682.0,0.9977,4354.0,1.0,
+GSE312455,GSE312455_M22_WT_NaCl,True,RSEM expected counts,4,4,5589.0,0.9963,3492.0,1.0,
+GSE312455,GSE312455_M22_WT_ethanol,True,RSEM expected counts,4,4,5605.0,0.9984,4116.0,0.9998,
+GSE312455,GSE312455_M22_hog1_H2O2,False,RSEM expected counts,4,4,5681.0,0.9984,4513.0,1.0,
+GSE312455,GSE312455_M22_hog1_NaCl,False,RSEM expected counts,4,4,5734.0,0.9981,4230.0,1.0,
+GSE312455,GSE312455_M22_hog1_ethanol,False,RSEM expected counts,4,4,5632.0,0.9975,4174.0,0.9998,
+GSE312455,GSE312455_YPS606_WT_H2O2,True,RSEM expected counts,4,4,5571.0,0.9986,3820.0,1.0,
+GSE312455,GSE312455_YPS606_WT_NaCl,True,RSEM expected counts,3,4,5639.0,0.9973,3050.0,1.0,
+GSE312455,GSE312455_YPS606_WT_ethanol,True,RSEM expected counts,4,4,5550.0,0.9969,3626.0,0.9997,
+GSE312455,GSE312455_YPS606_hog1_H2O2,False,RSEM expected counts,4,4,5597.0,0.9978,4044.0,1.0,
+GSE312455,GSE312455_YPS606_hog1_NaCl,False,RSEM expected counts,4,4,5821.0,0.9979,3380.0,1.0,
+GSE312455,GSE312455_YPS606_hog1_ethanol,False,RSEM expected counts,4,4,5660.0,0.9962,3613.0,1.0,
+GSE339192,GSE339192_Sis1AA_AZC,,counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE339192,GSE339192_Sis1AA_DZA,,counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE339192,GSE339192_Sis1AA_NaCl,,counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE339192,GSE339192_Sis1AA_arsenite,,counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE339192,GSE339192_Sis1AA_heatshock,,counts,0,0,,,,,fewer than 2 matched samples per arm
+GSE339192,GSE339192_WT_AZC,True,counts,3,3,5610.0,0.8628,579.0,0.9983,
+GSE339192,GSE339192_WT_CHX_AZC,False,counts,3,3,5893.0,0.9848,2422.0,0.9996,
+GSE339192,GSE339192_WT_CHX_DZA,False,counts,3,3,5803.0,0.984,1999.0,1.0,
+GSE339192,GSE339192_WT_CHX_NaCl,False,counts,3,3,5803.0,0.9764,1882.0,1.0,
+GSE339192,GSE339192_WT_CHX_arsenite,False,counts,3,3,5819.0,0.9846,2401.0,1.0,
+GSE339192,GSE339192_WT_CHX_heatshock,False,counts,3,3,5823.0,0.9721,3111.0,0.9997,
+GSE339192,GSE339192_WT_DZA,True,counts,0,3,,,,,fewer than 2 matched samples per arm
+GSE339192,GSE339192_WT_NaCl,True,counts,0,3,,,,,fewer than 2 matched samples per arm
+GSE339192,GSE339192_WT_arsenite,True,counts,3,3,5701.0,0.9688,3162.0,0.9997,
+GSE339192,GSE339192_WT_heatshock,True,counts,3,3,5688.0,0.9881,3948.0,0.9995,
+GSE94495,GSE94495_Mut1_NaCl_t10,False,FPKM,2,2,5591.0,0.9776,,,
+GSE94495,GSE94495_Mut1_NaCl_t20,False,FPKM,2,2,5594.0,0.9726,,,
+GSE94495,GSE94495_Mut2_NaCl_t10,False,FPKM,2,2,5558.0,0.9744,,,
+GSE94495,GSE94495_Mut2_NaCl_t20,False,FPKM,2,2,5573.0,0.9686,,,
+GSE94495,GSE94495_Mut3_NaCl_t10,False,FPKM,2,2,5582.0,0.9701,,,
+GSE94495,GSE94495_Mut3_NaCl_t20,False,FPKM,2,2,5590.0,0.974,,,
+GSE94495,GSE94495_WT_NaCl_t10,False,FPKM,2,2,5635.0,0.9662,,,
+GSE94495,GSE94495_WT_NaCl_t20,True,FPKM,2,2,5643.0,0.9677,,,

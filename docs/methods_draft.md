@@ -82,7 +82,11 @@ All 8 scheduled studies were quantified by 5 December 2026, before the 6 Decembe
 
 ## Differential expression
 
-Contrasts were defined from GEO/ENA sample labels only (`workflow/scripts/build_contrasts.py`; Amendment 06): 63 treatment-versus-control contrasts in 7 studies, using samples kept by QC. Of these, 26 are primary (wild type, no co-treatment, latest time point): 6 H2O2 and 20 other stresses. The other 37 are secondary (mutant backgrounds, cycloheximide or anchor-away co-treatment, kinase-inhibitor arm, earlier time points). Differential expression was estimated per contrast with PyDESeq2 0.5.4, with design `~ condition` (or `~ batch + condition` where a study declares batches, e.g. GSE312455), saving log2 fold change, its standard error and the Wald p-value for every gene and contrast. Fold changes were compared with those from deposited counts (Spearman, per contrast).
+Contrasts were defined from GEO/ENA sample labels only (`workflow/scripts/build_contrasts.py`; Amendment 06): 63 treatment-versus-control contrasts in 7 studies, using samples kept by QC. Of these, 26 are primary (wild type, no co-treatment, latest time point): 6 H2O2 and 20 other stresses. The other 37 are secondary (mutant backgrounds, cycloheximide or anchor-away co-treatment, kinase-inhibitor arm, earlier time points). Differential expression was estimated per contrast with PyDESeq2 0.5.4, with design `~ condition` (or `~ batch + condition` where a study declares batches, e.g. GSE312455), saving log2 fold change, its standard error and the Wald p-value for every gene and contrast. Fold changes were compared with the same contrasts computed from the deposited data (`workflow/scripts/fc_concordance.py`, `qc/fc_concordance.csv`), as a pipeline check that never changes a decision:
+
+- **Method:** PyDESeq2 with the same design on deposited counts (GSE115556, GSE312455, GSE339192), or log2 FPKM ratios (GSE94495). Spearman correlation of log2 fold changes over genes with reprocessed baseMean ≥ 10.
+- **Results:** 42 contrasts could be compared (≥ 2 matched samples per arm). The median ρ per study was 0.986 (GSE115556, 8 contrasts), 0.998 (GSE312455, 18), 0.980 (GSE339192, 8; minimum 0.863 for wild-type AZC) and 0.971 (GSE94495, 8). Among genes significant in both analyses, 99.8–100 % changed in the same direction.
+- **Not compared (21 contrasts):** their samples are absent from the deposits: GSE115556 without inhibitor, GSE339192 Sis1 anchor-away, and wild-type DZA and NaCl.
 
 ## Downstream analyses
 
