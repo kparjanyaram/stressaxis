@@ -1,0 +1,412 @@
+contrast_id	study	sample_id	role	batch	stressor	stressor_class	oxidative_sensitivity	genotype	primary	note
+GSE42983_WT_H2O2_0.5h	GSE42983	GSM1054396	treatment		H2O2	oxidative	True	WT	True	0.4 mM H2O2, 30 min
+GSE42983_WT_H2O2_0.5h	GSE42983	GSM1054397	treatment		H2O2	oxidative	True	WT	True	0.4 mM H2O2, 30 min
+GSE42983_WT_H2O2_0.5h	GSE42983	GSM1054398	treatment		H2O2	oxidative	True	WT	True	0.4 mM H2O2, 30 min
+GSE42983_WT_H2O2_0.5h	GSE42983	GSM1054393	control		H2O2	oxidative	True	WT	True	0.4 mM H2O2, 30 min
+GSE42983_WT_H2O2_0.5h	GSE42983	GSM1054394	control		H2O2	oxidative	True	WT	True	0.4 mM H2O2, 30 min
+GSE42983_WT_H2O2_0.5h	GSE42983	GSM1054395	control		H2O2	oxidative	True	WT	True	0.4 mM H2O2, 30 min
+GSE42983_ecm5D_H2O2_0.5h	GSE42983	GSM1054408	treatment		H2O2	oxidative	True	ecm5D	False	0.4 mM H2O2, 30 min
+GSE42983_ecm5D_H2O2_0.5h	GSE42983	GSM1054409	treatment		H2O2	oxidative	True	ecm5D	False	0.4 mM H2O2, 30 min
+GSE42983_ecm5D_H2O2_0.5h	GSE42983	GSM1054410	treatment		H2O2	oxidative	True	ecm5D	False	0.4 mM H2O2, 30 min
+GSE42983_ecm5D_H2O2_0.5h	GSE42983	GSM1054405	control		H2O2	oxidative	True	ecm5D	False	0.4 mM H2O2, 30 min
+GSE42983_ecm5D_H2O2_0.5h	GSE42983	GSM1054406	control		H2O2	oxidative	True	ecm5D	False	0.4 mM H2O2, 30 min
+GSE42983_ecm5D_H2O2_0.5h	GSE42983	GSM1054407	control		H2O2	oxidative	True	ecm5D	False	0.4 mM H2O2, 30 min
+GSE42983_snt2D_H2O2_0.5h	GSE42983	GSM1054402	treatment		H2O2	oxidative	True	snt2D	False	0.4 mM H2O2, 30 min
+GSE42983_snt2D_H2O2_0.5h	GSE42983	GSM1054403	treatment		H2O2	oxidative	True	snt2D	False	0.4 mM H2O2, 30 min
+GSE42983_snt2D_H2O2_0.5h	GSE42983	GSM1054404	treatment		H2O2	oxidative	True	snt2D	False	0.4 mM H2O2, 30 min
+GSE42983_snt2D_H2O2_0.5h	GSE42983	GSM1054399	control		H2O2	oxidative	True	snt2D	False	0.4 mM H2O2, 30 min
+GSE42983_snt2D_H2O2_0.5h	GSE42983	GSM1054400	control		H2O2	oxidative	True	snt2D	False	0.4 mM H2O2, 30 min
+GSE42983_snt2D_H2O2_0.5h	GSE42983	GSM1054401	control		H2O2	oxidative	True	snt2D	False	0.4 mM H2O2, 30 min
+GSE226082_WT_H2O2	GSE226082	GSM7062941	treatment		H2O2	oxidative	True	WT	True	0.6 mM H2O2, 30 min
+GSE226082_WT_H2O2	GSE226082	GSM7062942	treatment		H2O2	oxidative	True	WT	True	0.6 mM H2O2, 30 min
+GSE226082_WT_H2O2	GSE226082	GSM7062939	control		H2O2	oxidative	True	WT	True	0.6 mM H2O2, 30 min
+GSE226082_WT_H2O2	GSE226082	GSM7062940	control		H2O2	oxidative	True	WT	True	0.6 mM H2O2, 30 min
+GSE226082_rad6_H2O2	GSE226082	GSM7062945	treatment		H2O2	oxidative	True	rad6Δ	False	0.6 mM H2O2, 30 min; 3 of 4 samples flagged unstranded (libtype_flag): library batch confounded with rad6Δ
+GSE226082_rad6_H2O2	GSE226082	GSM7062946	treatment		H2O2	oxidative	True	rad6Δ	False	0.6 mM H2O2, 30 min; 3 of 4 samples flagged unstranded (libtype_flag): library batch confounded with rad6Δ
+GSE226082_rad6_H2O2	GSE226082	GSM7062943	control		H2O2	oxidative	True	rad6Δ	False	0.6 mM H2O2, 30 min; 3 of 4 samples flagged unstranded (libtype_flag): library batch confounded with rad6Δ
+GSE226082_rad6_H2O2	GSE226082	GSM7062944	control		H2O2	oxidative	True	rad6Δ	False	0.6 mM H2O2, 30 min; 3 of 4 samples flagged unstranded (libtype_flag): library batch confounded with rad6Δ
+PRJNA435567_WT_oxidative	PRJNA435567	RNA_stress_rep1	treatment		H2O2	oxidative	True	WT	True	CONFIRM: BioProject says only 'oxidative stress'; agent recorded as H2O2 from the frozen Tier 1 list
+PRJNA435567_WT_oxidative	PRJNA435567	RNA_stress_rep2	treatment		H2O2	oxidative	True	WT	True	CONFIRM: BioProject says only 'oxidative stress'; agent recorded as H2O2 from the frozen Tier 1 list
+PRJNA435567_WT_oxidative	PRJNA435567	RNA_normal_rep1	control		H2O2	oxidative	True	WT	True	CONFIRM: BioProject says only 'oxidative stress'; agent recorded as H2O2 from the frozen Tier 1 list
+PRJNA435567_WT_oxidative	PRJNA435567	RNA_normal_rep2	control		H2O2	oxidative	True	WT	True	CONFIRM: BioProject says only 'oxidative stress'; agent recorded as H2O2 from the frozen Tier 1 list
+GSE339192_WT_AZC	GSE339192	GSM9889923	treatment		AZC	other_stress	False	WT	True	
+GSE339192_WT_AZC	GSE339192	GSM9889924	treatment		AZC	other_stress	False	WT	True	
+GSE339192_WT_AZC	GSE339192	GSM9889925	treatment		AZC	other_stress	False	WT	True	
+GSE339192_WT_AZC	GSE339192	GSM9889911	control		AZC	other_stress	False	WT	True	
+GSE339192_WT_AZC	GSE339192	GSM9889912	control		AZC	other_stress	False	WT	True	
+GSE339192_WT_AZC	GSE339192	GSM9889913	control		AZC	other_stress	False	WT	True	
+GSE339192_WT_CHX_AZC	GSE339192	GSM9889920	treatment		AZC	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_AZC	GSE339192	GSM9889921	treatment		AZC	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_AZC	GSE339192	GSM9889922	treatment		AZC	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_AZC	GSE339192	GSM9889932	control		AZC	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_AZC	GSE339192	GSM9889933	control		AZC	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_AZC	GSE339192	GSM9889934	control		AZC	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_Sis1AA_AZC	GSE339192	GSM9889938	treatment		AZC	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_AZC	GSE339192	GSM9889939	treatment		AZC	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_AZC	GSE339192	GSM9889940	treatment		AZC	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_AZC	GSE339192	GSM9889950	control		AZC	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_AZC	GSE339192	GSM9889951	control		AZC	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_AZC	GSE339192	GSM9889952	control		AZC	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_WT_DZA	GSE339192	GSM9889956	treatment		DZA	other_stress	False	WT	True	
+GSE339192_WT_DZA	GSE339192	GSM9889957	treatment		DZA	other_stress	False	WT	True	
+GSE339192_WT_DZA	GSE339192	GSM9889958	treatment		DZA	other_stress	False	WT	True	
+GSE339192_WT_DZA	GSE339192	GSM9889911	control		DZA	other_stress	False	WT	True	
+GSE339192_WT_DZA	GSE339192	GSM9889912	control		DZA	other_stress	False	WT	True	
+GSE339192_WT_DZA	GSE339192	GSM9889913	control		DZA	other_stress	False	WT	True	
+GSE339192_WT_CHX_DZA	GSE339192	GSM9889926	treatment		DZA	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_DZA	GSE339192	GSM9889927	treatment		DZA	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_DZA	GSE339192	GSM9889928	treatment		DZA	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_DZA	GSE339192	GSM9889932	control		DZA	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_DZA	GSE339192	GSM9889933	control		DZA	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_DZA	GSE339192	GSM9889934	control		DZA	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_Sis1AA_DZA	GSE339192	GSM9889944	treatment		DZA	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_DZA	GSE339192	GSM9889945	treatment		DZA	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_DZA	GSE339192	GSM9889946	treatment		DZA	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_DZA	GSE339192	GSM9889950	control		DZA	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_DZA	GSE339192	GSM9889951	control		DZA	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_DZA	GSE339192	GSM9889952	control		DZA	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_WT_NaCl	GSE339192	GSM9889959	treatment		NaCl	other_stress	False	WT	True	
+GSE339192_WT_NaCl	GSE339192	GSM9889960	treatment		NaCl	other_stress	False	WT	True	
+GSE339192_WT_NaCl	GSE339192	GSM9889961	treatment		NaCl	other_stress	False	WT	True	
+GSE339192_WT_NaCl	GSE339192	GSM9889911	control		NaCl	other_stress	False	WT	True	
+GSE339192_WT_NaCl	GSE339192	GSM9889912	control		NaCl	other_stress	False	WT	True	
+GSE339192_WT_NaCl	GSE339192	GSM9889913	control		NaCl	other_stress	False	WT	True	
+GSE339192_WT_CHX_NaCl	GSE339192	GSM9889935	treatment		NaCl	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_NaCl	GSE339192	GSM9889936	treatment		NaCl	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_NaCl	GSE339192	GSM9889937	treatment		NaCl	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_NaCl	GSE339192	GSM9889932	control		NaCl	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_NaCl	GSE339192	GSM9889933	control		NaCl	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_NaCl	GSE339192	GSM9889934	control		NaCl	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_Sis1AA_NaCl	GSE339192	GSM9889953	treatment		NaCl	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_NaCl	GSE339192	GSM9889954	treatment		NaCl	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_NaCl	GSE339192	GSM9889955	treatment		NaCl	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_NaCl	GSE339192	GSM9889950	control		NaCl	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_NaCl	GSE339192	GSM9889951	control		NaCl	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_NaCl	GSE339192	GSM9889952	control		NaCl	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_WT_arsenite	GSE339192	GSM9889917	treatment		arsenite	other_stress	True	WT	True	
+GSE339192_WT_arsenite	GSE339192	GSM9889918	treatment		arsenite	other_stress	True	WT	True	
+GSE339192_WT_arsenite	GSE339192	GSM9889919	treatment		arsenite	other_stress	True	WT	True	
+GSE339192_WT_arsenite	GSE339192	GSM9889911	control		arsenite	other_stress	True	WT	True	
+GSE339192_WT_arsenite	GSE339192	GSM9889912	control		arsenite	other_stress	True	WT	True	
+GSE339192_WT_arsenite	GSE339192	GSM9889913	control		arsenite	other_stress	True	WT	True	
+GSE339192_WT_CHX_arsenite	GSE339192	GSM9889914	treatment		arsenite	other_stress	True	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_arsenite	GSE339192	GSM9889915	treatment		arsenite	other_stress	True	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_arsenite	GSE339192	GSM9889916	treatment		arsenite	other_stress	True	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_arsenite	GSE339192	GSM9889932	control		arsenite	other_stress	True	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_arsenite	GSE339192	GSM9889933	control		arsenite	other_stress	True	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_arsenite	GSE339192	GSM9889934	control		arsenite	other_stress	True	WT	False	cycloheximide in both arms
+GSE339192_Sis1AA_arsenite	GSE339192	GSM9889941	treatment		arsenite	other_stress	True	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_arsenite	GSE339192	GSM9889942	treatment		arsenite	other_stress	True	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_arsenite	GSE339192	GSM9889943	treatment		arsenite	other_stress	True	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_arsenite	GSE339192	GSM9889950	control		arsenite	other_stress	True	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_arsenite	GSE339192	GSM9889951	control		arsenite	other_stress	True	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_arsenite	GSE339192	GSM9889952	control		arsenite	other_stress	True	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_WT_heatshock	GSE339192	GSM9889908	treatment		heat shock	other_stress	False	WT	True	
+GSE339192_WT_heatshock	GSE339192	GSM9889909	treatment		heat shock	other_stress	False	WT	True	
+GSE339192_WT_heatshock	GSE339192	GSM9889910	treatment		heat shock	other_stress	False	WT	True	
+GSE339192_WT_heatshock	GSE339192	GSM9889911	control		heat shock	other_stress	False	WT	True	
+GSE339192_WT_heatshock	GSE339192	GSM9889912	control		heat shock	other_stress	False	WT	True	
+GSE339192_WT_heatshock	GSE339192	GSM9889913	control		heat shock	other_stress	False	WT	True	
+GSE339192_WT_CHX_heatshock	GSE339192	GSM9889929	treatment		heat shock	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_heatshock	GSE339192	GSM9889930	treatment		heat shock	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_heatshock	GSE339192	GSM9889931	treatment		heat shock	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_heatshock	GSE339192	GSM9889932	control		heat shock	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_heatshock	GSE339192	GSM9889933	control		heat shock	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_WT_CHX_heatshock	GSE339192	GSM9889934	control		heat shock	other_stress	False	WT	False	cycloheximide in both arms
+GSE339192_Sis1AA_heatshock	GSE339192	GSM9889947	treatment		heat shock	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_heatshock	GSE339192	GSM9889948	treatment		heat shock	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_heatshock	GSE339192	GSM9889949	treatment		heat shock	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_heatshock	GSE339192	GSM9889950	control		heat shock	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_heatshock	GSE339192	GSM9889951	control		heat shock	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE339192_Sis1AA_heatshock	GSE339192	GSM9889952	control		heat shock	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms
+GSE94495_WT_NaCl_t10	GSE94495	GSM2476843	treatment		NaCl	other_stress	False	WT	False	0.4 M NaCl, 10 min
+GSE94495_WT_NaCl_t10	GSE94495	GSM2476844	treatment		NaCl	other_stress	False	WT	False	0.4 M NaCl, 10 min
+GSE94495_WT_NaCl_t10	GSE94495	GSM2476835	control		NaCl	other_stress	False	WT	False	0.4 M NaCl, 10 min
+GSE94495_WT_NaCl_t10	GSE94495	GSM2476836	control		NaCl	other_stress	False	WT	False	0.4 M NaCl, 10 min
+GSE94495_WT_NaCl_t20	GSE94495	GSM2476851	treatment		NaCl	other_stress	False	WT	True	0.4 M NaCl, 20 min
+GSE94495_WT_NaCl_t20	GSE94495	GSM2476852	treatment		NaCl	other_stress	False	WT	True	0.4 M NaCl, 20 min
+GSE94495_WT_NaCl_t20	GSE94495	GSM2476835	control		NaCl	other_stress	False	WT	True	0.4 M NaCl, 20 min
+GSE94495_WT_NaCl_t20	GSE94495	GSM2476836	control		NaCl	other_stress	False	WT	True	0.4 M NaCl, 20 min
+GSE94495_Mut1_NaCl_t10	GSE94495	GSM2476845	treatment		NaCl	other_stress	False	Mut1	False	0.4 M NaCl, 10 min
+GSE94495_Mut1_NaCl_t10	GSE94495	GSM2476846	treatment		NaCl	other_stress	False	Mut1	False	0.4 M NaCl, 10 min
+GSE94495_Mut1_NaCl_t10	GSE94495	GSM2476837	control		NaCl	other_stress	False	Mut1	False	0.4 M NaCl, 10 min
+GSE94495_Mut1_NaCl_t10	GSE94495	GSM2476838	control		NaCl	other_stress	False	Mut1	False	0.4 M NaCl, 10 min
+GSE94495_Mut1_NaCl_t20	GSE94495	GSM2476853	treatment		NaCl	other_stress	False	Mut1	False	0.4 M NaCl, 20 min
+GSE94495_Mut1_NaCl_t20	GSE94495	GSM2476854	treatment		NaCl	other_stress	False	Mut1	False	0.4 M NaCl, 20 min
+GSE94495_Mut1_NaCl_t20	GSE94495	GSM2476837	control		NaCl	other_stress	False	Mut1	False	0.4 M NaCl, 20 min
+GSE94495_Mut1_NaCl_t20	GSE94495	GSM2476838	control		NaCl	other_stress	False	Mut1	False	0.4 M NaCl, 20 min
+GSE94495_Mut2_NaCl_t10	GSE94495	GSM2476847	treatment		NaCl	other_stress	False	Mut2	False	0.4 M NaCl, 10 min
+GSE94495_Mut2_NaCl_t10	GSE94495	GSM2476848	treatment		NaCl	other_stress	False	Mut2	False	0.4 M NaCl, 10 min
+GSE94495_Mut2_NaCl_t10	GSE94495	GSM2476839	control		NaCl	other_stress	False	Mut2	False	0.4 M NaCl, 10 min
+GSE94495_Mut2_NaCl_t10	GSE94495	GSM2476840	control		NaCl	other_stress	False	Mut2	False	0.4 M NaCl, 10 min
+GSE94495_Mut2_NaCl_t20	GSE94495	GSM2476855	treatment		NaCl	other_stress	False	Mut2	False	0.4 M NaCl, 20 min
+GSE94495_Mut2_NaCl_t20	GSE94495	GSM2476856	treatment		NaCl	other_stress	False	Mut2	False	0.4 M NaCl, 20 min
+GSE94495_Mut2_NaCl_t20	GSE94495	GSM2476839	control		NaCl	other_stress	False	Mut2	False	0.4 M NaCl, 20 min
+GSE94495_Mut2_NaCl_t20	GSE94495	GSM2476840	control		NaCl	other_stress	False	Mut2	False	0.4 M NaCl, 20 min
+GSE94495_Mut3_NaCl_t10	GSE94495	GSM2476849	treatment		NaCl	other_stress	False	Mut3	False	0.4 M NaCl, 10 min
+GSE94495_Mut3_NaCl_t10	GSE94495	GSM2476850	treatment		NaCl	other_stress	False	Mut3	False	0.4 M NaCl, 10 min
+GSE94495_Mut3_NaCl_t10	GSE94495	GSM2476841	control		NaCl	other_stress	False	Mut3	False	0.4 M NaCl, 10 min
+GSE94495_Mut3_NaCl_t10	GSE94495	GSM2476842	control		NaCl	other_stress	False	Mut3	False	0.4 M NaCl, 10 min
+GSE94495_Mut3_NaCl_t20	GSE94495	GSM2476857	treatment		NaCl	other_stress	False	Mut3	False	0.4 M NaCl, 20 min
+GSE94495_Mut3_NaCl_t20	GSE94495	GSM2476858	treatment		NaCl	other_stress	False	Mut3	False	0.4 M NaCl, 20 min
+GSE94495_Mut3_NaCl_t20	GSE94495	GSM2476841	control		NaCl	other_stress	False	Mut3	False	0.4 M NaCl, 20 min
+GSE94495_Mut3_NaCl_t20	GSE94495	GSM2476842	control		NaCl	other_stress	False	Mut3	False	0.4 M NaCl, 20 min
+GSE312455_DBY8268_WT_H2O2	GSE312455	GSM9346236	treatment		H2O2	oxidative	True	DBY8268 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_WT_H2O2	GSE312455	GSM9346237	treatment		H2O2	oxidative	True	DBY8268 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_WT_H2O2	GSE312455	GSM9346238	treatment		H2O2	oxidative	True	DBY8268 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_WT_H2O2	GSE312455	GSM9346230	control		H2O2	oxidative	True	DBY8268 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_WT_H2O2	GSE312455	GSM9346231	control		H2O2	oxidative	True	DBY8268 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_WT_H2O2	GSE312455	GSM9346232	control		H2O2	oxidative	True	DBY8268 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_WT_NaCl	GSE312455	GSM9346233	treatment		NaCl	other_stress	False	DBY8268 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_DBY8268_WT_NaCl	GSE312455	GSM9346234	treatment		NaCl	other_stress	False	DBY8268 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_DBY8268_WT_NaCl	GSE312455	GSM9346235	treatment		NaCl	other_stress	False	DBY8268 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_DBY8268_WT_NaCl	GSE312455	GSM9346230	control		NaCl	other_stress	False	DBY8268 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_DBY8268_WT_NaCl	GSE312455	GSM9346231	control		NaCl	other_stress	False	DBY8268 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_DBY8268_WT_NaCl	GSE312455	GSM9346232	control		NaCl	other_stress	False	DBY8268 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_DBY8268_WT_ethanol	GSE312455	GSM9346239	treatment		ethanol	other_stress	False	DBY8268 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_DBY8268_WT_ethanol	GSE312455	GSM9346240	treatment		ethanol	other_stress	False	DBY8268 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_DBY8268_WT_ethanol	GSE312455	GSM9346241	treatment		ethanol	other_stress	False	DBY8268 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_DBY8268_WT_ethanol	GSE312455	GSM9346230	control		ethanol	other_stress	False	DBY8268 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_DBY8268_WT_ethanol	GSE312455	GSM9346231	control		ethanol	other_stress	False	DBY8268 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_DBY8268_WT_ethanol	GSE312455	GSM9346232	control		ethanol	other_stress	False	DBY8268 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_DBY8268_hog1_H2O2	GSE312455	GSM9346248	treatment		H2O2	oxidative	True	DBY8268 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_hog1_H2O2	GSE312455	GSM9346249	treatment		H2O2	oxidative	True	DBY8268 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_hog1_H2O2	GSE312455	GSM9346250	treatment		H2O2	oxidative	True	DBY8268 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_hog1_H2O2	GSE312455	GSM9346242	control		H2O2	oxidative	True	DBY8268 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_hog1_H2O2	GSE312455	GSM9346243	control		H2O2	oxidative	True	DBY8268 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_hog1_H2O2	GSE312455	GSM9346244	control		H2O2	oxidative	True	DBY8268 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_DBY8268_hog1_NaCl	GSE312455	GSM9346245	treatment		NaCl	other_stress	False	DBY8268 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_DBY8268_hog1_NaCl	GSE312455	GSM9346246	treatment		NaCl	other_stress	False	DBY8268 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_DBY8268_hog1_NaCl	GSE312455	GSM9346247	treatment		NaCl	other_stress	False	DBY8268 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_DBY8268_hog1_NaCl	GSE312455	GSM9346242	control		NaCl	other_stress	False	DBY8268 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_DBY8268_hog1_NaCl	GSE312455	GSM9346243	control		NaCl	other_stress	False	DBY8268 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_DBY8268_hog1_NaCl	GSE312455	GSM9346244	control		NaCl	other_stress	False	DBY8268 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_DBY8268_hog1_ethanol	GSE312455	GSM9346251	treatment		ethanol	other_stress	False	DBY8268 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_DBY8268_hog1_ethanol	GSE312455	GSM9346252	treatment		ethanol	other_stress	False	DBY8268 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_DBY8268_hog1_ethanol	GSE312455	GSM9346253	treatment		ethanol	other_stress	False	DBY8268 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_DBY8268_hog1_ethanol	GSE312455	GSM9346242	control		ethanol	other_stress	False	DBY8268 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_DBY8268_hog1_ethanol	GSE312455	GSM9346243	control		ethanol	other_stress	False	DBY8268 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_DBY8268_hog1_ethanol	GSE312455	GSM9346244	control		ethanol	other_stress	False	DBY8268 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_M22_WT_H2O2	GSE312455	GSM9346206	treatment		H2O2	oxidative	True	M22 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_M22_WT_H2O2	GSE312455	GSM9346207	treatment		H2O2	oxidative	True	M22 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_M22_WT_H2O2	GSE312455	GSM9346208	treatment		H2O2	oxidative	True	M22 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_M22_WT_H2O2	GSE312455	GSM9346209	treatment		H2O2	oxidative	True	M22 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_M22_WT_H2O2	GSE312455	GSM9346198	control		H2O2	oxidative	True	M22 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_M22_WT_H2O2	GSE312455	GSM9346199	control		H2O2	oxidative	True	M22 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_M22_WT_H2O2	GSE312455	GSM9346200	control		H2O2	oxidative	True	M22 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_M22_WT_H2O2	GSE312455	GSM9346201	control		H2O2	oxidative	True	M22 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_M22_WT_NaCl	GSE312455	GSM9346202	treatment		NaCl	other_stress	False	M22 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_M22_WT_NaCl	GSE312455	GSM9346203	treatment		NaCl	other_stress	False	M22 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_M22_WT_NaCl	GSE312455	GSM9346204	treatment		NaCl	other_stress	False	M22 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_M22_WT_NaCl	GSE312455	GSM9346205	treatment		NaCl	other_stress	False	M22 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_M22_WT_NaCl	GSE312455	GSM9346198	control		NaCl	other_stress	False	M22 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_M22_WT_NaCl	GSE312455	GSM9346199	control		NaCl	other_stress	False	M22 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_M22_WT_NaCl	GSE312455	GSM9346200	control		NaCl	other_stress	False	M22 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_M22_WT_NaCl	GSE312455	GSM9346201	control		NaCl	other_stress	False	M22 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_M22_WT_ethanol	GSE312455	GSM9346210	treatment		ethanol	other_stress	False	M22 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_M22_WT_ethanol	GSE312455	GSM9346211	treatment		ethanol	other_stress	False	M22 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_M22_WT_ethanol	GSE312455	GSM9346212	treatment		ethanol	other_stress	False	M22 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_M22_WT_ethanol	GSE312455	GSM9346213	treatment		ethanol	other_stress	False	M22 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_M22_WT_ethanol	GSE312455	GSM9346198	control		ethanol	other_stress	False	M22 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_M22_WT_ethanol	GSE312455	GSM9346199	control		ethanol	other_stress	False	M22 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_M22_WT_ethanol	GSE312455	GSM9346200	control		ethanol	other_stress	False	M22 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_M22_WT_ethanol	GSE312455	GSM9346201	control		ethanol	other_stress	False	M22 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_M22_hog1_H2O2	GSE312455	GSM9346222	treatment		H2O2	oxidative	True	M22 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_M22_hog1_H2O2	GSE312455	GSM9346223	treatment		H2O2	oxidative	True	M22 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_M22_hog1_H2O2	GSE312455	GSM9346224	treatment		H2O2	oxidative	True	M22 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_M22_hog1_H2O2	GSE312455	GSM9346225	treatment		H2O2	oxidative	True	M22 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_M22_hog1_H2O2	GSE312455	GSM9346214	control		H2O2	oxidative	True	M22 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_M22_hog1_H2O2	GSE312455	GSM9346215	control		H2O2	oxidative	True	M22 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_M22_hog1_H2O2	GSE312455	GSM9346216	control		H2O2	oxidative	True	M22 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_M22_hog1_H2O2	GSE312455	GSM9346217	control		H2O2	oxidative	True	M22 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_M22_hog1_NaCl	GSE312455	GSM9346218	treatment		NaCl	other_stress	False	M22 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_M22_hog1_NaCl	GSE312455	GSM9346219	treatment		NaCl	other_stress	False	M22 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_M22_hog1_NaCl	GSE312455	GSM9346220	treatment		NaCl	other_stress	False	M22 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_M22_hog1_NaCl	GSE312455	GSM9346221	treatment		NaCl	other_stress	False	M22 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_M22_hog1_NaCl	GSE312455	GSM9346214	control		NaCl	other_stress	False	M22 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_M22_hog1_NaCl	GSE312455	GSM9346215	control		NaCl	other_stress	False	M22 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_M22_hog1_NaCl	GSE312455	GSM9346216	control		NaCl	other_stress	False	M22 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_M22_hog1_NaCl	GSE312455	GSM9346217	control		NaCl	other_stress	False	M22 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_M22_hog1_ethanol	GSE312455	GSM9346226	treatment		ethanol	other_stress	False	M22 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_M22_hog1_ethanol	GSE312455	GSM9346227	treatment		ethanol	other_stress	False	M22 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_M22_hog1_ethanol	GSE312455	GSM9346228	treatment		ethanol	other_stress	False	M22 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_M22_hog1_ethanol	GSE312455	GSM9346229	treatment		ethanol	other_stress	False	M22 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_M22_hog1_ethanol	GSE312455	GSM9346214	control		ethanol	other_stress	False	M22 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_M22_hog1_ethanol	GSE312455	GSM9346215	control		ethanol	other_stress	False	M22 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_M22_hog1_ethanol	GSE312455	GSM9346216	control		ethanol	other_stress	False	M22 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_M22_hog1_ethanol	GSE312455	GSM9346217	control		ethanol	other_stress	False	M22 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_WT_H2O2	GSE312455	GSM9346174	treatment		H2O2	oxidative	True	YPS606 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_WT_H2O2	GSE312455	GSM9346175	treatment		H2O2	oxidative	True	YPS606 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_WT_H2O2	GSE312455	GSM9346176	treatment		H2O2	oxidative	True	YPS606 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_WT_H2O2	GSE312455	GSM9346177	treatment		H2O2	oxidative	True	YPS606 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_WT_H2O2	GSE312455	GSM9346166	control		H2O2	oxidative	True	YPS606 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_WT_H2O2	GSE312455	GSM9346167	control		H2O2	oxidative	True	YPS606 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_WT_H2O2	GSE312455	GSM9346168	control		H2O2	oxidative	True	YPS606 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_WT_H2O2	GSE312455	GSM9346169	control		H2O2	oxidative	True	YPS606 wild-type	True	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_WT_NaCl	GSE312455	GSM9346170	treatment		NaCl	other_stress	False	YPS606 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_YPS606_WT_NaCl	GSE312455	GSM9346172	treatment		NaCl	other_stress	False	YPS606 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_YPS606_WT_NaCl	GSE312455	GSM9346173	treatment		NaCl	other_stress	False	YPS606 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_YPS606_WT_NaCl	GSE312455	GSM9346166	control		NaCl	other_stress	False	YPS606 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_YPS606_WT_NaCl	GSE312455	GSM9346167	control		NaCl	other_stress	False	YPS606 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_YPS606_WT_NaCl	GSE312455	GSM9346168	control		NaCl	other_stress	False	YPS606 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_YPS606_WT_NaCl	GSE312455	GSM9346169	control		NaCl	other_stress	False	YPS606 wild-type	True	0.4 M NaCl (45 min)
+GSE312455_YPS606_WT_ethanol	GSE312455	GSM9346178	treatment		ethanol	other_stress	False	YPS606 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_WT_ethanol	GSE312455	GSM9346179	treatment		ethanol	other_stress	False	YPS606 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_WT_ethanol	GSE312455	GSM9346180	treatment		ethanol	other_stress	False	YPS606 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_WT_ethanol	GSE312455	GSM9346181	treatment		ethanol	other_stress	False	YPS606 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_WT_ethanol	GSE312455	GSM9346166	control		ethanol	other_stress	False	YPS606 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_WT_ethanol	GSE312455	GSM9346167	control		ethanol	other_stress	False	YPS606 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_WT_ethanol	GSE312455	GSM9346168	control		ethanol	other_stress	False	YPS606 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_WT_ethanol	GSE312455	GSM9346169	control		ethanol	other_stress	False	YPS606 wild-type	True	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_hog1_H2O2	GSE312455	GSM9346190	treatment		H2O2	oxidative	True	YPS606 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_hog1_H2O2	GSE312455	GSM9346191	treatment		H2O2	oxidative	True	YPS606 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_hog1_H2O2	GSE312455	GSM9346192	treatment		H2O2	oxidative	True	YPS606 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_hog1_H2O2	GSE312455	GSM9346193	treatment		H2O2	oxidative	True	YPS606 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_hog1_H2O2	GSE312455	GSM9346182	control		H2O2	oxidative	True	YPS606 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_hog1_H2O2	GSE312455	GSM9346183	control		H2O2	oxidative	True	YPS606 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_hog1_H2O2	GSE312455	GSM9346184	control		H2O2	oxidative	True	YPS606 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_hog1_H2O2	GSE312455	GSM9346185	control		H2O2	oxidative	True	YPS606 hog1Δ	False	0.4 mM H2O2 (30 min)
+GSE312455_YPS606_hog1_NaCl	GSE312455	GSM9346186	treatment		NaCl	other_stress	False	YPS606 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_YPS606_hog1_NaCl	GSE312455	GSM9346187	treatment		NaCl	other_stress	False	YPS606 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_YPS606_hog1_NaCl	GSE312455	GSM9346188	treatment		NaCl	other_stress	False	YPS606 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_YPS606_hog1_NaCl	GSE312455	GSM9346189	treatment		NaCl	other_stress	False	YPS606 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_YPS606_hog1_NaCl	GSE312455	GSM9346182	control		NaCl	other_stress	False	YPS606 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_YPS606_hog1_NaCl	GSE312455	GSM9346183	control		NaCl	other_stress	False	YPS606 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_YPS606_hog1_NaCl	GSE312455	GSM9346184	control		NaCl	other_stress	False	YPS606 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_YPS606_hog1_NaCl	GSE312455	GSM9346185	control		NaCl	other_stress	False	YPS606 hog1Δ	False	0.4 M NaCl (45 min)
+GSE312455_YPS606_hog1_ethanol	GSE312455	GSM9346194	treatment		ethanol	other_stress	False	YPS606 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_hog1_ethanol	GSE312455	GSM9346195	treatment		ethanol	other_stress	False	YPS606 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_hog1_ethanol	GSE312455	GSM9346196	treatment		ethanol	other_stress	False	YPS606 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_hog1_ethanol	GSE312455	GSM9346197	treatment		ethanol	other_stress	False	YPS606 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_hog1_ethanol	GSE312455	GSM9346182	control		ethanol	other_stress	False	YPS606 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_hog1_ethanol	GSE312455	GSM9346183	control		ethanol	other_stress	False	YPS606 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_hog1_ethanol	GSE312455	GSM9346184	control		ethanol	other_stress	False	YPS606 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE312455_YPS606_hog1_ethanol	GSE312455	GSM9346185	control		ethanol	other_stress	False	YPS606 hog1Δ	False	5% (v/v) ethanol (30 min)
+GSE115556_WT_None_Azetidine	GSE115556	GSM3182005	treatment		azetidine	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Azetidine	GSE115556	GSM3182006	treatment		azetidine	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Azetidine	GSE115556	GSM3182007	treatment		azetidine	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Azetidine	GSE115556	GSM3182008	treatment		azetidine	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Azetidine	GSE115556	GSM3182045	control		azetidine	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Azetidine	GSE115556	GSM3182046	control		azetidine	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Azetidine	GSE115556	GSM3182047	control		azetidine	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Azetidine	GSE115556	GSM3182048	control		azetidine	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Fluconazole	GSE115556	GSM3182017	treatment		fluconazole	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Fluconazole	GSE115556	GSM3182018	treatment		fluconazole	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Fluconazole	GSE115556	GSM3182019	treatment		fluconazole	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Fluconazole	GSE115556	GSM3182020	treatment		fluconazole	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Fluconazole	GSE115556	GSM3182045	control		fluconazole	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Fluconazole	GSE115556	GSM3182046	control		fluconazole	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Fluconazole	GSE115556	GSM3182047	control		fluconazole	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Fluconazole	GSE115556	GSM3182048	control		fluconazole	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Glucose_Dropout	GSE115556	GSM3182025	treatment		glucose dropout	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Glucose_Dropout	GSE115556	GSM3182026	treatment		glucose dropout	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Glucose_Dropout	GSE115556	GSM3182027	treatment		glucose dropout	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Glucose_Dropout	GSE115556	GSM3182028	treatment		glucose dropout	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Glucose_Dropout	GSE115556	GSM3182045	control		glucose dropout	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Glucose_Dropout	GSE115556	GSM3182046	control		glucose dropout	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Glucose_Dropout	GSE115556	GSM3182047	control		glucose dropout	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Glucose_Dropout	GSE115556	GSM3182048	control		glucose dropout	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Heatshock	GSE115556	GSM3182033	treatment		heat shock	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Heatshock	GSE115556	GSM3182034	treatment		heat shock	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Heatshock	GSE115556	GSM3182035	treatment		heat shock	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Heatshock	GSE115556	GSM3182036	treatment		heat shock	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Heatshock	GSE115556	GSM3182045	control		heat shock	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Heatshock	GSE115556	GSM3182046	control		heat shock	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Heatshock	GSE115556	GSM3182047	control		heat shock	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Heatshock	GSE115556	GSM3182048	control		heat shock	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Menadione	GSE115556	GSM3182041	treatment		menadione	other_stress	True	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Menadione	GSE115556	GSM3182042	treatment		menadione	other_stress	True	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Menadione	GSE115556	GSM3182043	treatment		menadione	other_stress	True	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Menadione	GSE115556	GSM3182044	treatment		menadione	other_stress	True	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Menadione	GSE115556	GSM3182045	control		menadione	other_stress	True	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Menadione	GSE115556	GSM3182046	control		menadione	other_stress	True	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Menadione	GSE115556	GSM3182047	control		menadione	other_stress	True	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Menadione	GSE115556	GSM3182048	control		menadione	other_stress	True	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Rapamycin	GSE115556	GSM3182053	treatment		rapamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Rapamycin	GSE115556	GSM3182054	treatment		rapamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Rapamycin	GSE115556	GSM3182055	treatment		rapamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Rapamycin	GSE115556	GSM3182056	treatment		rapamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Rapamycin	GSE115556	GSM3182045	control		rapamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Rapamycin	GSE115556	GSM3182046	control		rapamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Rapamycin	GSE115556	GSM3182047	control		rapamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Rapamycin	GSE115556	GSM3182048	control		rapamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Salt	GSE115556	GSM3182061	treatment		NaCl	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Salt	GSE115556	GSM3182062	treatment		NaCl	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Salt	GSE115556	GSM3182063	treatment		NaCl	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Salt	GSE115556	GSM3182064	treatment		NaCl	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Salt	GSE115556	GSM3182045	control		NaCl	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Salt	GSE115556	GSM3182046	control		NaCl	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Salt	GSE115556	GSM3182047	control		NaCl	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Salt	GSE115556	GSM3182048	control		NaCl	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Tunicamycin	GSE115556	GSM3182069	treatment		tunicamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Tunicamycin	GSE115556	GSM3182070	treatment		tunicamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Tunicamycin	GSE115556	GSM3182071	treatment		tunicamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Tunicamycin	GSE115556	GSM3182072	treatment		tunicamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Tunicamycin	GSE115556	GSM3182045	control		tunicamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Tunicamycin	GSE115556	GSM3182046	control		tunicamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Tunicamycin	GSE115556	GSM3182047	control		tunicamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_None_Tunicamycin	GSE115556	GSM3182048	control		tunicamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms
+GSE115556_WT_Cocktail_Azetidine	GSE115556	GSM3182009	treatment		azetidine	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Azetidine	GSE115556	GSM3182010	treatment		azetidine	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Azetidine	GSE115556	GSM3182011	treatment		azetidine	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Azetidine	GSE115556	GSM3182012	treatment		azetidine	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Azetidine	GSE115556	GSM3182049	control		azetidine	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Azetidine	GSE115556	GSM3182050	control		azetidine	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Azetidine	GSE115556	GSM3182051	control		azetidine	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Azetidine	GSE115556	GSM3182052	control		azetidine	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Fluconazole	GSE115556	GSM3182013	treatment		fluconazole	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Fluconazole	GSE115556	GSM3182014	treatment		fluconazole	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Fluconazole	GSE115556	GSM3182015	treatment		fluconazole	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Fluconazole	GSE115556	GSM3182016	treatment		fluconazole	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Fluconazole	GSE115556	GSM3182049	control		fluconazole	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Fluconazole	GSE115556	GSM3182050	control		fluconazole	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Fluconazole	GSE115556	GSM3182051	control		fluconazole	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Fluconazole	GSE115556	GSM3182052	control		fluconazole	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Glucose_Dropout	GSE115556	GSM3182021	treatment		glucose dropout	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Glucose_Dropout	GSE115556	GSM3182022	treatment		glucose dropout	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Glucose_Dropout	GSE115556	GSM3182023	treatment		glucose dropout	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Glucose_Dropout	GSE115556	GSM3182024	treatment		glucose dropout	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Glucose_Dropout	GSE115556	GSM3182049	control		glucose dropout	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Glucose_Dropout	GSE115556	GSM3182050	control		glucose dropout	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Glucose_Dropout	GSE115556	GSM3182051	control		glucose dropout	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Glucose_Dropout	GSE115556	GSM3182052	control		glucose dropout	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Heatshock	GSE115556	GSM3182029	treatment		heat shock	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Heatshock	GSE115556	GSM3182030	treatment		heat shock	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Heatshock	GSE115556	GSM3182031	treatment		heat shock	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Heatshock	GSE115556	GSM3182032	treatment		heat shock	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Heatshock	GSE115556	GSM3182049	control		heat shock	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Heatshock	GSE115556	GSM3182050	control		heat shock	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Heatshock	GSE115556	GSM3182051	control		heat shock	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Heatshock	GSE115556	GSM3182052	control		heat shock	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Menadione	GSE115556	GSM3182037	treatment		menadione	other_stress	True	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Menadione	GSE115556	GSM3182038	treatment		menadione	other_stress	True	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Menadione	GSE115556	GSM3182039	treatment		menadione	other_stress	True	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Menadione	GSE115556	GSM3182040	treatment		menadione	other_stress	True	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Menadione	GSE115556	GSM3182049	control		menadione	other_stress	True	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Menadione	GSE115556	GSM3182050	control		menadione	other_stress	True	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Menadione	GSE115556	GSM3182051	control		menadione	other_stress	True	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Menadione	GSE115556	GSM3182052	control		menadione	other_stress	True	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Rapamycin	GSE115556	GSM3182057	treatment		rapamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Rapamycin	GSE115556	GSM3182058	treatment		rapamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Rapamycin	GSE115556	GSM3182059	treatment		rapamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Rapamycin	GSE115556	GSM3182060	treatment		rapamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Rapamycin	GSE115556	GSM3182049	control		rapamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Rapamycin	GSE115556	GSM3182050	control		rapamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Rapamycin	GSE115556	GSM3182051	control		rapamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Rapamycin	GSE115556	GSM3182052	control		rapamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Salt	GSE115556	GSM3182065	treatment		NaCl	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Salt	GSE115556	GSM3182066	treatment		NaCl	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Salt	GSE115556	GSM3182067	treatment		NaCl	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Salt	GSE115556	GSM3182068	treatment		NaCl	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Salt	GSE115556	GSM3182049	control		NaCl	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Salt	GSE115556	GSM3182050	control		NaCl	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Salt	GSE115556	GSM3182051	control		NaCl	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Salt	GSE115556	GSM3182052	control		NaCl	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Tunicamycin	GSE115556	GSM3182073	treatment		tunicamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Tunicamycin	GSE115556	GSM3182074	treatment		tunicamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Tunicamycin	GSE115556	GSM3182075	treatment		tunicamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Tunicamycin	GSE115556	GSM3182076	treatment		tunicamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Tunicamycin	GSE115556	GSM3182049	control		tunicamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Tunicamycin	GSE115556	GSM3182050	control		tunicamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Tunicamycin	GSE115556	GSM3182051	control		tunicamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms
+GSE115556_WT_Cocktail_Tunicamycin	GSE115556	GSM3182052	control		tunicamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms

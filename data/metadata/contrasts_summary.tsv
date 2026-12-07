@@ -1,0 +1,64 @@
+contrast_id	study	stressor	stressor_class	oxidative_sensitivity	genotype	primary	note	control	treatment
+GSE115556_WT_Cocktail_Azetidine	GSE115556	azetidine	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms	4	4
+GSE115556_WT_Cocktail_Fluconazole	GSE115556	fluconazole	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms	4	4
+GSE115556_WT_Cocktail_Glucose_Dropout	GSE115556	glucose dropout	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms	4	4
+GSE115556_WT_Cocktail_Heatshock	GSE115556	heat shock	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms	4	4
+GSE115556_WT_Cocktail_Menadione	GSE115556	menadione	other_stress	True	WT	False	20 min; kinase inhibitor: Cocktail in both arms	4	4
+GSE115556_WT_Cocktail_Rapamycin	GSE115556	rapamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms	4	4
+GSE115556_WT_Cocktail_Salt	GSE115556	NaCl	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms	4	4
+GSE115556_WT_Cocktail_Tunicamycin	GSE115556	tunicamycin	other_stress	False	WT	False	20 min; kinase inhibitor: Cocktail in both arms	4	4
+GSE115556_WT_None_Azetidine	GSE115556	azetidine	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms	4	4
+GSE115556_WT_None_Fluconazole	GSE115556	fluconazole	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms	4	4
+GSE115556_WT_None_Glucose_Dropout	GSE115556	glucose dropout	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms	4	4
+GSE115556_WT_None_Heatshock	GSE115556	heat shock	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms	4	4
+GSE115556_WT_None_Menadione	GSE115556	menadione	other_stress	True	WT	True	20 min; kinase inhibitor: None in both arms	4	4
+GSE115556_WT_None_Rapamycin	GSE115556	rapamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms	4	4
+GSE115556_WT_None_Salt	GSE115556	NaCl	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms	4	4
+GSE115556_WT_None_Tunicamycin	GSE115556	tunicamycin	other_stress	False	WT	True	20 min; kinase inhibitor: None in both arms	4	4
+GSE226082_WT_H2O2	GSE226082	H2O2	oxidative	True	WT	True	0.6 mM H2O2, 30 min	2	2
+GSE226082_rad6_H2O2	GSE226082	H2O2	oxidative	True	rad6Δ	False	0.6 mM H2O2, 30 min; 3 of 4 samples flagged unstranded (libtype_flag): library batch confounded with rad6Δ	2	2
+GSE312455_DBY8268_WT_H2O2	GSE312455	H2O2	oxidative	True	DBY8268 wild-type	True	0.4 mM H2O2 (30 min)	3	3
+GSE312455_DBY8268_WT_NaCl	GSE312455	NaCl	other_stress	False	DBY8268 wild-type	True	0.4 M NaCl (45 min)	3	3
+GSE312455_DBY8268_WT_ethanol	GSE312455	ethanol	other_stress	False	DBY8268 wild-type	True	5% (v/v) ethanol (30 min)	3	3
+GSE312455_DBY8268_hog1_H2O2	GSE312455	H2O2	oxidative	True	DBY8268 hog1Δ	False	0.4 mM H2O2 (30 min)	3	3
+GSE312455_DBY8268_hog1_NaCl	GSE312455	NaCl	other_stress	False	DBY8268 hog1Δ	False	0.4 M NaCl (45 min)	3	3
+GSE312455_DBY8268_hog1_ethanol	GSE312455	ethanol	other_stress	False	DBY8268 hog1Δ	False	5% (v/v) ethanol (30 min)	3	3
+GSE312455_M22_WT_H2O2	GSE312455	H2O2	oxidative	True	M22 wild-type	True	0.4 mM H2O2 (30 min)	4	4
+GSE312455_M22_WT_NaCl	GSE312455	NaCl	other_stress	False	M22 wild-type	True	0.4 M NaCl (45 min)	4	4
+GSE312455_M22_WT_ethanol	GSE312455	ethanol	other_stress	False	M22 wild-type	True	5% (v/v) ethanol (30 min)	4	4
+GSE312455_M22_hog1_H2O2	GSE312455	H2O2	oxidative	True	M22 hog1Δ	False	0.4 mM H2O2 (30 min)	4	4
+GSE312455_M22_hog1_NaCl	GSE312455	NaCl	other_stress	False	M22 hog1Δ	False	0.4 M NaCl (45 min)	4	4
+GSE312455_M22_hog1_ethanol	GSE312455	ethanol	other_stress	False	M22 hog1Δ	False	5% (v/v) ethanol (30 min)	4	4
+GSE312455_YPS606_WT_H2O2	GSE312455	H2O2	oxidative	True	YPS606 wild-type	True	0.4 mM H2O2 (30 min)	4	4
+GSE312455_YPS606_WT_NaCl	GSE312455	NaCl	other_stress	False	YPS606 wild-type	True	0.4 M NaCl (45 min)	4	3
+GSE312455_YPS606_WT_ethanol	GSE312455	ethanol	other_stress	False	YPS606 wild-type	True	5% (v/v) ethanol (30 min)	4	4
+GSE312455_YPS606_hog1_H2O2	GSE312455	H2O2	oxidative	True	YPS606 hog1Δ	False	0.4 mM H2O2 (30 min)	4	4
+GSE312455_YPS606_hog1_NaCl	GSE312455	NaCl	other_stress	False	YPS606 hog1Δ	False	0.4 M NaCl (45 min)	4	4
+GSE312455_YPS606_hog1_ethanol	GSE312455	ethanol	other_stress	False	YPS606 hog1Δ	False	5% (v/v) ethanol (30 min)	4	4
+GSE339192_Sis1AA_AZC	GSE339192	AZC	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms	3	3
+GSE339192_Sis1AA_DZA	GSE339192	DZA	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms	3	3
+GSE339192_Sis1AA_NaCl	GSE339192	NaCl	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms	3	3
+GSE339192_Sis1AA_arsenite	GSE339192	arsenite	other_stress	True	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms	3	3
+GSE339192_Sis1AA_heatshock	GSE339192	heat shock	other_stress	False	Sis1-AA	False	Sis1 anchor-away (+rapamycin) in both arms	3	3
+GSE339192_WT_AZC	GSE339192	AZC	other_stress	False	WT	True		3	3
+GSE339192_WT_CHX_AZC	GSE339192	AZC	other_stress	False	WT	False	cycloheximide in both arms	3	3
+GSE339192_WT_CHX_DZA	GSE339192	DZA	other_stress	False	WT	False	cycloheximide in both arms	3	3
+GSE339192_WT_CHX_NaCl	GSE339192	NaCl	other_stress	False	WT	False	cycloheximide in both arms	3	3
+GSE339192_WT_CHX_arsenite	GSE339192	arsenite	other_stress	True	WT	False	cycloheximide in both arms	3	3
+GSE339192_WT_CHX_heatshock	GSE339192	heat shock	other_stress	False	WT	False	cycloheximide in both arms	3	3
+GSE339192_WT_DZA	GSE339192	DZA	other_stress	False	WT	True		3	3
+GSE339192_WT_NaCl	GSE339192	NaCl	other_stress	False	WT	True		3	3
+GSE339192_WT_arsenite	GSE339192	arsenite	other_stress	True	WT	True		3	3
+GSE339192_WT_heatshock	GSE339192	heat shock	other_stress	False	WT	True		3	3
+GSE42983_WT_H2O2_0.5h	GSE42983	H2O2	oxidative	True	WT	True	0.4 mM H2O2, 30 min	3	3
+GSE42983_ecm5D_H2O2_0.5h	GSE42983	H2O2	oxidative	True	ecm5D	False	0.4 mM H2O2, 30 min	3	3
+GSE42983_snt2D_H2O2_0.5h	GSE42983	H2O2	oxidative	True	snt2D	False	0.4 mM H2O2, 30 min	3	3
+GSE94495_Mut1_NaCl_t10	GSE94495	NaCl	other_stress	False	Mut1	False	0.4 M NaCl, 10 min	2	2
+GSE94495_Mut1_NaCl_t20	GSE94495	NaCl	other_stress	False	Mut1	False	0.4 M NaCl, 20 min	2	2
+GSE94495_Mut2_NaCl_t10	GSE94495	NaCl	other_stress	False	Mut2	False	0.4 M NaCl, 10 min	2	2
+GSE94495_Mut2_NaCl_t20	GSE94495	NaCl	other_stress	False	Mut2	False	0.4 M NaCl, 20 min	2	2
+GSE94495_Mut3_NaCl_t10	GSE94495	NaCl	other_stress	False	Mut3	False	0.4 M NaCl, 10 min	2	2
+GSE94495_Mut3_NaCl_t20	GSE94495	NaCl	other_stress	False	Mut3	False	0.4 M NaCl, 20 min	2	2
+GSE94495_WT_NaCl_t10	GSE94495	NaCl	other_stress	False	WT	False	0.4 M NaCl, 10 min	2	2
+GSE94495_WT_NaCl_t20	GSE94495	NaCl	other_stress	False	WT	True	0.4 M NaCl, 20 min	2	2
+PRJNA435567_WT_oxidative	PRJNA435567	H2O2	oxidative	True	WT	True	CONFIRM: BioProject says only 'oxidative stress'; agent recorded as H2O2 from the frozen Tier 1 list	2	2
