@@ -7,6 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "workflow" / "scrip
 from types import SimpleNamespace  # noqa: E402
 
 from aggregate_counts import condition_group, exclusion_reasons, mad, qc_gene_set  # noqa: E402
+from gri import score as gri_score  # noqa: E402
 from build_manifest import library_decision, sample_id, sample_label  # noqa: E402
 from concordance import key_dep, key_sample  # noqa: E402
 
@@ -99,3 +100,12 @@ def test_library_rule_excludes_3prime_tag_under_every_rule_set():
     s.library_rule = "library_type 3prime_tag (GEO protocol; frozen library rule)"
     d = exclusion_reasons(s, RULES)
     assert all("3prime_tag" in d[k] for k in ("a01", "a02", "a03", "current"))
+
+
+def test_gri_score_is_least_squares_projection():
+    import pandas as pd
+    w = pd.Series({"A": 2.0, "B": -1.0, "C": 1.0})
+    s, n = gri_score(pd.Series({"A": 0.2, "B": -0.1, "C": 0.1}), w)   # L = 0.1 * w exactly
+    assert n == 3 and abs(s - 0.1) < 1e-12
+    s, n = gri_score(pd.Series({"A": 2.0, "B": float("nan"), "D": 5.0}), w)      # NaN and non-GRI genes ignored
+    assert n == 1 and s == 1.0
