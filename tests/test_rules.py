@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "workflow" / "scrip
 
 from types import SimpleNamespace  # noqa: E402
 
-from aggregate_counts import condition_group, exclusion_reasons, mad  # noqa: E402
+from aggregate_counts import condition_group, exclusion_reasons, mad, qc_gene_set  # noqa: E402
 from build_manifest import library_decision, sample_id, sample_label  # noqa: E402
 from concordance import key_dep, key_sample  # noqa: E402
 
@@ -71,9 +71,18 @@ def test_amendment03_keeps_reads_and_replicate_rules():
     assert "replicate_corr" in exclusion_reasons(sample(corr=0.85, thr=0.88), RULES)["current"]
     d = exclusion_reasons(sample(corr=0.93, thr=0.95), RULES)  # relative rule only: Amendment 02 floor keeps it
     assert d["a01"] and not d["a02"] and not d["current"]
-    assert exclusion_reasons(sample(), RULES) == {"a01": "", "a02": "", "current": ""}
+    assert exclusion_reasons(sample(), RULES) == {"a01": "", "a02": "", "a03": "", "current": ""}
 
 
 def test_concordance_gse312455_deletion_symbol():
     assert key_dep("GSE312455", "M22_hog1del_H2O2_rep3") == key_sample("GSE312455", "M22 hog1Δ, 0.4 mM H2O2 (30 min), replicate 3")
     assert key_dep("GSE312455", "YPS606_WT_CTRL_rep1") == key_sample("GSE312455", "YPS606 wild-type, unstressed control (0 min), replicate 1")
+
+
+def test_amendment04_counts_protein_coding_outside_rrna():
+    s = sample(reads=100_000)
+    s.reads_assigned_all_genes = 3_000_000  # mostly rRNA-locus reads (TAR1)
+    d = exclusion_reasons(s, RULES)
+    assert not d["a03"] and "reads_assigned_protein_coding" in d["current"]
+    genes = qc_gene_set()
+    assert "YLR154W-C" not in genes and "YAL001C" in genes and len(genes) > 6000

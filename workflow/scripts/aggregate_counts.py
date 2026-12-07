@@ -48,17 +48,44 @@ def mad(x):
     return np.median(np.abs(x - np.median(x)))
 
 
+def qc_gene_set() -> set:
+    """Amendment 04: protein-coding genes that do not overlap an rRNA gene (Ensembl gene_biotype rRNA).
+
+    Removes ORFs inside the rDNA repeat (e.g. YLR154W-C/TAR1, antisense to 25S rRNA), whose counts are rRNA reads.
+    """
+    genes, rrna = [], []
+    import gzip
+    with gzip.open(ROOT / "ref/Saccharomyces_cerevisiae.R64-1-1.115.gtf.gz", "rt") as fh:
+        for line in fh:
+            f = line.split("\t")
+            if len(f) < 9 or f[2] != "gene":
+                continue
+            gid = re.search(r'gene_id "([^"]+)"', f[8]).group(1)
+            bt = re.search(r'gene_biotype "([^"]+)"', f[8]).group(1)
+            rec = (gid, f[0], int(f[3]), int(f[4]))
+            genes.append((rec, bt))
+            if bt == "rRNA":
+                rrna.append(rec)
+    return {g for (g, ch, s, e), bt in genes if bt == "protein_coding"
+            and not any(ch == rc and s <= re_ and e >= rs for _, rc, rs, re_ in rrna)}
+
+
 def exclusion_reasons(row, rules: dict) -> dict:
     """Exclusion reasons for one sample under each rule set ("" = kept).
 
     a01: Amendment 01 (frozen 19 Nov): reads, mapping rate, relative replicate correlation.
     a02: Amendment 02: the relative replicate rule fires only below the absolute floor.
-    current: Amendment 03 if rules["mapping_rate_rule"] == "flag": mapping rate no longer excludes.
+    a03: Amendment 03 if rules["mapping_rate_rule"] == "flag": mapping rate no longer excludes.
+    current: Amendment 04: the read-count rule uses reads_assigned_to_genes (protein-coding, outside rRNA genes);
+             a01-a03 use reads_assigned_all_genes, the definition in force when they were filed.
     """
     floor = rules.get("replicate_correlation_abs_floor")
+    minr = rules["min_reads_assigned_to_genes"]
+    all_reads = getattr(row, "reads_assigned_all_genes", row.reads_assigned_to_genes)
+    reads_old = [f"reads_assigned {int(all_reads)} < {minr}"] if all_reads < minr else []
     reads = []
-    if row.reads_assigned_to_genes < rules["min_reads_assigned_to_genes"]:
-        reads.append(f"reads_assigned {int(row.reads_assigned_to_genes)} < {rules['min_reads_assigned_to_genes']}")
+    if row.reads_assigned_to_genes < minr:
+        reads.append(f"reads_assigned_protein_coding {int(row.reads_assigned_to_genes)} < {minr}")
     maprate = []
     if row.mapping_rate < rules["min_salmon_mapping_rate"]:
         maprate.append(f"mapping_rate {row.mapping_rate:.3f} < {rules['min_salmon_mapping_rate']}")
@@ -66,9 +93,12 @@ def exclusion_reasons(row, rules: dict) -> dict:
     rep01 = [f"replicate_corr {row.replicate_corr:.3f} < median-3MAD {row.replicate_corr_threshold:.3f}"] if rel else []
     rep02 = ([f"replicate_corr {row.replicate_corr:.3f} < median-3MAD {row.replicate_corr_threshold:.3f} and < {floor}"]
              if rel and (floor is None or row.replicate_corr < floor) else [])
-    a02 = reads + maprate + rep02
-    current = reads + rep02 if rules.get("mapping_rate_rule") == "flag" else a02
-    return {"a01": "; ".join(reads + maprate + rep01), "a02": "; ".join(a02), "current": "; ".join(current)}
+    flag = rules.get("mapping_rate_rule") == "flag"
+    a02 = reads_old + maprate + rep02
+    a03 = reads_old + rep02 if flag else a02
+    current = reads + rep02 + ([] if flag else maprate)
+    return {"a01": "; ".join(reads_old + maprate + rep01), "a02": "; ".join(a02), "a03": "; ".join(a03),
+            "current": "; ".join(current)}
 
 
 def main(study: str):
@@ -102,7 +132,11 @@ def main(study: str):
     C.index.name = "gene_id"
     Q = pd.DataFrame(metrics).set_index("sample_id").loc[C.columns]
     Q.index.name = "sample_id"
-    Q["reads_assigned_to_genes"] = C.sum(0)
+    Q["reads_assigned_all_genes"] = C.sum(0)  # definition used up to Amendment 03
+    if rules.get("reads_assigned_gene_set") == "protein_coding_outside_rrna":  # Amendment 04
+        Q["reads_assigned_to_genes"] = C.loc[C.index.isin(qc_gene_set())].sum(0)
+    else:
+        Q["reads_assigned_to_genes"] = Q["reads_assigned_all_genes"]
     Q["genes_detected"] = (C > 0).sum(0)
     Q["condition_group"] = Q.sample_label.map(condition_group)
 
@@ -124,20 +158,24 @@ def main(study: str):
     Q["excluded_amendment01"] = [bool(d["a01"]) for d in decisions]
     Q["excluded_amendment02"] = [bool(d["a02"]) for d in decisions]
     Q["exclusion_reason_amendment02"] = [d["a02"] for d in decisions]
+    Q["excluded_amendment03"] = [bool(d["a03"]) for d in decisions]
     Q["excluded"] = [bool(d["current"]) for d in decisions]
     Q["exclusion_reason"] = [d["current"] for d in decisions]
 
-    # PCA on log1p CPM of kept samples
+    # PCA on log1p CPM of kept samples (skipped when fewer than 3 samples are kept)
     keep = Q.index[~Q.excluded]
-    cpm = C[keep] / C[keep].sum(0) * 1e6
-    X = np.log1p(cpm).T
-    X = X.loc[:, X.var() > 0]
-    Xc = X - X.mean()
-    U, S, Vt = np.linalg.svd(Xc, full_matrices=False)
-    var = S**2 / (S**2).sum()
-    pca = pd.DataFrame({"PC1": U[:, 0] * S[0], "PC2": U[:, 1] * S[1] if len(S) > 1 else 0}, index=keep)
-    pca["condition_group"] = Q.loc[keep, "condition_group"]
-    pca.attrs["var"] = var[:2]
+    var = np.array([np.nan, np.nan])
+    pca = pd.DataFrame(columns=["PC1", "PC2", "condition_group"], index=keep)
+    if len(keep) >= 3:
+        cpm = C[keep] / C[keep].sum(0) * 1e6
+        X = np.log1p(cpm).T
+        X = X.loc[:, X.var() > 0]
+        Xc = X - X.mean()
+        U, S, Vt = np.linalg.svd(Xc, full_matrices=False)
+        var = S**2 / (S**2).sum()
+        pca = pd.DataFrame({"PC1": U[:, 0] * S[0], "PC2": U[:, 1] * S[1] if len(S) > 1 else 0}, index=keep)
+        pca["condition_group"] = Q.loc[keep, "condition_group"]
+    pca.index.name = "sample_id"
 
     out = ROOT / "data/processed/counts"
     out.mkdir(parents=True, exist_ok=True)
@@ -151,7 +189,8 @@ def main(study: str):
     pd.concat([old, ex[["sample_id", "exclusion_reason", "study"]]]).to_csv(ex_path, sep="\t", index=False)
 
     print(f"{study}: {C.shape[1]} samples, {C.shape[0]} genes, {int(Q.excluded.sum())} excluded "
-          f"({int(Q.excluded_amendment02.sum())} before Amendment 03), {int(Q.low_mapping_rate.sum())} low-mapping flagged, "
+          f"({int(Q.excluded_amendment02.sum())} under Amendment 02, {int(Q.excluded_amendment03.sum())} under Amendment 03), "
+          f"{int(Q.low_mapping_rate.sum())} low-mapping flagged, "
           f"median mapping {Q.mapping_rate.median():.3f}, median assigned {int(Q.reads_assigned_to_genes.median())}, "
           f"libtypes {sorted(set(Q.salmon_libtype))}, PC1/PC2 var {var[0]:.2f}/{var[1] if len(var) > 1 else 0:.2f}, "
           f"runs not quantified: {len(missing)}")
