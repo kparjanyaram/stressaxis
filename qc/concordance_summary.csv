@@ -1,7 +1,7 @@
 study,deposited,matched,samples,deposited_columns,median_spearman,min_spearman
 GSE115556,raw counts,295,391.0,295.0,0.978,0.9687
 GSE226082,none (only coverage tracks or no GEO series),0,,,,
-GSE312455,RSEM expected counts,44,88.0,88.0,0.9983,0.9973
+GSE312455,RSEM expected counts,88,88.0,88.0,0.9983,0.9969
 GSE331206,normalised counts,36,45.0,36.0,0.2881,0.2035
 GSE339192,counts,0,54.0,30.0,,
 GSE42983,none (only coverage tracks or no GEO series),0,,,,

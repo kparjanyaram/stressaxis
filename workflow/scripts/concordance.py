@@ -54,7 +54,7 @@ def load(study):
         return d.select_dtypes("number"), "normalised counts"
     if study == "GSE94495":
         return pd.read_csv(DEP / "GSE94495_fpkm_allsamples.txt.gz", sep="\t", index_col=0), "FPKM"
-    if study == "GSE339192":
+    if study == "GSE339192":  # columns are sequencing-library IDs (36RZ7R_1, H9B6XN_10 ...) with no public map to GSMs: listed as unmatched, never guessed
         parts = []
         for f in sorted(DEP.glob("GSE339192_*_expression_counts_cpm.tsv.gz")):
             d = pd.read_csv(f, sep="\t", index_col=0)
@@ -94,7 +94,8 @@ def key_sample(study, label):
     if study == "GSE331206":
         m = re.match(r"(\w+?)_(\w+?)_rep(\d+)", L)
         return f"{m.group(1).lower()}|{m.group(2).lower()}|{m.group(3)}" if m else None
-    if study == "GSE312455":                            # "M22 hog1Δ, 0.4 mM H2O2 (30 min), replicate 3"
+    if study == "GSE312455":                            # "M22 hog1Δ, 0.4 mM H2O2 (30 min), replicate 3" -> deposited "M22_hog1del_H2O2_rep3"
+        L = L.replace("Δ", "del")
         m = re.match(r"(\S+) (\S+), (.+?), replicate (\d+)", L)
         if not m:
             return None
