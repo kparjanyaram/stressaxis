@@ -8,6 +8,7 @@ from types import SimpleNamespace  # noqa: E402
 
 from aggregate_counts import condition_group, exclusion_reasons, mad, qc_gene_set  # noqa: E402
 from gri import score as gri_score  # noqa: E402
+from osi import auroc, build_osi, growth_adjust, score_osi  # noqa: E402
 from build_manifest import library_decision, sample_id, sample_label  # noqa: E402
 from concordance import key_dep, key_sample  # noqa: E402
 
@@ -109,3 +110,28 @@ def test_gri_score_is_least_squares_projection():
     assert n == 3 and abs(s - 0.1) < 1e-12
     s, n = gri_score(pd.Series({"A": 2.0, "B": float("nan"), "D": 5.0}), w)      # NaN and non-GRI genes ignored
     assert n == 1 and s == 1.0
+
+
+def test_osi_on_synthetic_data():
+    import numpy as np
+    import pandas as pd
+    rng = np.random.default_rng(1214)
+    genes = [f"G{i:03d}" for i in range(300)]
+    cols = [f"ox{i}" for i in range(4)] + [f"ot{i}" for i in range(6)]
+    A = pd.DataFrame(rng.normal(0, 0.3, (300, 10)), index=genes, columns=cols)
+    A.loc[genes[:60], cols[:4]] += 2.0      # oxidative-specific up genes
+    A.loc[genes[60:120], cols[:4]] -= 2.0   # oxidative-specific down genes
+    classes = pd.Series(["oxidative"] * 4 + ["other_stress"] * 6, index=cols)
+    up, down = build_osi(A, classes)
+    assert len(up) == len(down) == 50 and set(up) <= set(genes[:60]) and set(down) <= set(genes[60:120])
+    scores = pd.Series({c: score_osi(A[c], up, down) for c in cols})
+    assert auroc(scores, classes) == 1.0
+    assert auroc(pd.Series(0.0, index=cols), classes) == 0.5
+
+
+def test_growth_adjust_removes_gri_component():
+    import pandas as pd
+    beta = pd.Series({"A": 2.0, "B": -1.0})
+    lfc = pd.Series({"A": 1.0, "B": -0.5, "C": 3.0})
+    adj = growth_adjust(lfc, 0.5, beta)
+    assert adj.tolist() == [0.0, 0.0, 3.0]

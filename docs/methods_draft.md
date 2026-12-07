@@ -101,4 +101,12 @@ Contrasts were defined from GEO/ENA sample labels only (`workflow/scripts/build_
 
 Because catalase genes (CTT1, CTA1) are themselves strongly growth-rate-linked, any exploratory catalase analysis must be read against the GRI.
 
+**Oxidative Stress Index (OSI), frozen as code (Amendment 06).** The OSI procedure was fixed in tested code (`workflow/scripts/osi.py`) before the preregistration. It is built on primary contrasts only:
+
+1. Each contrast's fold changes are growth-adjusted by removing the GRI-predicted component (LFC − GRI·β).
+2. Using training contrasts only, the 50 genes most induced and the 50 most repressed in H2O2 relative to other stresses (Welch t) form the OSI.
+3. A contrast's OSI is the mean growth-adjusted LFC of the up genes minus that of the down genes.
+
+Building it requires every contrast's GRI score, which is the H2 statistic. The code therefore refuses to run on real data until the repository carries the preregistration tag `prereg-v1.0`, so no GRI or OSI score of any contrast was computed before filing.
+
 The GRI is applied to the new fold changes; OSI gene sets are built and frozen; the preregistration is filed (14 December 2026, tag `prereg-v1.0`) before the random-split versus leave-one-study-out (lab-level hold-out) benchmark is run.
