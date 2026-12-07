@@ -84,4 +84,15 @@ Differential expression was estimated per study with PyDESeq2 0.5.4 on the Phase
 
 ## Downstream analyses
 
-Unchanged from the preregistered protocol: the frozen GRI (trained on GSE8825 microarray data) is applied to the new fold changes; OSI gene sets are built and frozen; the preregistration is filed (14 December 2026, tag `prereg-v1.0`) before the random-split versus leave-one-study-out (lab-level hold-out) benchmark is run.
+**Growth Rate Index (GRI), re-specified (Amendment 05).** The original frozen GRI weights and specification could not be recovered. The GRI was therefore re-specified on 7 December 2026, before any fold change was computed, using the standard growth-rate model for its training data, GSE8825 (Brauer et al. 2008; 36 chemostat cultures, six limiting nutrients × six growth rates, 0.05–0.34 h⁻¹).
+
+- **Data handling:** probe log2 ratios (GPL884) are averaged per ORF; exact zeros and saturated values (|log2| ≥ 6.644) are treated as missing.
+- **Model:** per gene, log2 ratio = α(nutrient) + β·μ, fitted by ordinary least squares (≥ 30 of 36 values present); β is tested by t-test with Benjamini–Hochberg correction.
+- **Genes and weights:** the 3,199 genes with q < 0.01 that are present in the count tables form the GRI, weighted by β: 1,577 rise and 1,622 fall with growth rate. Ribosomal-protein genes have a median β of +3.1. Stress genes fall, e.g. HSP26 −17.6, HSP12 −12.7, CTT1 −9.4, CTA1 −5.5.
+- **Score:** a contrast's GRI is Σβ·LFC / Σβ², the least-squares change in growth rate implied by its fold changes (h⁻¹). The number of genes used is reported with each score.
+- **Validation:** leave-one-nutrient-out prediction of within-nutrient growth-rate differences gave Pearson r = 0.947 overall (0.91–0.998 per nutrient). It was reported, not used for tuning.
+- **Seed:** none is needed; the procedure is deterministic (`workflow/scripts/gri.py`, `data/processed/gri/`).
+
+Because catalase genes (CTT1, CTA1) are themselves strongly growth-rate-linked, any exploratory catalase analysis must be read against the GRI.
+
+The GRI is applied to the new fold changes; OSI gene sets are built and frozen; the preregistration is filed (14 December 2026, tag `prereg-v1.0`) before the random-split versus leave-one-study-out (lab-level hold-out) benchmark is run.

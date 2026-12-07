@@ -1,0 +1,33 @@
+{
+  "spec": "preregistration/amendment_05.md",
+  "training": "GSE8825 (GPL884)",
+  "samples": 36,
+  "nutrients": [
+    "Glucose",
+    "Leucine",
+    "Nitrate",
+    "Phosphate",
+    "Sulfate",
+    "Uracil"
+  ],
+  "mu_range_per_h": [
+    0.05,
+    0.338
+  ],
+  "orfs_measured": 6233,
+  "genes_fitted": 5964,
+  "genes_q_lt_0.01": 3232,
+  "gri_genes": 3199,
+  "gri_genes_positive_beta": 1577,
+  "gri_genes_negative_beta": 1622,
+  "validation_leave_one_nutrient_out_r": {
+    "Glucose": 0.976,
+    "Leucine": 0.958,
+    "Nitrate": 0.993,
+    "Phosphate": 0.998,
+    "Sulfate": 0.945,
+    "Uracil": 0.91
+  },
+  "validation_overall_r": 0.947,
+  "seed": "not applicable (no random component)"
+}
