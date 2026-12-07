@@ -5,7 +5,8 @@
 **Status:**
 - Prepared 7 Dec 2026 from the committed amendments.
 - Section 6 was approved by the project lead on 7 Dec 2026.
-- Awaiting partner sign-off of Amendments 03–06; then it is filed on OSF, and the repository is tagged `prereg-v1.0` at the filed commit.
+- The partner approved Amendments 03–06 on 7 Dec 2026 (`preregistration/signoffs.md`).
+- Next: file on OSF, then tag the repository `prereg-v1.0` at the filed commit.
 
 ## 1. What has and has not been done at filing
 
