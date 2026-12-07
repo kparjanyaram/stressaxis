@@ -48,6 +48,29 @@ def mad(x):
     return np.median(np.abs(x - np.median(x)))
 
 
+def exclusion_reasons(row, rules: dict) -> dict:
+    """Exclusion reasons for one sample under each rule set ("" = kept).
+
+    a01: Amendment 01 (frozen 19 Nov): reads, mapping rate, relative replicate correlation.
+    a02: Amendment 02: the relative replicate rule fires only below the absolute floor.
+    current: Amendment 03 if rules["mapping_rate_rule"] == "flag": mapping rate no longer excludes.
+    """
+    floor = rules.get("replicate_correlation_abs_floor")
+    reads = []
+    if row.reads_assigned_to_genes < rules["min_reads_assigned_to_genes"]:
+        reads.append(f"reads_assigned {int(row.reads_assigned_to_genes)} < {rules['min_reads_assigned_to_genes']}")
+    maprate = []
+    if row.mapping_rate < rules["min_salmon_mapping_rate"]:
+        maprate.append(f"mapping_rate {row.mapping_rate:.3f} < {rules['min_salmon_mapping_rate']}")
+    rel = row.replicate_corr < row.replicate_corr_threshold
+    rep01 = [f"replicate_corr {row.replicate_corr:.3f} < median-3MAD {row.replicate_corr_threshold:.3f}"] if rel else []
+    rep02 = ([f"replicate_corr {row.replicate_corr:.3f} < median-3MAD {row.replicate_corr_threshold:.3f} and < {floor}"]
+             if rel and (floor is None or row.replicate_corr < floor) else [])
+    a02 = reads + maprate + rep02
+    current = reads + rep02 if rules.get("mapping_rate_rule") == "flag" else a02
+    return {"a01": "; ".join(reads + maprate + rep01), "a02": "; ".join(a02), "current": "; ".join(current)}
+
+
 def main(study: str):
     rules = yaml.safe_load(open(ROOT / "config/qc_rules.yaml"))["sample_exclusion"]
     runs = pd.read_csv(ROOT / "data/metadata/runs.tsv", sep="\t", dtype=str).fillna("")
@@ -96,22 +119,13 @@ def main(study: str):
     med, md = np.nanmedian(Q.replicate_corr), mad(Q.replicate_corr.dropna())
     Q["replicate_corr_threshold"] = med - rules["replicate_correlation_mad_k"] * md
 
-    floor = rules.get("replicate_correlation_abs_floor")  # Amendment 02
-    reasons, reasons_a01 = [], []
-    for s, row in Q.iterrows():
-        r = []
-        if row.reads_assigned_to_genes < rules["min_reads_assigned_to_genes"]:
-            r.append(f"reads_assigned {int(row.reads_assigned_to_genes)} < {rules['min_reads_assigned_to_genes']}")
-        if row.mapping_rate < rules["min_salmon_mapping_rate"]:
-            r.append(f"mapping_rate {row.mapping_rate:.3f} < {rules['min_salmon_mapping_rate']}")
-        rel = row.replicate_corr < row.replicate_corr_threshold
-        reasons_a01.append("; ".join(r + ([f"replicate_corr {row.replicate_corr:.3f} < median-3MAD {row.replicate_corr_threshold:.3f}"] if rel else [])))
-        if rel and (floor is None or row.replicate_corr < floor):
-            r.append(f"replicate_corr {row.replicate_corr:.3f} < median-3MAD {row.replicate_corr_threshold:.3f} and < {floor}")
-        reasons.append("; ".join(r))
-    Q["excluded_amendment01"] = [bool(x) for x in reasons_a01]
-    Q["excluded"] = [bool(x) for x in reasons]
-    Q["exclusion_reason"] = reasons
+    decisions = [exclusion_reasons(row, rules) for _, row in Q.iterrows()]
+    Q["low_mapping_rate"] = Q.mapping_rate < rules["min_salmon_mapping_rate"]  # Amendment 03: reported flag
+    Q["excluded_amendment01"] = [bool(d["a01"]) for d in decisions]
+    Q["excluded_amendment02"] = [bool(d["a02"]) for d in decisions]
+    Q["exclusion_reason_amendment02"] = [d["a02"] for d in decisions]
+    Q["excluded"] = [bool(d["current"]) for d in decisions]
+    Q["exclusion_reason"] = [d["current"] for d in decisions]
 
     # PCA on log1p CPM of kept samples
     keep = Q.index[~Q.excluded]
@@ -136,7 +150,8 @@ def main(study: str):
     old = old[old.study != study]
     pd.concat([old, ex[["sample_id", "exclusion_reason", "study"]]]).to_csv(ex_path, sep="\t", index=False)
 
-    print(f"{study}: {C.shape[1]} samples, {C.shape[0]} genes, {int(Q.excluded.sum())} excluded, "
+    print(f"{study}: {C.shape[1]} samples, {C.shape[0]} genes, {int(Q.excluded.sum())} excluded "
+          f"({int(Q.excluded_amendment02.sum())} before Amendment 03), {int(Q.low_mapping_rate.sum())} low-mapping flagged, "
           f"median mapping {Q.mapping_rate.median():.3f}, median assigned {int(Q.reads_assigned_to_genes.median())}, "
           f"libtypes {sorted(set(Q.salmon_libtype))}, PC1/PC2 var {var[0]:.2f}/{var[1] if len(var) > 1 else 0:.2f}, "
           f"runs not quantified: {len(missing)}")

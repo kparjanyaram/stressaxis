@@ -2,6 +2,7 @@
 sample_exclusion:
   min_reads_assigned_to_genes: 2000000     # sum of Salmon NumReads over genes, per GSM
   min_salmon_mapping_rate: 0.50            # percent_mapped / 100 from aux_info/meta_info.json
+  mapping_rate_rule: flag                  # AMENDMENT 03 (2026-12-07): mapping rate < 0.50 is a reported flag (low_mapping_rate), not an exclusion
   replicate_correlation_mad_k: 3           # exclude if corr < study_median - k * MAD
   replicate_correlation_abs_floor: 0.90    # AMENDMENT 02 (2026-11-19): relative rule applies only if corr is also < 0.90
   replicate_correlation_method: spearman   # on log1p counts, mean corr to other samples in the same condition group (fallback: whole study)

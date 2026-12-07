@@ -16,7 +16,7 @@ studies:
   - {id: GSE226082,   project: PRJNA938481,  tier: 1, include: true}   # mRNA runs only; Ribo-seq footprint runs excluded by library rule
   - {id: PRJNA435567, project: PRJNA435567,  tier: 1, include: true}   # RNA_* runs only; Ribo_* runs excluded by library rule
   - {id: GSE339192,   project: PRJNA1497957, tier: 2, include: true}
-  - {id: GSE331206,   project: PRJNA1467482, tier: 2, include: true}
+  - {id: GSE331206,   project: PRJNA1467482, tier: 2, include: true, organism: "S. pastorianus (S. cerevisiae subgenome)"}   # Amendment 03 option A: hybrid; S. cerevisiae-subgenome counts, study-level covariate, reported separately in sensitivity analyses
   - {id: GSE94495,    project: PRJNA369866,  tier: 2, include: true}
   - {id: GSE276309,   project: PRJNA1156600, tier: 2, include: false, reason: "stationary-phase cells"}
   - {id: GSE312455,   project: PRJNA1373339, tier: 3, include: true}

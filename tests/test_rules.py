@@ -4,7 +4,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "workflow" / "scripts"))
 
-from aggregate_counts import condition_group, mad  # noqa: E402
+from types import SimpleNamespace  # noqa: E402
+
+from aggregate_counts import condition_group, exclusion_reasons, mad  # noqa: E402
 from build_manifest import library_decision, sample_id, sample_label  # noqa: E402
 from concordance import key_dep, key_sample  # noqa: E402
 
@@ -46,3 +48,27 @@ def test_concordance_keys_match():
     assert key_dep("GSE94495", "Str2_t0_0") == key_sample("GSE94495", "Mutated strain 2, t0, replicate 1")
     assert key_dep("GSE331206", "NCYC4285_42_3") == key_sample("GSE331206", "NCYC4285_42C_rep3")
     assert key_dep("GSE115556", "21k") == key_sample("GSE115556", "21k:Fluconazole:WT3:YPD:None")
+
+
+RULES = {"min_reads_assigned_to_genes": 2_000_000, "min_salmon_mapping_rate": 0.50,
+         "replicate_correlation_abs_floor": 0.90, "mapping_rate_rule": "flag"}
+
+
+def sample(reads=10_000_000, maprate=0.8, corr=0.98, thr=0.95):
+    return SimpleNamespace(reads_assigned_to_genes=reads, mapping_rate=maprate, replicate_corr=corr,
+                           replicate_corr_threshold=thr)
+
+
+def test_amendment03_low_mapping_is_flag_only():
+    d = exclusion_reasons(sample(maprate=0.45), RULES)
+    assert d["a01"] and d["a02"] and not d["current"]
+    d = exclusion_reasons(sample(maprate=0.45), {**RULES, "mapping_rate_rule": "exclude"})
+    assert d["current"] == d["a02"] != ""
+
+
+def test_amendment03_keeps_reads_and_replicate_rules():
+    assert "reads_assigned" in exclusion_reasons(sample(reads=1_900_000, maprate=0.3), RULES)["current"]
+    assert "replicate_corr" in exclusion_reasons(sample(corr=0.85, thr=0.88), RULES)["current"]
+    d = exclusion_reasons(sample(corr=0.93, thr=0.95), RULES)  # relative rule only: Amendment 02 floor keeps it
+    assert d["a01"] and not d["a02"] and not d["current"]
+    assert exclusion_reasons(sample(), RULES) == {"a01": "", "a02": "", "current": ""}
