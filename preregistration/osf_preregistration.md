@@ -1,8 +1,11 @@
-# OSF preregistration — DRAFT for review (to be filed 14 Dec 2026, then tag `prereg-v1.0`)
+# OSF preregistration — final text (to be filed 14 Dec 2026, then tag `prereg-v1.0`)
 
 **Title:** StressAxis: a preregistered benchmark of uniformly reprocessed *Saccharomyces cerevisiae* stress RNA-seq.
 
-**Status:** DRAFT prepared 7 Dec 2026 from the committed amendments (repository state `402be2b`). The project lead reviews it, and the partners sign Amendments 03–06. It is then filed on OSF, and the repository is tagged `prereg-v1.0` at the filed commit.
+**Status:**
+- Prepared 7 Dec 2026 from the committed amendments.
+- Section 6 was approved by the project lead on 7 Dec 2026.
+- Awaiting partner sign-off of Amendments 03–06; then it is filed on OSF, and the repository is tagged `prereg-v1.0` at the filed commit.
 
 ## 1. What has and has not been done at filing
 
@@ -58,7 +61,7 @@ As filed in Amendment 06; the full text is in `preregistration/amendment_06.md`.
 - **H5:** H2O2 contrasts rank above other stresses within held-out H2O2 studies (median percentile > 0.5, one-sided Wilcoxon, p < 0.05).
 - **H4:** withdrawn (Amendment 01); not tested and not substituted.
 
-## 6. Clarifications fixed at filing (no data seen; ⚠️ needs project-lead approval)
+## 6. Clarifications fixed at filing (no data seen; approved by the project lead, 7 Dec 2026)
 
 Amendment 06 leaves three details that cannot be computed as written, because only GSE312455 contains both H2O2 and other stresses. The following is fixed before any score exists:
 
