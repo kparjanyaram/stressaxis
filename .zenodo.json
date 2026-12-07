@@ -1,0 +1,11 @@
+{
+  "title": "StressAxis: a preregistered benchmark of uniformly reprocessed Saccharomyces cerevisiae stress RNA-seq",
+  "upload_type": "software",
+  "description": "Code, frozen QC rules, preregistration and amendments, processed counts, differential-expression results, GRI weights and benchmark results for the StressAxis project. Raw reads are public in NCBI SRA (accessions in data/metadata/runs.tsv).",
+  "creators": [
+    {"name": "[Family name, Given name]"},
+    {"name": "[Family name, Given name]"}
+  ],
+  "keywords": ["Saccharomyces cerevisiae", "RNA-seq", "oxidative stress", "growth rate", "benchmark", "preregistration", "reproducibility"],
+  "license": "[to be chosen]"
+}

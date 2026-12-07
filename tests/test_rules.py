@@ -10,6 +10,7 @@ from aggregate_counts import condition_group, exclusion_reasons, mad, qc_gene_se
 from gri import score as gri_score  # noqa: E402
 from osi import auroc, build_osi, growth_adjust, score_osi  # noqa: E402
 from benchmark import h5_percentiles, loso_scores, run as run_benchmark  # noqa: E402
+import make_figures  # noqa: E402
 from build_manifest import library_decision, sample_id, sample_label  # noqa: E402
 from concordance import key_dep, key_sample  # noqa: E402
 
@@ -169,3 +170,23 @@ def test_benchmark_detects_signal_and_respects_null():
     A0, classes0, study0, gri0, unit0 = _synthetic_benchmark(signal=0.0)
     res0 = run_benchmark(A0, classes0, study0, gri0, unit0, n_random=10, n_boot=50, n_perm=30)[0]
     assert not res0["H3"]["supported"]
+
+
+def test_result_figures_from_synthetic_benchmark(tmp_path):
+    import json
+    import pandas as pd
+    A, classes, study, gri, unit = _synthetic_benchmark(signal=1.0)
+    res, sc, rnd, perm, h5 = run_benchmark(A, classes, study, gri, unit, n_random=10, n_boot=30, n_perm=20)
+    r = tmp_path / "res"
+    r.mkdir()
+    json.dump(res, open(r / "hypotheses.json", "w"))
+    pd.DataFrame({"study": study, "stressor": classes, "class": classes, "gri": gri, "osi_loso": sc}).to_csv(
+        r / "contrast_scores.tsv", sep="\t")
+    pd.Series(rnd, name="auroc").to_csv(r / "random_splits.tsv", sep="\t")
+    pd.Series(perm, name="auroc").to_csv(r / "permutations.tsv", sep="\t")
+    h5.to_csv(r / "h5_percentiles.tsv", sep="\t", index=False)
+    pd.DataFrame({"CTT1": -gri * 10, "CTA1": -gri * 5, "gri": gri}).to_csv(r / "exploratory_catalase.tsv", sep="\t")
+    make_figures.main(["--results", str(r), "--out", str(tmp_path / "fig"), "--results-only"])
+    for f in ["fig3_gri.png", "fig4_auroc.png", "fig5_h5.png", "fig6_catalase.png", "table2_hypotheses.md"]:
+        assert (tmp_path / "fig" / f).exists()
+    assert "H4 | withdrawn" in (tmp_path / "fig" / "table2_hypotheses.md").read_text()

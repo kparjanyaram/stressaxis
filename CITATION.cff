@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "StressAxis: a preregistered benchmark of uniformly reprocessed Saccharomyces cerevisiae stress RNA-seq"
+authors:
+  - family-names: "[Project lead family name]"
+    given-names: "[Given name]"
+  - family-names: "[Partner family name]"
+    given-names: "[Given name]"
+version: "1.0"
+date-released: "2026-12-31"
+repository-code: "https://github.com/kparjanyaram/stressaxis"
+# doi: "[Zenodo DOI after the v1.0 release]"
