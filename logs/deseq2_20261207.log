@@ -1,0 +1,92 @@
+GSE115556
+/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/pydeseq2/dds.py:548: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/pydeseq2/dds.py:548: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/pydeseq2/dds.py:548: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/pydeseq2/dds.py:548: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/pydeseq2/dds.py:548: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/pydeseq2/dds.py:548: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/pydeseq2/dds.py:548: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/pydeseq2/dds.py:548: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/pydeseq2/dds.py:548: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/pydeseq2/dds.py:548: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/home/parjanyaram/micromamba/envs/stressaxis-ngs/lib/python3.11/site-packages/pydeseq2/dds.py:548: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+  GSE115556_WT_Cocktail_Azetidine: n=8 design=~condition -> GSE115556__GSE115556_WT_Cocktail_Azetidine.tsv
+  GSE115556_WT_Cocktail_Fluconazole: n=8 design=~condition -> GSE115556__GSE115556_WT_Cocktail_Fluconazole.tsv
+  GSE115556_WT_Cocktail_Glucose_Dropout: n=8 design=~condition -> GSE115556__GSE115556_WT_Cocktail_Glucose_Dropout.tsv
+  GSE115556_WT_Cocktail_Heatshock: n=8 design=~condition -> GSE115556__GSE115556_WT_Cocktail_Heatshock.tsv
+  GSE115556_WT_Cocktail_Menadione: n=8 design=~condition -> GSE115556__GSE115556_WT_Cocktail_Menadione.tsv
+  GSE115556_WT_Cocktail_Rapamycin: n=8 design=~condition -> GSE115556__GSE115556_WT_Cocktail_Rapamycin.tsv
+  GSE115556_WT_Cocktail_Salt: n=8 design=~condition -> GSE115556__GSE115556_WT_Cocktail_Salt.tsv
+  GSE115556_WT_Cocktail_Tunicamycin: n=8 design=~condition -> GSE115556__GSE115556_WT_Cocktail_Tunicamycin.tsv
+  GSE115556_WT_None_Azetidine: n=8 design=~condition -> GSE115556__GSE115556_WT_None_Azetidine.tsv
+  GSE115556_WT_None_Fluconazole: n=8 design=~condition -> GSE115556__GSE115556_WT_None_Fluconazole.tsv
+  GSE115556_WT_None_Glucose_Dropout: n=8 design=~condition -> GSE115556__GSE115556_WT_None_Glucose_Dropout.tsv
+  GSE115556_WT_None_Heatshock: n=8 design=~condition -> GSE115556__GSE115556_WT_None_Heatshock.tsv
+  GSE115556_WT_None_Menadione: n=8 design=~condition -> GSE115556__GSE115556_WT_None_Menadione.tsv
+  GSE115556_WT_None_Rapamycin: n=8 design=~condition -> GSE115556__GSE115556_WT_None_Rapamycin.tsv
+  GSE115556_WT_None_Salt: n=8 design=~condition -> GSE115556__GSE115556_WT_None_Salt.tsv
+  GSE115556_WT_None_Tunicamycin: n=8 design=~condition -> GSE115556__GSE115556_WT_None_Tunicamycin.tsv
+GSE226082
+  GSE226082_WT_H2O2: n=4 design=~condition -> GSE226082__GSE226082_WT_H2O2.tsv
+  GSE226082_rad6_H2O2: n=4 design=~condition -> GSE226082__GSE226082_rad6_H2O2.tsv
+GSE312455
+  GSE312455_DBY8268_WT_H2O2: n=6 design=~condition -> GSE312455__GSE312455_DBY8268_WT_H2O2.tsv
+  GSE312455_DBY8268_WT_NaCl: n=6 design=~condition -> GSE312455__GSE312455_DBY8268_WT_NaCl.tsv
+  GSE312455_DBY8268_WT_ethanol: n=6 design=~condition -> GSE312455__GSE312455_DBY8268_WT_ethanol.tsv
+  GSE312455_DBY8268_hog1_H2O2: n=6 design=~condition -> GSE312455__GSE312455_DBY8268_hog1_H2O2.tsv
+  GSE312455_DBY8268_hog1_NaCl: n=6 design=~condition -> GSE312455__GSE312455_DBY8268_hog1_NaCl.tsv
+  GSE312455_DBY8268_hog1_ethanol: n=6 design=~condition -> GSE312455__GSE312455_DBY8268_hog1_ethanol.tsv
+  GSE312455_M22_WT_H2O2: n=8 design=~condition -> GSE312455__GSE312455_M22_WT_H2O2.tsv
+  GSE312455_M22_WT_NaCl: n=8 design=~condition -> GSE312455__GSE312455_M22_WT_NaCl.tsv
+  GSE312455_M22_WT_ethanol: n=8 design=~condition -> GSE312455__GSE312455_M22_WT_ethanol.tsv
+  GSE312455_M22_hog1_H2O2: n=8 design=~condition -> GSE312455__GSE312455_M22_hog1_H2O2.tsv
+  GSE312455_M22_hog1_NaCl: n=8 design=~condition -> GSE312455__GSE312455_M22_hog1_NaCl.tsv
+  GSE312455_M22_hog1_ethanol: n=8 design=~condition -> GSE312455__GSE312455_M22_hog1_ethanol.tsv
+  GSE312455_YPS606_WT_H2O2: n=8 design=~condition -> GSE312455__GSE312455_YPS606_WT_H2O2.tsv
+  GSE312455_YPS606_WT_NaCl: n=7 design=~condition -> GSE312455__GSE312455_YPS606_WT_NaCl.tsv
+  GSE312455_YPS606_WT_ethanol: n=8 design=~condition -> GSE312455__GSE312455_YPS606_WT_ethanol.tsv
+  GSE312455_YPS606_hog1_H2O2: n=8 design=~condition -> GSE312455__GSE312455_YPS606_hog1_H2O2.tsv
+  GSE312455_YPS606_hog1_NaCl: n=8 design=~condition -> GSE312455__GSE312455_YPS606_hog1_NaCl.tsv
+  GSE312455_YPS606_hog1_ethanol: n=8 design=~condition -> GSE312455__GSE312455_YPS606_hog1_ethanol.tsv
+GSE339192
+  GSE339192_Sis1AA_AZC: n=6 design=~condition -> GSE339192__GSE339192_Sis1AA_AZC.tsv
+  GSE339192_Sis1AA_DZA: n=6 design=~condition -> GSE339192__GSE339192_Sis1AA_DZA.tsv
+  GSE339192_Sis1AA_NaCl: n=6 design=~condition -> GSE339192__GSE339192_Sis1AA_NaCl.tsv
+  GSE339192_Sis1AA_arsenite: n=6 design=~condition -> GSE339192__GSE339192_Sis1AA_arsenite.tsv
+  GSE339192_Sis1AA_heatshock: n=6 design=~condition -> GSE339192__GSE339192_Sis1AA_heatshock.tsv
+  GSE339192_WT_AZC: n=6 design=~condition -> GSE339192__GSE339192_WT_AZC.tsv
+  GSE339192_WT_CHX_AZC: n=6 design=~condition -> GSE339192__GSE339192_WT_CHX_AZC.tsv
+  GSE339192_WT_CHX_DZA: n=6 design=~condition -> GSE339192__GSE339192_WT_CHX_DZA.tsv
+  GSE339192_WT_CHX_NaCl: n=6 design=~condition -> GSE339192__GSE339192_WT_CHX_NaCl.tsv
+  GSE339192_WT_CHX_arsenite: n=6 design=~condition -> GSE339192__GSE339192_WT_CHX_arsenite.tsv
+  GSE339192_WT_CHX_heatshock: n=6 design=~condition -> GSE339192__GSE339192_WT_CHX_heatshock.tsv
+  GSE339192_WT_DZA: n=6 design=~condition -> GSE339192__GSE339192_WT_DZA.tsv
+  GSE339192_WT_NaCl: n=6 design=~condition -> GSE339192__GSE339192_WT_NaCl.tsv
+  GSE339192_WT_arsenite: n=6 design=~condition -> GSE339192__GSE339192_WT_arsenite.tsv
+  GSE339192_WT_heatshock: n=6 design=~condition -> GSE339192__GSE339192_WT_heatshock.tsv
+GSE42983
+  GSE42983_WT_H2O2_0.5h: n=6 design=~condition -> GSE42983__GSE42983_WT_H2O2_0.5h.tsv
+  GSE42983_ecm5D_H2O2_0.5h: n=6 design=~condition -> GSE42983__GSE42983_ecm5D_H2O2_0.5h.tsv
+  GSE42983_snt2D_H2O2_0.5h: n=6 design=~condition -> GSE42983__GSE42983_snt2D_H2O2_0.5h.tsv
+GSE94495
+  GSE94495_Mut1_NaCl_t10: n=4 design=~condition -> GSE94495__GSE94495_Mut1_NaCl_t10.tsv
+  GSE94495_Mut1_NaCl_t20: n=4 design=~condition -> GSE94495__GSE94495_Mut1_NaCl_t20.tsv
+  GSE94495_Mut2_NaCl_t10: n=4 design=~condition -> GSE94495__GSE94495_Mut2_NaCl_t10.tsv
+  GSE94495_Mut2_NaCl_t20: n=4 design=~condition -> GSE94495__GSE94495_Mut2_NaCl_t20.tsv
+  GSE94495_Mut3_NaCl_t10: n=4 design=~condition -> GSE94495__GSE94495_Mut3_NaCl_t10.tsv
+  GSE94495_Mut3_NaCl_t20: n=4 design=~condition -> GSE94495__GSE94495_Mut3_NaCl_t20.tsv
+  GSE94495_WT_NaCl_t10: n=4 design=~condition -> GSE94495__GSE94495_WT_NaCl_t10.tsv
+  GSE94495_WT_NaCl_t20: n=4 design=~condition -> GSE94495__GSE94495_WT_NaCl_t20.tsv
+PRJNA435567
+  PRJNA435567_WT_oxidative: n=4 design=~condition -> PRJNA435567__PRJNA435567_WT_oxidative.tsv

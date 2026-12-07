@@ -4,7 +4,7 @@
 
 ## Protocol amendments
 
-The study was preregistered as a computational benchmark with a bench-validation arm (H4: catalase activity after H2O2 versus NaCl at matched IC20/IC50). Four dated amendments were filed before any fold change, differential-expression result, GRI/OSI score or hypothesis result was computed, and before the OSF preregistration was filed. Each is cited by commit hash.
+The study was preregistered as a computational benchmark with a bench-validation arm (H4: catalase activity after H2O2 versus NaCl at matched IC20/IC50). Six dated amendments were filed before any fold change, differential-expression result, GRI/OSI score or hypothesis result was computed, and before the OSF preregistration was filed. Each is cited by commit hash.
 
 | Amendment | Date | Commit | Change | Filed after seeing |
 |---|---|---|---|---|
@@ -12,8 +12,10 @@ The study was preregistered as a computational benchmark with a bench-validation
 | 02 | 19 Nov 2026 | `5fcc751` | Replicate-correlation rule fires only if the correlation is also < 0.90 | QC metrics of GSE42983 |
 | 03 | 7 Dec 2026 | `961121d` | Mapping rate < 50 % becomes a reported flag, not an exclusion; GSE331206 (*S. pastorianus* hybrid) analysed through its *S. cerevisiae* subgenome | QC metrics of all studies |
 | 04 | 7 Dec 2026 | `8663d80` | The 2-million read rule counts protein-coding genes outside rRNA genes only | QC metrics of all studies |
+| 05 | 7 Dec 2026 | `1dd1b16` | GRI re-specified (original weights and specification lost): growth-rate model on GSE8825 | GSE8825 format only |
+| 06 | 7 Dec 2026 | `4e210a9` | H1, H2, H3, H5 re-stated (original wording lost); Phase 2 contrast table rebuilt from GEO/ENA labels | QC metrics; no fold change |
 
-H1, H2, H3 and H5 were kept verbatim. H4 was not tested; no in-silico substitute is reported as H4. Any analysis of catalase genes (CTT1, CTA1) is labelled exploratory. Amendments 03 and 04 were filed after sample-level QC metrics of every study had been seen. This is stated here so readers can weigh it. Every QC table keeps the decision under each rule set side by side.
+The original wording of H1, H2, H3 and H5, the Phase 2 contrast table and the GRI specification could not be recovered; they were re-stated (Amendments 05 and 06) before any fold change was computed, and are described as re-stated, not original. H4 was not tested; no in-silico substitute is reported as H4. Any analysis of catalase genes (CTT1, CTA1) is labelled exploratory. Amendments 03 and 04 were filed after sample-level QC metrics of every study had been seen. This is stated here so readers can weigh it. Every QC table keeps the decision under each rule set side by side.
 
 ## Study selection and run manifest
 
@@ -80,7 +82,7 @@ All 8 scheduled studies were quantified by 5 December 2026, before the 6 Decembe
 
 ## Differential expression
 
-Differential expression was estimated per study with PyDESeq2 0.5.4 on the Phase 2 contrast table, with design `~ condition` (or `~ batch + condition` where a study declares batches, e.g. GSE312455), saving log2 fold change, its standard error and the Wald p-value for every gene and contrast. Fold changes were compared with those from deposited counts (Spearman, per contrast).
+Contrasts were defined from GEO/ENA sample labels only (`workflow/scripts/build_contrasts.py`; Amendment 06): 63 treatment-versus-control contrasts in 7 studies, using samples kept by QC. Of these, 26 are primary (wild type, no co-treatment, latest time point): 6 H2O2 and 20 other stresses. The other 37 are secondary (mutant backgrounds, cycloheximide or anchor-away co-treatment, kinase-inhibitor arm, earlier time points). Differential expression was estimated per contrast with PyDESeq2 0.5.4, with design `~ condition` (or `~ batch + condition` where a study declares batches, e.g. GSE312455), saving log2 fold change, its standard error and the Wald p-value for every gene and contrast. Fold changes were compared with those from deposited counts (Spearman, per contrast).
 
 ## Downstream analyses
 
